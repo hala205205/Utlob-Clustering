@@ -1,0 +1,751 @@
+product_id,price_w3,stock_quantity_w3,availability_w3,title,title_length,store_name,store_location,category,price_w1,stock_quantity_w1,availability_w1,unit_type,unit_type_clean,stock_w1_capped,stock_w3_capped,stock_log,price_w1_log,price_change,price_change_pct,is_price_changed,stock_drop,stock_turnover_flag
+19242,10.0,1000.0,In Stock,خضار,4,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.3978952727983707,0.0,0.0,0,0.0,Stable
+19243,20.0,1000.0,In Stock,سلطة يونانية,12,مطعم إيوان,Unspecified,Restaurant,20.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.044522437723423,0.0,0.0,0,0.0,Stable
+19247,10.0,1000.0,In Stock,ملفوف أبيض,10,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.3978952727983707,0.0,0.0,0,0.0,Stable
+19249,10.0,1000.0,In Stock,خيار بلبن,9,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.3978952727983707,0.0,0.0,0,0.0,Stable
+19256,50.0,8999.0,In Stock,وجبة ستيك دجاج,14,مطعم إيوان,Unspecified,Restaurant,50.0,8999,In Stock,Unspecified,Unspecified,8999,8999.0,9.104979856318357,3.9318256327243257,0.0,0.0,0,0.0,Stable
+19257,50.0,1000.0,In Stock,وجبة شيش طاووق,14,مطعم إيوان,Unspecified,Restaurant,50.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.9318256327243257,0.0,0.0,0,0.0,Stable
+19273,40.0,1000.0,In Stock,تشكن باربكيو,12,مطعم إيوان,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.713572066704308,0.0,0.0,0,0.0,Stable
+19280,80.0,96.0,In Stock,دجاج مع الأرز,13,مطعم إيوان,Unspecified,Restaurant,80.0,96,In Stock,Unspecified,Unspecified,96,96.0,4.574710978503383,4.394449154672439,0.0,0.0,0,0.0,Stable
+19285,25.0,183.0,In Stock,بيتزا  خضار,11,بيتزا الطابون,Unspecified,Restaurant,25.0,185,In Stock,Unspecified,Unspecified,185,183.0,5.225746673713202,3.258096538021482,0.0,0.0,0,2.0,Decreased (Sold)
+19353,45.0,996.0,In Stock,Limitless women max,19,UTLOB PHARM,Unspecified,Pharmacy,45.0,997,In Stock,عبوة,Pack/Box,997,996.0,6.905753276311464,3.828641396489095,0.0,0.0,0,1.0,Decreased (Sold)
+19359,40.0,10000.0,In Stock,Limitless prenatal 30 tab,25,UTLOB PHARM,Unspecified,Pharmacy,40.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.713572066704308,0.0,0.0,0,0.0,Stable
+19360,80.0,1000.0,In Stock,Limitless Turmeric,18,UTLOB PHARM,Unspecified,Pharmacy,80.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,4.394449154672439,0.0,0.0,0,0.0,Stable
+19368,20.0,1900.0,In Stock,Neurovit tab,12,UTLOB PHARM,Unspecified,Pharmacy,20.0,1900,In Stock,عبوة,Pack/Box,1900,1900.0,7.550135342488429,3.044522437723423,0.0,0.0,0,0.0,Stable
+19381,35.0,1888.0,In Stock,Ferrotorn 30 tab,16,UTLOB PHARM,Unspecified,Pharmacy,35.0,1888,In Stock,عبوة,Pack/Box,1888,1888.0,7.543802867501509,3.58351893845611,0.0,0.0,0,0.0,Stable
+19402,60.0,1900.0,In Stock,Hepta panthenol face serum,26,UTLOB PHARM,Unspecified,Pharmacy,60.0,1900,In Stock,عبوة,Pack/Box,1900,1900.0,7.550135342488429,4.110873864173311,0.0,0.0,0,0.0,Stable
+19409,90.0,999.0,In Stock,L Argenin 1000mg mepa,21,UTLOB PHARM,Unspecified,Pharmacy,90.0,999,In Stock,عبوة,Pack/Box,999,999.0,6.907755278982137,4.51085950651685,0.0,0.0,0,0.0,Stable
+19419,80.0,996.0,In Stock,Bene Bone 120 gummies,21,UTLOB PHARM,Unspecified,Pharmacy,80.0,996,In Stock,عبوة,Pack/Box,996,996.0,6.904750769961838,4.394449154672439,0.0,0.0,0,0.0,Stable
+19424,80.0,9997.0,In Stock,Kolagra drytouch spf 50,23,UTLOB PHARM,Unspecified,Pharmacy,80.0,9997,In Stock,قطعة,Piece/Item,9997,9997.0,9.210140351973516,4.394449154672439,0.0,0.0,0,0.0,Stable
+19425,130.0,10000.0,In Stock,Celenes sunscreen fluid spf50,29,UTLOB PHARM,Unspecified,Pharmacy,130.0,10000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,4.875197323201151,0.0,0.0,0,0.0,Stable
+19426,35.0,1900.0,In Stock,Skinorich cream,15,UTLOB PHARM,Unspecified,Pharmacy,35.0,1900,In Stock,قطعة,Piece/Item,1900,1900.0,7.550135342488429,3.58351893845611,0.0,0.0,0,0.0,Stable
+19434,40.0,101.0,In Stock,Fast Freez gel 100g,19,UTLOB PHARM,Unspecified,Pharmacy,40.0,101,In Stock,عبوة,Pack/Box,101,101.0,4.624972813284271,3.713572066704308,0.0,0.0,0,0.0,Stable
+19439,25.0,1000.0,In Stock,(Rotamind omega 3 30 Soft Gelatin Capsules),43,UTLOB PHARM,Unspecified,Pharmacy,25.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.258096538021482,0.0,0.0,0,0.0,Stable
+19448,31.0,1699.0,In Stock,(Vita Launch Orange flavor 120 ml),34,UTLOB PHARM,Unspecified,Pharmacy,31.0,1699,In Stock,عبوة,Pack/Box,1699,1699.0,7.438383530044307,3.4657359027997265,0.0,0.0,0,0.0,Stable
+20298,35.0,92.0,In Stock,شاورما سوري | O2,16,O2,Unspecified,Other,35.0,92,In Stock,Unspecified,Unspecified,92,92.0,4.532599493153256,3.58351893845611,0.0,0.0,0,0.0,Stable
+20318,35.0,1000.0,In Stock,طعجة فونجي دجاج,15,مطعم مزات,Unspecified,Restaurant,35.0,1000,In Stock,قطعة,Piece/Item,1000,1000.0,6.90875477931522,3.58351893845611,0.0,0.0,0,0.0,Stable
+20495,22.0,100.0,In Stock,ربع دجاجة مع الأرز,18,مطعم الملكي,النصيرات,Restaurant,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+20508,80.0,114.0,In Stock,فتة عائلية مع كيلو لحم عجل موز,30,مطعم الملكي,النصيرات,Restaurant,80.0,114,In Stock,Unspecified,Unspecified,114,114.0,4.74493212836325,4.394449154672439,0.0,0.0,0,0.0,Stable
+20559,35.0,34.0,In Stock,باروتشي,7,مطعم الملكي,النصيرات,Restaurant,35.0,35,In Stock,Unspecified,Unspecified,35,34.0,3.58351893845611,3.58351893845611,0.0,0.0,0,1.0,Decreased (Sold)
+20593,20.0,105.0,In Stock,فرشوحة عادي,11,مطعم الملكي,النصيرات,Restaurant,20.0,105,In Stock,Unspecified,Unspecified,105,105.0,4.663439094112067,3.044522437723423,0.0,0.0,0,0.0,Stable
+20596,18.0,148.0,In Stock,آيس لاتيه / آيس كافيه,21,مطعم الملكي,النصيرات,Restaurant,18.0,148,In Stock,Unspecified,Unspecified,148,148.0,5.003946305945459,2.9444389791664403,0.0,0.0,0,0.0,Stable
+20646,29.0,100.0,In Stock,ايس لوتس,8,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4011973816621555,0.0,0.0,0,0.0,Stable
+20667,160.0,0.0,Removed / Unavailable,بيتزا مارجريتا,14,مزاج,Unspecified,Restaurant,12.0,998,In Stock,قطعة,Piece/Item,998,0.0,6.906754778648554,2.5649493574615367,148.0,1233.3333333333335,1,998.0,Out of Stock / Removed
+20702,160.0,0.0,Removed / Unavailable,ميلك شيك كلاسيك (شوكولاه),25,مزاج,Unspecified,Restaurant,17.0,983,In Stock,عبوة,Pack/Box,983,0.0,6.891625897052253,2.8903717578961645,143.0,841.1764705882354,1,983.0,Out of Stock / Removed
+20703,160.0,0.0,Removed / Unavailable,ميلك شيك كلاسيك (فراولة),24,مزاج,Unspecified,Restaurant,17.0,995,In Stock,عبوة,Pack/Box,995,0.0,6.903747257584598,2.8903717578961645,143.0,841.1764705882354,1,995.0,Out of Stock / Removed
+20725,160.0,0.0,Removed / Unavailable,سولتد كراميل كابتشينو,21,مزاج,Unspecified,Restaurant,25.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,3.258096538021482,135.0,540.0,1,1000.0,Out of Stock / Removed
+20758,15.0,1000.0,In Stock,طحين,4,عطارات بلبل,Unspecified,Supermarket,15.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.772588722239781,0.0,0.0,0,0.0,Stable
+20806,70.0,98.0,In Stock,سلمون ناتا,10,مطعم طلة بحر,Unspecified,Restaurant,70.0,98,In Stock,Unspecified,Unspecified,98,98.0,4.59511985013459,4.2626798770413155,0.0,0.0,0,0.0,Stable
+20812,7.0,97.0,In Stock,بقدونسية,8,مطعم طلة بحر,Unspecified,Restaurant,7.0,97,In Stock,Unspecified,Unspecified,97,97.0,4.584967478670572,2.0794415416798357,0.0,0.0,0,0.0,Stable
+20879,20.0,1000.0,In Stock,موس تشوكليت,11,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,20.0,1000,In Stock,قطعة,Piece/Item,1000,1000.0,6.90875477931522,3.044522437723423,0.0,0.0,0,0.0,Stable
+21142,40.0,999.0,In Stock,فتة لحم عجل,11,مطعم بلدنا,Unspecified,Restaurant,40.0,999,In Stock,Unspecified,Unspecified,999,999.0,6.907755278982137,3.713572066704308,0.0,0.0,0,0.0,Stable
+21144,50.0,996.0,In Stock,منسف بلحم الضاني,16,مطعم بلدنا,Unspecified,Restaurant,50.0,996,In Stock,Unspecified,Unspecified,996,996.0,6.904750769961838,3.9318256327243257,0.0,0.0,0,0.0,Stable
+21159,20.0,997.0,In Stock,بيتزا خضار,10,مطعم بلدنا,Unspecified,Restaurant,20.0,997,In Stock,قطعة,Piece/Item,997,997.0,6.905753276311464,3.044522437723423,0.0,0.0,0,0.0,Stable
+21215,25.0,10000.0,In Stock,ميلك شيك,8,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,25.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.258096538021482,0.0,0.0,0,0.0,Stable
+25549,40.0,9996.0,In Stock,وجبة مشاوي,10,مطعم التايلندي,Unspecified,Restaurant,40.0,9996,In Stock,عبوة,Pack/Box,9996,9996.0,9.210040326967182,3.713572066704308,0.0,0.0,0,0.0,Stable
+25570,35.0,9984.0,In Stock,الفطيرة الذهبية,15,مطعم التايلندي,Unspecified,Restaurant,35.0,9984,In Stock,قطعة,Piece/Item,9984,9984.0,9.208839245849916,3.58351893845611,0.0,0.0,0,0.0,Stable
+25573,30.0,9998.0,In Stock,بيتزا شاورما وسط,16,مطعم التايلندي,Unspecified,Restaurant,30.0,9998,In Stock,قطعة,Piece/Item,9998,9998.0,9.21024036697585,3.4339872044851463,0.0,0.0,0,0.0,Stable
+25587,35.0,20.0,In Stock,وافل,4,مطعم التايلندي,Unspecified,Restaurant,35.0,20,In Stock,قطعة,Piece/Item,20,20.0,3.044522437723423,3.58351893845611,0.0,0.0,0,0.0,Stable
+25669,28.0,10000.0,In Stock,كباب اضنة,9,مطعم أضنة-Adana,Unspecified,Restaurant,28.0,10000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,3.367295829986474,0.0,0.0,0,0.0,Stable
+25704,30.0,1000.0,In Stock,برجر تشيز,9,بيسترو عرفات,Unspecified,Restaurant,30.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.4339872044851463,0.0,0.0,0,0.0,Stable
+27922,40.0,9999.0,In Stock,بابا كريسبي,11,أوركا,Unspecified,Other,40.0,9999,In Stock,عبوة,Pack/Box,9999,9999.0,9.210340371976184,3.713572066704308,0.0,0.0,0,0.0,Stable
+27924,40.0,10000.0,In Stock,فرايز أند تشيكن ساندوتش,23,أوركا,Unspecified,Other,40.0,10000,In Stock,Unspecified,Unspecified,10000,10000.0,9.210440366976517,3.713572066704308,0.0,0.0,0,0.0,Stable
+31557,6.0,93.0,In Stock,كوسا,4,UTLOB MART,Unspecified,Supermarket,6.5,94,In Stock,Unspecified,Unspecified,94,93.0,4.553876891600541,2.0149030205422647,-0.5,-7.6923076923076925,1,1.0,Decreased (Sold)
+32351,45.0,999.0,In Stock,أساور بالجبنة,13,Lamma,Unspecified,Restaurant,45.0,999,In Stock,عبوة,Pack/Box,999,999.0,6.907755278982137,3.828641396489095,0.0,0.0,0,0.0,Stable
+33177,50.0,100.0,In Stock,مشكل نابلسية عربية,18,حلويات ساق الله,Unspecified,Bakery,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+33220,10.0,100.0,In Stock,ايس كريم نسكافيه,16,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+33229,20.0,100.0,In Stock,ميلك شيك سنيكرز,15,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+33281,4.0,100.0,In Stock,مشاوي,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33314,4.0,100.0,In Stock,شطة ناعمة,9,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33315,4.0,100.0,In Stock,شطة قرون,8,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33318,4.0,100.0,In Stock,بيتزا,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33322,4.0,100.0,In Stock,مرمية,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33334,4.0,100.0,In Stock,بابونج,6,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33344,15.0,100.0,In Stock,نوتيلا كيك,10,محمص أبو إسكندر,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+33871,22.0,100.0,In Stock,آيس كراميل,10,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+33877,22.0,100.0,In Stock,نوتيلا,6,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+34011,38.0,38.0,In Stock,تشكن كاري,9,Grillin,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified,38,38.0,3.6635616461296463,3.6635616461296463,0.0,0.0,0,0.0,Stable
+34039,10.0,30.0,In Stock,ذرة بالمايونيز,14,Grillin,Unspecified,Restaurant,10.0,30,In Stock,Unspecified,Unspecified,30,30.0,3.4339872044851463,2.3978952727983707,0.0,0.0,0,0.0,Stable
+34046,3.0,30.0,In Stock,صوص ثومية,9,Grillin,Unspecified,Restaurant,3.0,30,In Stock,Unspecified,Unspecified,30,30.0,3.4339872044851463,1.3862943611198906,0.0,0.0,0,0.0,Stable
+34055,16.0,50.0,In Stock,هوت شوكليت,10,Coffe Box,Unspecified,Restaurant,16.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.833213344056216,0.0,0.0,0,0.0,Stable
+34063,5.0,50.0,In Stock,شاي,3,Coffe Box,Unspecified,Restaurant,5.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.791759469228055,0.0,0.0,0,0.0,Stable
+34078,15.0,50.0,In Stock,كيك لوتس,8,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.772588722239781,0.0,0.0,0,0.0,Stable
+34080,10.0,50.0,In Stock,كيك كراميل,10,Coffe Box,Unspecified,Restaurant,10.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.3978952727983707,0.0,0.0,0,0.0,Stable
+34088,38.0,38.0,In Stock,بي. بي. كيو برجر,16,Street Burger,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified,38,38.0,3.6635616461296463,3.6635616461296463,0.0,0.0,0,0.0,Stable
+34379,35.0,996.0,In Stock,ساندويش توسكانا راب,19,davinci coffe,Unspecified,Restaurant,35.0,996,In Stock,قطعة,Piece/Item,996,996.0,6.904750769961838,3.58351893845611,0.0,0.0,0,0.0,Stable
+35312,7.0,7.0,In Stock,منقوشة زعتر وجبنة صفراء,23,بيتزا هب Pizza Hub,Unspecified,Restaurant,7.0,7,In Stock,Unspecified,Unspecified,7,7.0,2.0794415416798357,2.0794415416798357,0.0,0.0,0,0.0,Stable
+35313,18.0,18.0,In Stock,تشيز مشروم,10,بيتزا هب Pizza Hub,Unspecified,Restaurant,18.0,18,In Stock,Unspecified,Unspecified,18,18.0,2.9444389791664403,2.9444389791664403,0.0,0.0,0,0.0,Stable
+35320,20.0,19.0,In Stock,بيتزا ذرة,9,بيتزا هب Pizza Hub,Unspecified,Restaurant,20.0,19,In Stock,Unspecified,Unspecified,19,19.0,2.995732273553991,3.044522437723423,0.0,0.0,0,0.0,Stable
+36286,50.0,100.0,In Stock,جناح دجاج,9,Ajwaa,Unspecified,Other,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+36316,25.0,100.0,In Stock,نمورة,5,Ajwaa,Unspecified,Other,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+36318,40.0,100.0,In Stock,بسبوسة لوتس,11,Ajwaa,Unspecified,Other,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+36666,30.0,98.0,In Stock,كيلو جناح,9,السعادة شعفوط,دير البلح,Bakery,30.0,99,In Stock,Unspecified,Unspecified,99,98.0,4.605170185988092,3.4339872044851463,0.0,0.0,0,1.0,Decreased (Sold)
+36678,10.0,100.0,In Stock,سلطة بالطحينية,14,السعادة شعفوط,دير البلح,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+36836,7.0,1000.0,In Stock,صوص رومية,9,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.0794415416798357,0.0,0.0,0,0.0,Stable
+36933,25.0,100.0,In Stock,وافل نوتيلا,11,مطعم إيوان,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+36950,40.0,100.0,In Stock,تشيكن فرايز,11,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+36969,4.0,100.0,In Stock,ثوم حار,7,سنونو,Unspecified,Restaurant,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+36993,8.0,100.0,In Stock,اسبرسو,6,مطعم إيوان,Unspecified,Restaurant,8.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+37016,6.0,100.0,In Stock,علبة حمص صغيرة,14,نمر عكيلة,Unspecified,Other,6.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+37031,8.0,100.0,In Stock,بيتا كبدة,9,نمر عكيلة,Unspecified,Other,8.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+37232,20.0,100.0,In Stock,سلطة وليمة,10,وليمة,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+37292,18.0,100.0,In Stock,كنافة ايس كريم,14,فايب كافي,Unspecified,Other,18.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+37314,20.0,100.0,In Stock,موكا كافيه,10,فايب كافي,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+37315,17.0,100.0,In Stock,كافيه لاتيه,11,فايب كافي,Unspecified,Other,17.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.8903717578961645,0.0,0.0,0,0.0,Stable
+37383,160.0,0.0,Removed / Unavailable,كباب خضار,9,مزاج,Unspecified,Restaurant,80.0,100,In Stock,كجم,Weight,100,0.0,4.61512051684126,4.394449154672439,80.0,100.0,1,100.0,Out of Stock / Removed
+37448,10.0,100.0,In Stock,فرشوحة شاورما,13,البركة,دير البلح,Other,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+37487,3.5,70.0,In Stock,برتقال - جودة ممتازة,20,UTLOB MART,Unspecified,Supermarket,3.5,82,In Stock,Unspecified,Unspecified,82,70.0,4.418840607796598,1.5040773967762742,0.0,0.0,0,12.0,Decreased (Sold)
+38185,7.0,50.0,In Stock,مبرومة بالعجوة,14,مجموعة مخابز اليازجي,Unspecified,Bakery,7.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.0794415416798357,0.0,0.0,0,0.0,Stable
+38186,6.0,50.0,In Stock,برازق بالسمسم,13,مجموعة مخابز اليازجي,Unspecified,Bakery,6.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.9459101490553132,0.0,0.0,0,0.0,Stable
+38241,35.0,48.0,In Stock,كالزوني دجاج,12,Ajwaa,Unspecified,Other,35.0,48,In Stock,Unspecified,Unspecified,48,48.0,3.8918202981106265,3.58351893845611,0.0,0.0,0,0.0,Stable
+38272,2.0,100.0,In Stock,قلم حبر  سائل BINBAO,20,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+38282,3.0,100.0,In Stock,قلم تحديد ماركر - روج,21,مكتبة حلاوة,Unspecified,Stationery,3.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+38305,20.0,100.0,In Stock,أجندة نوت بوك غلاف فاخر,23,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+38314,20.0,100.0,In Stock,خرامة أوراق,11,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+38377,300.0,50.0,In Stock,جهاز الالتراسونيك,17,Complete Store,Unspecified,Other,300.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,5.707110264748875,0.0,0.0,0,0.0,Stable
+38392,1.0,192.0,In Stock,قلم سن رايز / مستر بن,21,مكتبة حلاوة,Unspecified,Stationery,1.0,192,In Stock,Unspecified,Unspecified,192,192.0,5.262690188904886,0.6931471805599453,0.0,0.0,0,0.0,Stable
+38482,35.0,998.0,In Stock,Carnvita forte 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,35.0,998,In Stock,Unspecified,Unspecified,998,998.0,6.906754778648554,3.58351893845611,0.0,0.0,0,0.0,Stable
+38546,20.0,1997.0,In Stock,Folic acid 5mg 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,20.0,1997,In Stock,عبوة,Pack/Box,1997,1997.0,7.599901959208498,3.044522437723423,0.0,0.0,0,0.0,Stable
+38625,12.0,100.0,In Stock,انجاص,5,عمو عماد خضروات وفواكه,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,-3.0,-20.0,1,0.0,Stable
+38651,7.0,100.0,In Stock,بطاطا,5,عمو عماد خضروات وفواكه,Unspecified,Supermarket,7.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41007,10.0,98.0,In Stock,ملفوف ابيض,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,99,In Stock,Unspecified,Unspecified,99,98.0,4.605170185988092,2.3978952727983707,0.0,0.0,0,1.0,Decreased (Sold)
+41069,6.0,100.0,In Stock,ذرة حلوة امريكانا 400 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+41091,6.0,100.0,In Stock,لحمة عيدان/مرتديلا/  مدخنة 200 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+41137,1.0,100.0,In Stock,صلصة بيونير 70 جم,17,بيت الجملة ماركت,دير البلح,Supermarket,1.0,100,In Stock,كيس,Bag/Bundle,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+41172,20.0,100.0,In Stock,دقة ابو حميد كرتون 500 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+41219,5.0,99.0,In Stock,سحلب سعد الدين 125 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,99,In Stock,علبة,Pack/Box,99,99.0,4.605170185988092,1.791759469228055,0.0,0.0,0,0.0,Stable
+41228,4.0,100.0,In Stock,حلاوة نواعم 80 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,4.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+41274,2.0,100.0,In Stock,توابل شيبس سعد الدين,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+41288,15.0,100.0,In Stock,دبس تركي 1000 جم,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41291,6.0,99.0,In Stock,شتوي 6 حبات,11,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,99.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,1.0,Decreased (Sold)
+41303,15.0,100.0,In Stock,بسكويت جولون Ronditas 186 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41327,5.0,100.0,In Stock,اندومي كوري 65 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+41332,7.0,99.0,In Stock,بطاطا حلوة,10,بيت الجملة ماركت,دير البلح,Supermarket,7.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41357,27.0,100.0,In Stock,صدر حبش,7,سوبر ماركت بيت الجملة,Unspecified,Supermarket,27.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.332204510175204,0.0,0.0,0,0.0,Stable
+41484,100.0,100.0,In Stock,كريم سيبوم من بيوديرما,22,سوافيه كوزمتكس,Unspecified,Perfumer,100.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,4.61512051684126,0.0,0.0,0,0.0,Stable
+41581,90.0,3.0,In Stock,مسحوق غسيل اريال 9 كجم,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,90.0,3,In Stock,كيس,Bag/Bundle,3,3.0,1.3862943611198906,4.51085950651685,0.0,0.0,0,0.0,Stable
+41594,12.0,7.0,In Stock,فول حب 1 كيلو,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,7,In Stock,Unspecified,Unspecified,7,7.0,2.0794415416798357,2.5649493574615367,0.0,0.0,0,0.0,Stable
+41608,21.0,13.0,In Stock,مرتديلا سنيورة بقري 500 جرام,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,21.0,13,In Stock,حبة,Piece/Item,13,13.0,2.639057329615259,3.091042453358316,0.0,0.0,0,0.0,Stable
+41637,30.0,100.0,In Stock,شمسية أطفال  اشكال دزني,23,مكتبة حلاوة,Unspecified,Stationery,30.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+41652,27.0,100.0,In Stock,تيراميسو,8,davinci coffe,Unspecified,Restaurant,27.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.332204510175204,0.0,0.0,0,0.0,Stable
+41684,15.0,100.0,In Stock,نمورة باللوز,12,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41732,200.0,100.0,In Stock,SVR B Ampoule Hydra 30ml,24,صيدلية الترا ليان,Unspecified,Pharmacy,200.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,5.303304908059076,0.0,0.0,0,0.0,Stable
+41742,100.0,100.0,In Stock,Jamieson Magnesium 250 mg,25,صيدلية الترا ليان,Unspecified,Pharmacy,100.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.61512051684126,0.0,0.0,0,0.0,Stable
+41755,50.0,100.0,In Stock,Ridlice spray,13,صيدلية الترا ليان,Unspecified,Pharmacy,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+42284,1.0,100.0,In Stock,هوت تشوكليت كوفي كرون18.5 جم,28,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,اصبع,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42300,2.0,100.0,In Stock,ورق محارم بيونير 80 جم,22,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42311,1.0,100.0,In Stock,مسحوق غسيل اوكسي 50 جم,22,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42321,2.5,100.0,In Stock,محارم روزي,10,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.252762968495368,0.0,0.0,0,0.0,Stable
+42349,1.0,100.0,In Stock,بيجلا مقرمش 12 جم,17,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42367,14.0,100.0,In Stock,شامبو +بلسم كيف 700 مل,22,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.639057329615259,1.0,7.6923076923076925,1,0.0,Stable
+42382,11.5,98.0,In Stock,بندورة بلدية,12,ديريال مول,دير البلح,Supermarket,10.5,100,In Stock,Unspecified,Unspecified,100,98.0,4.61512051684126,2.4423470353692043,1.0,9.523809523809524,1,2.0,Decreased (Sold)
+42396,2.5,96.0,In Stock,جبنة فيتا بريجو 250 مل,22,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,قطعة,Piece/Item,100,96.0,4.61512051684126,1.252762968495368,0.0,0.0,0,4.0,Decreased (Sold)
+42436,1.0,100.0,In Stock,شوكولاتة تورن كرانشي 32 جم,26,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42465,10.0,100.0,In Stock,ليف جلي شايني 6 قـ,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42657,10.0,100.0,In Stock,سمنة بيونير 700 جم,18,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.4849066497880004,-1.0,-9.090909090909092,1,0.0,Stable
+42664,11.0,100.0,In Stock,شاي مري لاند 100 فتلة,21,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.4849066497880004,0.0,0.0,0,0.0,Stable
+42667,1.0,100.0,In Stock,مسطرة جدول 30 سم,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42692,1.0,100.0,In Stock,كابتشينو محبوبة 25 جم,21,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,كيس,Bag/Bundle,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42697,1.0,98.0,In Stock,مصاصة اشكال BBW,15,ديريال مول,دير البلح,Supermarket,1.0,98,In Stock,بكيت,Pack/Box,98,98.0,4.59511985013459,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42739,0.5,100.0,In Stock,كابتشينو 25 جم توب كورن,23,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42746,7.0,100.0,In Stock,كاتشب هاينز 195جرام,19,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,بظاظ,Other,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42769,4.0,94.0,In Stock,شيبس شيبسي 60 جم,16,ديريال مول,دير البلح,Supermarket,4.0,95,In Stock,باكو,Pack/Box,95,94.0,4.564348191467836,1.6094379124341003,0.0,0.0,0,1.0,Decreased (Sold)
+42814,2.0,99.0,In Stock,كراكر مخدات70 جم,16,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,باكو,Pack/Box,99,99.0,4.605170185988092,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42818,1.0,100.0,In Stock,شوكلاتة توركو شوكوفيست 30 جم,28,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42845,5.0,100.0,In Stock,مربى فيتراك 230 جم,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42878,11.0,100.0,In Stock,جناح دجاج,9,ديريال مول,دير البلح,Supermarket,8.5,100,In Stock,وزن,Weight,100,100.0,4.61512051684126,2.2512917986064953,2.5,29.411764705882355,1,0.0,Stable
+42891,25.0,100.0,In Stock,مسحوق غسيل 3 كيلو ABC,21,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,كيس,Bag/Bundle,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+42921,1.0,99.0,In Stock,بسكويت جيزي مالح 70 جم,22,ديريال مول,دير البلح,Supermarket,1.0,99,In Stock,باكو,Pack/Box,99,99.0,4.605170185988092,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42923,28.0,100.0,In Stock,جاط عجين ستانلس 40 سم,21,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+42926,22.0,100.0,In Stock,ممراح أولكر شوكو كريم 650 جم,28,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+42972,1.0,100.0,In Stock,بسكويت جود دي 52 جم,19,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+43001,24.0,100.0,In Stock,سوس نفل,7,ديريال مول,دير البلح,Supermarket,24.0,100,In Stock,وزن,Weight,100,100.0,4.61512051684126,3.2188758248682006,0.0,0.0,0,0.0,Stable
+43041,7.0,100.0,In Stock,زيتون جرجير بريشن 200 جم,24,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+43063,5.0,100.0,In Stock,بندانة مسكرة,12,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+43169,3.0,100.0,In Stock,بسكويت بون تايم 137 جم,22,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+43184,5.0,100.0,In Stock,بهارات ابو اسكندر,17,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+43199,10.0,100.0,In Stock,شامبو فلكير 750 مل,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+43210,18.0,100.0,In Stock,صواني تقديم شاي مدور كبير,25,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+43211,48.0,100.0,In Stock,طقم فناجين قهوة ماربل مع صحون 6 قـ,34,ديريال مول,دير البلح,Supermarket,48.0,100,In Stock,طقم,Pack/Box,100,100.0,4.61512051684126,3.8918202981106265,0.0,0.0,0,0.0,Stable
+43227,14.0,100.0,In Stock,مضرب سيلكون كريستال وسط,23,ديريال مول,دير البلح,Supermarket,14.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.70805020110221,0.0,0.0,0,0.0,Stable
+43265,20.0,100.0,In Stock,شفاط انف اونلي,14,صيدلية الترا ليان,Unspecified,Pharmacy,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+43270,15.0,100.0,In Stock,هوت شوكلت,9,محمص أبو إسكندر,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+43287,15.0,56.0,In Stock,مرتديلا طيرة تسفي 450 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,56,In Stock,اصبع,Piece/Item,56,56.0,4.04305126783455,2.772588722239781,0.0,0.0,0,0.0,Stable
+43290,21.0,186.0,In Stock,مرتديلا سنيورة حبش 500 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,21.0,186,In Stock,حبة,Piece/Item,186,186.0,5.231108616854587,3.091042453358316,0.0,0.0,0,0.0,Stable
+43295,13.0,24.0,In Stock,مايونيز ابريل 300 م,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,24,In Stock,علبة,Pack/Box,24,24.0,3.2188758248682006,2.639057329615259,0.0,0.0,0,0.0,Stable
+43298,10.0,140.0,In Stock,دقة بيت الكرم 250 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,141,In Stock,باكو,Pack/Box,141,140.0,4.955827057601261,2.3978952727983707,0.0,0.0,0,1.0,Decreased (Sold)
+43324,7.0,144.0,In Stock,مكسرات خليجية ابو اسكندر 200 جم,31,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,146,In Stock,200 جم,Weight,146,144.0,4.990432586778736,2.0794415416798357,0.0,0.0,0,2.0,Decreased (Sold)
+43346,7.0,503.0,In Stock,خبز 1 كيلو,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,503,In Stock,باكو,Pack/Box,503,503.0,6.222576268071369,2.0794415416798357,0.0,0.0,0,0.0,Stable
+43379,10.0,100.0,In Stock,شوكو ساخن,9,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+43420,7.0,100.0,In Stock,كاسات بوب كورن,14,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+43474,5.0,50.0,In Stock,فول مجروش,9,ديريال مول,دير البلح,Supermarket,8.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.1972245773362196,-3.0,-37.5,1,0.0,Stable
+43524,11.0,37.0,In Stock,زهورات ابو حميد 250 جم,22,بيت الجملة ماركت,دير البلح,Supermarket,11.0,37,In Stock,باكو,Pack/Box,37,37.0,3.6375861597263857,2.4849066497880004,0.0,0.0,0,0.0,Stable
+20313,40.0,1000.0,In Stock,سترامبولي,9,مطعم مزات,Unspecified,Restaurant,40.0,1000,In Stock,قطعة,Piece/Item,1000,1000.0,6.90875477931522,3.713572066704308,0.0,0.0,0,0.0,Stable
+20319,30.0,98.0,In Stock,طعجة شنيتسل,11,مطعم مزات,Unspecified,Restaurant,30.0,98,In Stock,Unspecified,Unspecified,98,98.0,4.59511985013459,3.4339872044851463,0.0,0.0,0,0.0,Stable
+20344,22.0,1000.0,In Stock,بيتزا سويس,10,مطعم مزات,Unspecified,Restaurant,22.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.1354942159291497,0.0,0.0,0,0.0,Stable
+20365,53.0,1000.0,In Stock,سكلوبيني,8,مطعم مزات,Unspecified,Restaurant,53.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.9889840465642745,0.0,0.0,0,0.0,Stable
+20372,45.0,1000.0,In Stock,دجاج بالكاري,12,مطعم مزات,Unspecified,Restaurant,45.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.828641396489095,0.0,0.0,0,0.0,Stable
+20379,10.0,997.0,In Stock,شيبس,4,مطعم مزات,Unspecified,Restaurant,10.0,997,In Stock,Unspecified,Unspecified,997,997.0,6.905753276311464,2.3978952727983707,0.0,0.0,0,0.0,Stable
+20380,5.0,1000.0,In Stock,صوص مزات,8,مطعم مزات,Unspecified,Restaurant,5.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,1.791759469228055,0.0,0.0,0,0.0,Stable
+20477,25.0,67.0,In Stock,وافل فاخر,9,مطعم الملكي,النصيرات,Restaurant,25.0,67,In Stock,Unspecified,Unspecified,67,67.0,4.219507705176107,3.258096538021482,0.0,0.0,0,0.0,Stable
+20487,12.0,118.0,In Stock,كأس تيراميسو | الملكي,21,مطعم الملكي,النصيرات,Restaurant,12.0,118,In Stock,Unspecified,Unspecified,118,118.0,4.77912349311153,2.5649493574615367,0.0,0.0,0,0.0,Stable
+20497,45.0,109.0,In Stock,نصف دجاجة بالخضار,17,مطعم الملكي,النصيرات,Restaurant,45.0,109,In Stock,Unspecified,Unspecified,109,109.0,4.700480365792417,3.828641396489095,0.0,0.0,0,0.0,Stable
+20512,80.0,200.0,In Stock,نصف دجاجة بالخضار  حراري,24,مطعم الملكي,النصيرات,Restaurant,80.0,200,In Stock,Unspecified,Unspecified,200,200.0,5.303304908059076,4.394449154672439,0.0,0.0,0,0.0,Stable
+20517,80.0,119.0,In Stock,دجاجة مسخن فلسطيني أصيل,23,مطعم الملكي,النصيرات,Restaurant,80.0,119,In Stock,Unspecified,Unspecified,119,119.0,4.787491742782046,4.394449154672439,0.0,0.0,0,0.0,Stable
+20550,30.0,231.0,In Stock,بيتزا ذرة وسط,13,مطعم الملكي,النصيرات,Restaurant,30.0,231,In Stock,Unspecified,Unspecified,231,231.0,5.44673737166631,3.4339872044851463,0.0,0.0,0,0.0,Stable
+20554,35.0,90.0,In Stock,تشيكن بيتزا,11,مطعم الملكي,النصيرات,Restaurant,35.0,90,In Stock,Unspecified,Unspecified,90,90.0,4.51085950651685,3.58351893845611,0.0,0.0,0,0.0,Stable
+20585,45.0,13.0,In Stock,نابلسية شاورما,14,مطعم الملكي,النصيرات,Restaurant,45.0,13,In Stock,Unspecified,Unspecified,13,13.0,2.639057329615259,3.828641396489095,0.0,0.0,0,0.0,Stable
+20598,18.0,149.0,In Stock,موهيتو منعش,11,مطعم الملكي,النصيرات,Restaurant,18.0,149,In Stock,Unspecified,Unspecified,149,149.0,5.0106352940962555,2.9444389791664403,0.0,0.0,0,0.0,Stable
+20601,23.0,100.0,In Stock,دبل شوت,7,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1780538303479458,0.0,0.0,0,0.0,Stable
+20603,14.0,100.0,In Stock,قهوة كابريسو بالهيل,19,كابريسو كافيه,Unspecified,Restaurant,14.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.70805020110221,0.0,0.0,0,0.0,Stable
+20604,20.0,100.0,In Stock,امريكانو,8,كابريسو كافيه,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+20605,23.0,100.0,In Stock,كراميل مكياتو,13,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1780538303479458,0.0,0.0,0,0.0,Stable
+20612,20.0,100.0,In Stock,كورتادو,7,كابريسو كافيه,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+20613,23.0,100.0,In Stock,هوت لوتس,8,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1780538303479458,0.0,0.0,0,0.0,Stable
+20624,23.0,100.0,In Stock,موهيتو مكس كابريسو,18,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1780538303479458,0.0,0.0,0,0.0,Stable
+20626,34.0,100.0,In Stock,ميلك شيك موكا,13,كابريسو كافيه,Unspecified,Restaurant,34.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.5553480614894135,0.0,0.0,0,0.0,Stable
+20627,28.0,100.0,In Stock,ميلك شيك شوكلاته,16,كابريسو كافيه,Unspecified,Restaurant,28.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+20635,34.0,100.0,In Stock,ميلك شيك مستكة بالفستق الحلبي,29,كابريسو كافيه,Unspecified,Restaurant,34.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.5553480614894135,0.0,0.0,0,0.0,Stable
+20641,25.0,100.0,In Stock,ايس لاتيه فانيلا,16,كابريسو كافيه,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+20643,25.0,100.0,In Stock,ايس لاتيه بندق,14,كابريسو كافيه,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+20645,25.0,89.0,In Stock,ايس سبانش لاتيه,15,كابريسو كافيه,Unspecified,Restaurant,25.0,89,In Stock,Unspecified,Unspecified,89,89.0,4.499809670330265,3.258096538021482,0.0,0.0,0,0.0,Stable
+20648,29.0,100.0,In Stock,ايس موكا,8,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4011973816621555,0.0,0.0,0,0.0,Stable
+20649,29.0,100.0,In Stock,ايس وايت موكا,13,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4011973816621555,0.0,0.0,0,0.0,Stable
+20651,29.0,100.0,In Stock,فرابيه شوكلاته,14,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4011973816621555,0.0,0.0,0,0.0,Stable
+20655,20.0,500.0,In Stock,أعشاب حرق دهون,14,عطارات بلبل,Unspecified,Supermarket,20.0,500,In Stock,عبوة,Pack/Box,500,500.0,6.2166061010848646,3.044522437723423,0.0,0.0,0,0.0,Stable
+20657,20.0,999.0,In Stock,أعشاب  تخسيس,12,عطارات بلبل,Unspecified,Supermarket,20.0,999,In Stock,عبوة,Pack/Box,999,999.0,6.907755278982137,3.044522437723423,0.0,0.0,0,0.0,Stable
+20662,20.0,998.0,In Stock,أعشاب الهندباء,14,عطارات بلبل,Unspecified,Supermarket,20.0,998,In Stock,عبوة,Pack/Box,998,998.0,6.906754778648554,3.044522437723423,0.0,0.0,0,0.0,Stable
+20663,20.0,1000.0,In Stock,اعشاب إلتهابات,14,عطارات بلبل,Unspecified,Supermarket,20.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.044522437723423,0.0,0.0,0,0.0,Stable
+20665,160.0,0.0,Removed / Unavailable,بيتزا خضار,10,مزاج,Unspecified,Restaurant,12.0,937,In Stock,قطعة,Piece/Item,937,0.0,6.843749949006225,2.5649493574615367,148.0,1233.3333333333335,1,937.0,Out of Stock / Removed
+20674,160.0,0.0,Removed / Unavailable,تشيكن باربكيو,13,مزاج,Unspecified,Restaurant,20.0,990,In Stock,قطعة,Piece/Item,990,0.0,6.898714534329988,3.044522437723423,140.0,700.0,1,990.0,Out of Stock / Removed
+20684,160.0,0.0,Removed / Unavailable,تونا,4,مزاج,Unspecified,Restaurant,16.0,999,In Stock,قطعة,Piece/Item,999,0.0,6.907755278982137,2.833213344056216,144.0,900.0,1,999.0,Out of Stock / Removed
+20695,160.0,0.0,Removed / Unavailable,بيتزا مكس,9,مزاج,Unspecified,Restaurant,15.0,976,In Stock,قطعة,Piece/Item,976,0.0,6.884486652042782,2.772588722239781,145.0,966.6666666666666,1,976.0,Out of Stock / Removed
+20699,160.0,0.0,Removed / Unavailable,ايس سينامون لاتيه,17,مزاج,Unspecified,Restaurant,20.0,998,In Stock,عبوة,Pack/Box,998,0.0,6.906754778648554,3.044522437723423,140.0,700.0,1,998.0,Out of Stock / Removed
+20704,160.0,0.0,Removed / Unavailable,آيس سولتد كراميل,16,مزاج,Unspecified,Restaurant,20.0,999,In Stock,عبوة,Pack/Box,999,0.0,6.907755278982137,3.044522437723423,140.0,700.0,1,999.0,Out of Stock / Removed
+20709,160.0,0.0,Removed / Unavailable,ميلك شيك تشيز كيك,17,مزاج,Unspecified,Restaurant,22.0,9997,In Stock,عبوة,Pack/Box,9997,0.0,9.210140351973516,3.1354942159291497,138.0,627.2727272727273,1,9997.0,Out of Stock / Removed
+20728,160.0,0.0,Removed / Unavailable,شوكلاته بالكراميل,17,مزاج,Unspecified,Restaurant,17.0,999,In Stock,عبوة,Pack/Box,999,0.0,6.907755278982137,2.8903717578961645,143.0,841.1764705882354,1,999.0,Out of Stock / Removed
+20745,160.0,0.0,Removed / Unavailable,لقيمات بالنوتيلا,16,مزاج,Unspecified,Restaurant,20.0,97,In Stock,Unspecified,Unspecified,97,0.0,4.584967478670572,3.044522437723423,140.0,700.0,1,97.0,Out of Stock / Removed
+20791,50.0,100.0,In Stock,شرمب فرايد,10,مطعم طلة بحر,Unspecified,Restaurant,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+20805,120.0,99.0,In Stock,فروتي ديماري,12,مطعم طلة بحر,Unspecified,Restaurant,120.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,4.795790545596741,0.0,0.0,0,0.0,Stable
+20811,20.0,98.0,In Stock,شوربة طلة بحر,13,مطعم طلة بحر,Unspecified,Restaurant,20.0,98,In Stock,Unspecified,Unspecified,98,98.0,4.59511985013459,3.044522437723423,0.0,0.0,0,0.0,Stable
+20817,35.0,100.0,In Stock,فرادورا ماري,12,مطعم طلة بحر,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+20872,25.0,2999.0,In Stock,براونيز,7,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,25.0,2999,In Stock,عبوة,Pack/Box,2999,2999.0,8.006367567650246,3.258096538021482,0.0,0.0,0,0.0,Stable
+20943,15.0,1000.0,In Stock,بودرة عرق,9,عطارات بلبل,Unspecified,Supermarket,15.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,2.772588722239781,0.0,0.0,0,0.0,Stable
+20945,160.0,0.0,Removed / Unavailable,القفطان الملكي,14,fashionista,Unspecified,Other,700.0,100,In Stock,قطعة,Piece/Item,100,0.0,4.61512051684126,6.55250788703459,-540.0,-77.14285714285715,1,100.0,Out of Stock / Removed
+20952,160.0,0.0,Removed / Unavailable,طقم 3 قطع,9,fashionista,Unspecified,Other,350.0,25,In Stock,قطعة,Piece/Item,25,0.0,3.258096538021482,5.860786223465865,-190.0,-54.285714285714285,1,25.0,Out of Stock / Removed
+20957,160.0,0.0,Removed / Unavailable,طقم,3,fashionista,Unspecified,Other,320.0,10,In Stock,قطعة,Piece/Item,10,0.0,2.3978952727983707,5.771441123130016,-160.0,-50.0,1,10.0,Out of Stock / Removed
+20962,160.0,0.0,Removed / Unavailable,فابيانو,7,fashionista,Unspecified,Other,500.0,12,In Stock,قطعة,Piece/Item,12,0.0,2.5649493574615367,6.2166061010848646,-340.0,-68.0,1,12.0,Out of Stock / Removed
+20963,160.0,0.0,Removed / Unavailable,فستان سهرة,10,fashionista,Unspecified,Other,350.0,5,In Stock,قطعة,Piece/Item,5,0.0,1.791759469228055,5.860786223465865,-190.0,-54.285714285714285,1,5.0,Out of Stock / Removed
+20965,160.0,0.0,Removed / Unavailable,اطلانطس,7,fashionista,Unspecified,Other,550.0,6,In Stock,قطعة,Piece/Item,6,0.0,1.9459101490553132,6.311734809152915,-390.0,-70.9090909090909,1,6.0,Out of Stock / Removed
+21061,10.0,9964.0,In Stock,شيبس,4,بيتزا الطابون,Unspecified,Restaurant,10.0,9968,In Stock,عبوة,Pack/Box,9968,9964.0,9.207235557022704,2.3978952727983707,0.0,0.0,0,4.0,Decreased (Sold)
+21077,10.0,5011.0,In Stock,خبز فينو | 12 حبة,17,مخبز السفراء,Unspecified,Bakery,10.0,5011,In Stock,Unspecified,Unspecified,5011,5011.0,8.51959031601596,2.3978952727983707,0.0,0.0,0,0.0,Stable
+21082,8.0,48.0,In Stock,قرشلة سادة نصف كيلو,19,Utlob-Bakery,Unspecified,Bakery,8.0,49,In Stock,Unspecified,Unspecified,49,48.0,3.912023005428146,2.1972245773362196,0.0,0.0,0,1.0,Decreased (Sold)
+21084,3.0,50.0,In Stock,غريبة,5,Utlob-Bakery,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.3862943611198906,0.0,0.0,0,0.0,Stable
+21088,4.0,20.0,In Stock,كعك بالعجوة,11,Utlob-Bakery,Unspecified,Bakery,4.0,20,In Stock,Unspecified,Unspecified,20,20.0,3.044522437723423,1.6094379124341003,0.0,0.0,0,0.0,Stable
+21090,3.0,43.0,In Stock,معجنات متعددة,13,Utlob-Bakery,Unspecified,Bakery,3.0,43,In Stock,Unspecified,Unspecified,43,43.0,3.784189633918261,1.3862943611198906,0.0,0.0,0,0.0,Stable
+21093,1.0,100.0,In Stock,خبز رقاق صاج,12,Utlob-Bakery,Unspecified,Bakery,1.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+21095,5.0,50.0,In Stock,خبز برجر ( طبة) 4 حبات,22,Utlob-Bakery,Unspecified,Bakery,5.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.791759469228055,0.0,0.0,0,0.0,Stable
+21156,30.0,4997.0,In Stock,أجنحة كريسبي (٦ قطع),20,مطعم بلدنا,Unspecified,Restaurant,30.0,4997,In Stock,عبوة,Pack/Box,4997,4997.0,8.516793111394898,3.4339872044851463,0.0,0.0,0,0.0,Stable
+21160,20.0,2000.0,In Stock,بيتزا مارجيريتا,15,مطعم بلدنا,Unspecified,Restaurant,20.0,2000,In Stock,قطعة,Piece/Item,2000,2000.0,7.601402334583733,3.044522437723423,0.0,0.0,0,0.0,Stable
+21179,45.0,998.0,In Stock,مشكل مشاوي,10,مطعم بلدنا,Unspecified,Restaurant,45.0,998,In Stock,Unspecified,Unspecified,998,998.0,6.906754778648554,3.828641396489095,0.0,0.0,0,0.0,Stable
+21201,30.0,10000.0,In Stock,كريب,4,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,30.0,10000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,3.4339872044851463,0.0,0.0,0,0.0,Stable
+25548,5.0,9986.0,In Stock,صحن شيبس (بطاطا),16,مطعم التايلندي,Unspecified,Restaurant,5.0,9987,In Stock,عبوة,Pack/Box,9987,9986.0,9.209139651399664,1.791759469228055,0.0,0.0,0,1.0,Decreased (Sold)
+25553,35.0,10000.0,In Stock,وجبة سبايسي,11,مطعم التايلندي,Unspecified,Restaurant,35.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.58351893845611,0.0,0.0,0,0.0,Stable
+25559,27.0,9999.0,In Stock,فاهيتا دجاج,11,مطعم التايلندي,Unspecified,Restaurant,27.0,9999,In Stock,قطعة,Piece/Item,9999,9999.0,9.210340371976184,3.332204510175204,0.0,0.0,0,0.0,Stable
+25560,27.0,9994.0,In Stock,ساندوتش دجاج بالذرة,19,مطعم التايلندي,Unspecified,Restaurant,27.0,9994,In Stock,قطعة,Piece/Item,9994,9994.0,9.209840246934501,3.332204510175204,0.0,0.0,0,0.0,Stable
+25563,30.0,9998.0,In Stock,اسكالوبيني,10,مطعم التايلندي,Unspecified,Restaurant,30.0,9998,In Stock,قطعة,Piece/Item,9998,9998.0,9.21024036697585,3.4339872044851463,0.0,0.0,0,0.0,Stable
+25574,25.0,1000.0,In Stock,بيتزا بالذرة,12,مطعم التايلندي,Unspecified,Restaurant,25.0,1000,In Stock,قطعة,Piece/Item,1000,1000.0,6.90875477931522,3.258096538021482,0.0,0.0,0,0.0,Stable
+25580,15.0,9999.0,In Stock,أيس بأنواعه,11,مطعم التايلندي,Unspecified,Restaurant,15.0,9999,In Stock,عبوة,Pack/Box,9999,9999.0,9.210340371976184,2.772588722239781,0.0,0.0,0,0.0,Stable
+25582,25.0,10000.0,In Stock,كوكتيل طبيعي,12,مطعم التايلندي,Unspecified,Restaurant,25.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.258096538021482,0.0,0.0,0,0.0,Stable
+25592,20.0,1000.0,In Stock,كيك دبي,7,مطعم التايلندي,Unspecified,Restaurant,20.0,1000,In Stock,قطعة,Piece/Item,1000,1000.0,6.90875477931522,3.044522437723423,0.0,0.0,0,0.0,Stable
+25609,160.0,0.0,Removed / Unavailable,وجبة مسحب فخد,13,مطعم بالميرا,Unspecified,Restaurant,40.0,48,In Stock,Unspecified,Unspecified,48,0.0,3.8918202981106265,3.713572066704308,120.0,300.0,1,48.0,Out of Stock / Removed
+25614,35.0,28.0,In Stock,تشكن بيتزا,10,مطعم بالميرا,Unspecified,Restaurant,35.0,28,In Stock,Unspecified,Unspecified,28,28.0,3.367295829986474,3.58351893845611,0.0,0.0,0,0.0,Stable
+25617,160.0,0.0,Removed / Unavailable,صحن بطاطا,9,مطعم بالميرا,Unspecified,Restaurant,10.0,130,In Stock,Unspecified,Unspecified,130,0.0,4.875197323201151,2.3978952727983707,150.0,1500.0,1,130.0,Out of Stock / Removed
+25635,25.0,999999990.0,In Stock,جناح دجاج مشوي,14,مشاوي الجرجاوي,دير البلح,Restaurant,25.0,999999992,In Stock,Unspecified,Unspecified,10000,10000.0,9.210440366976517,3.258096538021482,0.0,0.0,0,0.0,Stable
+25657,30.0,30000.0,In Stock,ألاكنج,6,مطعم أضنة-Adana,Unspecified,Restaurant,30.0,30000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,3.4339872044851463,0.0,0.0,0,0.0,Stable
+25659,30.0,10000.0,In Stock,تشيكن بيتزا,11,مطعم أضنة-Adana,Unspecified,Restaurant,30.0,10000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,3.4339872044851463,0.0,0.0,0,0.0,Stable
+25662,22.0,1000.0,In Stock,شنيتسل,6,مطعم أضنة-Adana,Unspecified,Restaurant,22.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.1354942159291497,0.0,0.0,0,0.0,Stable
+25683,12.0,118.0,In Stock,قطعة كيك,8,مطعم الملكي,النصيرات,Restaurant,12.0,118,In Stock,Unspecified,Unspecified,118,118.0,4.77912349311153,2.5649493574615367,0.0,0.0,0,0.0,Stable
+25705,35.0,1000.0,In Stock,ناشفل برجر,10,بيسترو عرفات,Unspecified,Restaurant,35.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.58351893845611,0.0,0.0,0,0.0,Stable
+27921,160.0,0.0,Removed / Unavailable,أوركا ريد فيلفيت,16,أوركا,Unspecified,Other,37.0,9999,In Stock,عبوة,Pack/Box,9999,0.0,9.210340371976184,3.6375861597263857,123.0,332.4324324324324,1,9999.0,Out of Stock / Removed
+27932,10.0,997.0,In Stock,المقبلات,8,أوركا,Unspecified,Other,10.0,997,In Stock,عبوة,Pack/Box,997,997.0,6.905753276311464,2.3978952727983707,0.0,0.0,0,0.0,Stable
+27934,20.0,999.0,In Stock,تشيز كيك,8,أوركا,Unspecified,Other,20.0,999,In Stock,قطعة,Piece/Item,999,999.0,6.907755278982137,3.044522437723423,0.0,0.0,0,0.0,Stable
+27935,25.0,9999.0,In Stock,سان سباستيان,12,أوركا,Unspecified,Other,25.0,9999,In Stock,قطعة,Piece/Item,9999,9999.0,9.210340371976184,3.258096538021482,0.0,0.0,0,0.0,Stable
+27943,25.0,1000.0,In Stock,آيس أوركا,9,أوركا,Unspecified,Other,25.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.258096538021482,0.0,0.0,0,0.0,Stable
+27944,8.0,9995.0,In Stock,مشروبات غازية,13,أوركا,Unspecified,Other,8.0,9995,In Stock,عبوة,Pack/Box,9995,9995.0,9.209940291954844,2.1972245773362196,0.0,0.0,0,0.0,Stable
+27946,31.0,9997.0,In Stock,فاير هاوس fire house,20,أوركا,Unspecified,Other,31.0,9997,In Stock,عبوة,Pack/Box,9997,9997.0,9.210140351973516,3.4657359027997265,0.0,0.0,0,0.0,Stable
+32289,5.0,76.0,In Stock,خيار - جودة ممتازة,18,UTLOB MART,Unspecified,Supermarket,5.0,84,In Stock,Unspecified,Unspecified,84,76.0,4.442651256490317,1.791759469228055,0.0,0.0,0,8.0,Decreased (Sold)
+32309,3.5,61.0,In Stock,بطاطا بلدية - جودة ممتازة,25,UTLOB MART,Unspecified,Supermarket,3.5,72,In Stock,Unspecified,Unspecified,72,61.0,4.290459441148391,1.5040773967762742,0.0,0.0,0,11.0,Decreased (Sold)
+32310,6.0,81.0,In Stock,موز - جودة ممتازة,17,UTLOB MART,Unspecified,Supermarket,5.0,87,In Stock,Unspecified,Unspecified,87,81.0,4.477336814478207,1.791759469228055,1.0,20.0,1,6.0,Decreased (Sold)
+32364,35.0,10000.0,In Stock,كالزوني,7,Lamma,Unspecified,Restaurant,35.0,10000,In Stock,قطعة,Piece/Item,10000,10000.0,9.210440366976517,3.58351893845611,0.0,0.0,0,0.0,Stable
+32366,45.0,10000.0,In Stock,بيتزا إيطالي سلامي,18,Lamma,Unspecified,Restaurant,45.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.828641396489095,0.0,0.0,0,0.0,Stable
+32372,25.0,10000.0,In Stock,ميلك شيك,8,Lamma,Unspecified,Restaurant,25.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.258096538021482,0.0,0.0,0,0.0,Stable
+32484,10.0,99999992.0,In Stock,فرشوحة كباب,11,مشاوي الجرجاوي,دير البلح,Restaurant,10.0,99999994,In Stock,Unspecified,Unspecified,10000,10000.0,9.210440366976517,2.3978952727983707,0.0,0.0,0,0.0,Stable
+33125,20.0,95.0,In Stock,بورما قشطة,10,حلويات ساق الله,Unspecified,Bakery,20.0,96,In Stock,Unspecified,Unspecified,96,95.0,4.574710978503383,3.044522437723423,0.0,0.0,0,1.0,Decreased (Sold)
+33137,160.0,0.0,Removed / Unavailable,اساور فستق,10,حلويات ساق الله,Unspecified,Bakery,35.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.58351893845611,125.0,357.14285714285717,1,100.0,Out of Stock / Removed
+33145,19.0,99.0,In Stock,عيون مشكل,9,حلويات ساق الله,Unspecified,Bakery,70.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,4.2626798770413155,-51.0,-72.85714285714285,1,0.0,Stable
+33150,160.0,0.0,Removed / Unavailable,مقطوعة,6,حلويات ساق الله,Unspecified,Bakery,45.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.828641396489095,115.0,255.55555555555554,1,100.0,Out of Stock / Removed
+33156,15.0,100.0,In Stock,وربات عين جمل,13,حلويات ساق الله,Unspecified,Bakery,60.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.110873864173311,-45.0,-75.0,1,0.0,Stable
+33160,160.0,0.0,Removed / Unavailable,بلورية شكولاتة,14,حلويات ساق الله,Unspecified,Bakery,150.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,5.017279836814924,10.0,6.666666666666667,1,100.0,Out of Stock / Removed
+33190,35.0,100.0,In Stock,بيتي فور ميزرا,14,حلويات ساق الله,Unspecified,Bakery,35.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+33210,20.0,100.0,In Stock,لقيمات,6,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+33211,40.0,100.0,In Stock,لقيمات سبشل,11,حلويات ساق الله,Unspecified,Bakery,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+33212,10.0,100.0,In Stock,ايس كيك,7,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+33217,10.0,100.0,In Stock,ايس كريم عربية,14,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+33218,10.0,100.0,In Stock,ايس كريم لوتس,13,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+33224,20.0,100.0,In Stock,ميلك شيك فانيليا وشوكلاتة,25,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+33241,64.0,100.0,In Stock,فستق حلبي محمص,14,محمص أبو إسكندر,Unspecified,Supermarket,68.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.23410650459726,-4.0,-5.88235294117647,1,0.0,Stable
+33251,32.0,100.0,In Stock,فول محمص,8,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4965075614664802,0.0,0.0,0,0.0,Stable
+33252,32.0,100.0,In Stock,قضامة حلوة,10,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4965075614664802,0.0,0.0,0,0.0,Stable
+33254,24.0,100.0,In Stock,فول سوداني مقشر,15,محمص أبو إسكندر,Unspecified,Supermarket,24.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.2188758248682006,0.0,0.0,0,0.0,Stable
+33260,32.0,100.0,In Stock,مكسرات هندي,11,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4965075614664802,0.0,0.0,0,0.0,Stable
+33278,50.0,100.0,In Stock,قالب كيك,8,محمص أبو إسكندر,Unspecified,Supermarket,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+33303,4.0,100.0,In Stock,سماق مطحون,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33305,4.0,100.0,In Stock,برياني,6,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33307,4.0,100.0,In Stock,سمسم محمص,9,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33309,4.0,100.0,In Stock,دقة,3,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33312,4.0,100.0,In Stock,بهار فلافل,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33320,4.0,100.0,In Stock,اوزي,4,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33321,4.0,100.0,In Stock,قرفة مطحونة,11,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33326,4.0,100.0,In Stock,كبسة مطحون,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+33336,160.0,0.0,Removed / Unavailable,فراشيح الشاورما,15,شعفـوط,النصيرات,Bakery,20.0,130,In Stock,Unspecified,Unspecified,130,0.0,4.875197323201151,3.044522437723423,140.0,700.0,1,130.0,Out of Stock / Removed
+33340,160.0,0.0,Removed / Unavailable,فينو شاورما,11,شعفـوط,النصيرات,Bakery,20.0,98,In Stock,Unspecified,Unspecified,98,0.0,4.59511985013459,3.044522437723423,140.0,700.0,1,98.0,Out of Stock / Removed
+33341,160.0,0.0,Removed / Unavailable,سوري شاورما,11,شعفـوط,النصيرات,Bakery,35.0,51,In Stock,Unspecified,Unspecified,51,0.0,3.9512437185814275,3.58351893845611,125.0,357.14285714285717,1,51.0,Out of Stock / Removed
+33343,160.0,0.0,Removed / Unavailable,شاورما صاروخ,12,شعفـوط,النصيرات,Bakery,45.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.828641396489095,115.0,255.55555555555554,1,100.0,Out of Stock / Removed
+33348,160.0,0.0,Removed / Unavailable,شاورما عربي أساور,17,شعفـوط,النصيرات,Bakery,45.0,96,In Stock,Unspecified,Unspecified,96,0.0,4.574710978503383,3.828641396489095,115.0,255.55555555555554,1,96.0,Out of Stock / Removed
+33868,22.0,100.0,In Stock,آيس موكا,8,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+33870,25.0,100.0,In Stock,ايس دولشي دي ليتشي,18,Fruit Bar,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+33890,20.0,100.0,In Stock,عصائر طبيعية,12,Fruit Bar,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+34010,42.0,42.0,In Stock,تشيكن ألفريدو,13,Grillin,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified,42,42.0,3.7612001156935624,3.7612001156935624,0.0,0.0,0,0.0,Stable
+34014,35.0,35.0,In Stock,شنيتسل,6,Grillin,Unspecified,Restaurant,35.0,35,In Stock,Unspecified,Unspecified,35,35.0,3.58351893845611,3.58351893845611,0.0,0.0,0,0.0,Stable
+34015,36.0,36.0,In Stock,مكسيكانو,8,Grillin,Unspecified,Restaurant,36.0,36,In Stock,Unspecified,Unspecified,36,36.0,3.6109179126442243,3.6109179126442243,0.0,0.0,0,0.0,Stable
+34019,38.0,37.0,In Stock,تشيكن توينز,11,Grillin,Unspecified,Restaurant,38.0,37,In Stock,Unspecified,Unspecified,37,37.0,3.6375861597263857,3.6635616461296463,0.0,0.0,0,0.0,Stable
+34024,32.0,32.0,In Stock,كيذز ميل | وجبة الأطفال,23,Grillin,Unspecified,Restaurant,32.0,32,In Stock,Unspecified,Unspecified,32,32.0,3.4965075614664802,3.4965075614664802,0.0,0.0,0,0.0,Stable
+34029,53.0,53.0,In Stock,وجبة ألفريدو سلايس,18,Grillin,Unspecified,Restaurant,53.0,53,In Stock,Unspecified,Unspecified,53,53.0,3.9889840465642745,3.9889840465642745,0.0,0.0,0,0.0,Stable
+34030,49.0,49.0,In Stock,وجبة كوردن بلو,14,Grillin,Unspecified,Restaurant,49.0,49,In Stock,Unspecified,Unspecified,49,49.0,3.912023005428146,3.912023005428146,0.0,0.0,0,0.0,Stable
+34037,7.0,30.0,In Stock,بطاطا,5,Grillin,Unspecified,Restaurant,7.0,30,In Stock,Unspecified,Unspecified,30,30.0,3.4339872044851463,2.0794415416798357,0.0,0.0,0,0.0,Stable
+34040,10.0,30.0,In Stock,سلطة ملفوف,10,Grillin,Unspecified,Restaurant,10.0,30,In Stock,Unspecified,Unspecified,30,30.0,3.4339872044851463,2.3978952727983707,0.0,0.0,0,0.0,Stable
+34047,3.0,30.0,In Stock,صوص تاوزند,10,Grillin,Unspecified,Restaurant,3.0,30,In Stock,Unspecified,Unspecified,30,30.0,3.4339872044851463,1.3862943611198906,0.0,0.0,0,0.0,Stable
+34052,16.0,50.0,In Stock,كراميل ميكاتو,13,Coffe Box,Unspecified,Restaurant,16.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.833213344056216,0.0,0.0,0,0.0,Stable
+34057,17.0,50.0,In Stock,شوكولاتة بالكراميل,18,Coffe Box,Unspecified,Restaurant,17.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.8903717578961645,0.0,0.0,0,0.0,Stable
+34058,8.0,50.0,In Stock,قهوة تركي,9,Coffe Box,Unspecified,Restaurant,8.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.1972245773362196,0.0,0.0,0,0.0,Stable
+34064,7.0,50.0,In Stock,شاي أخضر,8,Coffe Box,Unspecified,Restaurant,7.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.0794415416798357,0.0,0.0,0,0.0,Stable
+34073,15.0,50.0,In Stock,براونيز [قطعة],14,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.772588722239781,0.0,0.0,0,0.0,Stable
+34077,15.0,50.0,In Stock,كيك نوتيلا,10,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.772588722239781,0.0,0.0,0,0.0,Stable
+34081,20.0,50.0,In Stock,كيك دي أور,10,Coffe Box,Unspecified,Restaurant,20.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,3.044522437723423,0.0,0.0,0,0.0,Stable
+34086,22.0,50.0,In Stock,بان كيك نوتيلا,14,Coffe Box,Unspecified,Restaurant,22.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,3.1354942159291497,0.0,0.0,0,0.0,Stable
+34090,39.0,39.0,In Stock,شيتاكي برجر,11,Street Burger,Unspecified,Restaurant,39.0,39,In Stock,Unspecified,Unspecified,39,39.0,3.6888794541139363,3.6888794541139363,0.0,0.0,0,0.0,Stable
+34093,37.0,37.0,In Stock,تشيكن برجر,10,Street Burger,Unspecified,Restaurant,37.0,37,In Stock,Unspecified,Unspecified,37,37.0,3.6375861597263857,3.6375861597263857,0.0,0.0,0,0.0,Stable
+34094,37.0,37.0,In Stock,كريسبي برجر,11,Street Burger,Unspecified,Restaurant,37.0,37,In Stock,Unspecified,Unspecified,37,37.0,3.6375861597263857,3.6375861597263857,0.0,0.0,0,0.0,Stable
+34096,42.0,42.0,In Stock,تشيز كينغ,9,Street Burger,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified,42,42.0,3.7612001156935624,3.7612001156935624,0.0,0.0,0,0.0,Stable
+34098,42.0,42.0,In Stock,وجبة كرانشي بايت 2 قطعة,23,Street Burger,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified,42,42.0,3.7612001156935624,3.7612001156935624,0.0,0.0,0,0.0,Stable
+34100,38.0,38.0,In Stock,تشيكن تندر,10,Street Burger,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified,38,38.0,3.6635616461296463,3.6635616461296463,0.0,0.0,0,0.0,Stable
+34101,32.0,32.0,In Stock,كيدي بوكس - كرسبي او تشيكن برجر,31,Street Burger,Unspecified,Restaurant,32.0,32,In Stock,Unspecified,Unspecified,32,32.0,3.4965075614664802,3.4965075614664802,0.0,0.0,0,0.0,Stable
+34106,33.0,33.0,In Stock,أصابع دجاج مقرمشة,17,Street Burger,Unspecified,Restaurant,33.0,33,In Stock,Unspecified,Unspecified,33,33.0,3.5263605246161616,3.5263605246161616,0.0,0.0,0,0.0,Stable
+34107,20.0,20.0,In Stock,كارلي,5,Street Burger,Unspecified,Restaurant,20.0,20,In Stock,Unspecified,Unspecified,20,20.0,3.044522437723423,3.044522437723423,0.0,0.0,0,0.0,Stable
+34329,55.0,149.0,In Stock,وجبة كرسبي دجاج,15,مطعم بالميرا,Unspecified,Restaurant,55.0,149,In Stock,Unspecified,Unspecified,149,149.0,5.0106352940962555,4.02535169073515,0.0,0.0,0,0.0,Stable
+35316,20.0,20.0,In Stock,بيتزا مارجريتا,14,بيتزا هب Pizza Hub,Unspecified,Restaurant,20.0,20,In Stock,Unspecified,Unspecified,20,20.0,3.044522437723423,3.044522437723423,0.0,0.0,0,0.0,Stable
+35322,45.0,45.0,In Stock,تشيكن ديفيلا,12,بيتزا هب Pizza Hub,Unspecified,Restaurant,45.0,45,In Stock,Unspecified,Unspecified,45,45.0,3.828641396489095,3.828641396489095,0.0,0.0,0,0.0,Stable
+35325,29.0,29.0,In Stock,صفيحة باللحمة,13,بيتزا هب Pizza Hub,Unspecified,Restaurant,29.0,29,In Stock,Unspecified,Unspecified,29,29.0,3.4011973816621555,3.4011973816621555,0.0,0.0,0,0.0,Stable
+35327,10.0,10.0,In Stock,سلطة معكرونة بالخضار,20,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified,10,10.0,2.3978952727983707,2.3978952727983707,0.0,0.0,0,0.0,Stable
+35328,10.0,10.0,In Stock,كول سلو,7,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified,10,10.0,2.3978952727983707,2.3978952727983707,0.0,0.0,0,0.0,Stable
+35329,10.0,10.0,In Stock,ذرة بالمايونيز,14,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified,10,10.0,2.3978952727983707,2.3978952727983707,0.0,0.0,0,0.0,Stable
+35330,10.0,10.0,In Stock,ملفوف أحمر بالمايونيز,21,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified,10,10.0,2.3978952727983707,2.3978952727983707,0.0,0.0,0,0.0,Stable
+35331,7.0,7.0,In Stock,بطاطا,5,بيتزا هب Pizza Hub,Unspecified,Restaurant,7.0,7,In Stock,Unspecified,Unspecified,7,7.0,2.0794415416798357,2.0794415416798357,0.0,0.0,0,0.0,Stable
+36264,20.0,96.0,In Stock,شاورما دجاج عادي,16,Ajwaa,Unspecified,Other,20.0,96,In Stock,Unspecified,Unspecified,96,96.0,4.574710978503383,3.044522437723423,0.0,0.0,0,0.0,Stable
+36265,22.0,100.0,In Stock,فرشوحة دجاج دبل خبز,19,Ajwaa,Unspecified,Other,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+36268,35.0,97.0,In Stock,شاورما سوري,11,Ajwaa,Unspecified,Other,35.0,97,In Stock,Unspecified,Unspecified,97,97.0,4.584967478670572,3.58351893845611,0.0,0.0,0,0.0,Stable
+36279,59.0,100.0,In Stock,تشاومي بالكاجو,14,Ajwaa,Unspecified,Other,59.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.0943445622221,0.0,0.0,0,0.0,Stable
+36295,35.0,100.0,In Stock,تشيكن زنجر,10,Ajwaa,Unspecified,Other,35.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+36307,3.0,100.0,In Stock,بيتزا صغيرة,11,Ajwaa,Unspecified,Other,3.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+36326,20.0,100.0,In Stock,كريب كلاسيك,11,Ajwaa,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+36328,10.0,100.0,In Stock,لاير كيك,8,Ajwaa,Unspecified,Other,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+36331,15.0,100.0,In Stock,قطعة كيك,8,Ajwaa,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+36332,120.0,100.0,In Stock,قالب كيك كبير,13,Ajwaa,Unspecified,Other,120.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.795790545596741,0.0,0.0,0,0.0,Stable
+36333,80.0,100.0,In Stock,قالب كيك وسط,12,Ajwaa,Unspecified,Other,80.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.394449154672439,0.0,0.0,0,0.0,Stable
+36334,60.0,100.0,In Stock,قالب كيك صغير,13,Ajwaa,Unspecified,Other,60.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.110873864173311,0.0,0.0,0,0.0,Stable
+36338,30.0,100.0,In Stock,فاتوتشيني,9,Ajwaa,Unspecified,Other,30.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+36367,5.0,100.0,In Stock,مخللات,6,Ajwaa,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+36545,20.0,0.0,Removed / Unavailable,فرشوحة عادي / دجاج,18,مطعم أمجد,Unspecified,Restaurant,20.0,74,In Stock,Unspecified,Unspecified,74,0.0,4.31748811353631,3.044522437723423,0.0,0.0,0,74.0,Out of Stock / Removed
+36550,35.0,100.0,In Stock,فرشوحة دبل شاورما / عجل,23,مطعم أمجد,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+36551,35.0,100.0,In Stock,فرشوحة دبل دبل / دجاج,21,مطعم أمجد,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+36553,35.0,99.0,In Stock,فرشوحة نابلسي / دجاج,20,مطعم أمجد,Unspecified,Restaurant,35.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,3.58351893845611,0.0,0.0,0,0.0,Stable
+36558,40.0,100.0,In Stock,فرشوحة مكس / عجل,16,مطعم أمجد,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+36568,50.0,99.0,In Stock,صفيحة / عجل,11,مطعم أمجد,Unspecified,Restaurant,50.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,3.9318256327243257,0.0,0.0,0,0.0,Stable
+36583,45.0,100.0,In Stock,وجبة لشخص / عجل,15,مطعم أمجد,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.828641396489095,0.0,0.0,0,0.0,Stable
+36585,85.0,100.0,In Stock,وجبة لشخصين / عجل,17,مطعم أمجد,Unspecified,Restaurant,85.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.454347296253507,0.0,0.0,0,0.0,Stable
+36606,30.0,98.0,In Stock,دبوس,4,مطعم أمجد,Unspecified,Restaurant,55.0,100,In Stock,Unspecified,Unspecified,100,98.0,4.61512051684126,4.02535169073515,-25.0,-45.45454545454545,1,2.0,Decreased (Sold)
+36610,45.0,100.0,In Stock,وجبة مشاوي,10,مطعم أمجد,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.828641396489095,0.0,0.0,0,0.0,Stable
+36620,35.0,84.0,In Stock,شاورما سوري,11,السعادة شعفوط,دير البلح,Bakery,35.0,91,In Stock,Unspecified,Unspecified,91,84.0,4.5217885770490405,3.58351893845611,0.0,0.0,0,7.0,Decreased (Sold)
+36625,50.0,95.0,In Stock,شاورما صاروخ,12,السعادة شعفوط,دير البلح,Bakery,50.0,99,In Stock,Unspecified,Unspecified,99,95.0,4.605170185988092,3.9318256327243257,0.0,0.0,0,4.0,Decreased (Sold)
+36627,50.0,91.0,In Stock,شاورما نابلسي,13,السعادة شعفوط,دير البلح,Bakery,50.0,91,In Stock,Unspecified,Unspecified,91,91.0,4.5217885770490405,3.9318256327243257,0.0,0.0,0,0.0,Stable
+36629,30.0,87.0,In Stock,صحن شاورما,10,السعادة شعفوط,دير البلح,Bakery,30.0,94,In Stock,Unspecified,Unspecified,94,87.0,4.553876891600541,3.4339872044851463,0.0,0.0,0,7.0,Decreased (Sold)
+36631,60.0,99.0,In Stock,كساديا وجبة,11,السعادة شعفوط,دير البلح,Bakery,60.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,4.110873864173311,0.0,0.0,0,0.0,Stable
+36638,35.0,99.0,In Stock,دجاج بالجبنة ساندوتش,20,السعادة شعفوط,دير البلح,Bakery,35.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,3.58351893845611,0.0,0.0,0,0.0,Stable
+36643,60.0,100.0,In Stock,تشكن بيتزا وجبة,15,السعادة شعفوط,دير البلح,Bakery,60.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.110873864173311,0.0,0.0,0,0.0,Stable
+36649,40.0,95.0,In Stock,مسحب بالجبنة,12,السعادة شعفوط,دير البلح,Bakery,40.0,97,In Stock,Unspecified,Unspecified,97,95.0,4.584967478670572,3.713572066704308,0.0,0.0,0,2.0,Decreased (Sold)
+36669,45.0,98.0,In Stock,كيلو دجاج عالفحم,16,السعادة شعفوط,دير البلح,Bakery,45.0,99,In Stock,Unspecified,Unspecified,99,98.0,4.605170185988092,3.828641396489095,0.0,0.0,0,1.0,Decreased (Sold)
+36673,10.0,83.0,In Stock,ذرة بالمايونيز,14,السعادة شعفوط,دير البلح,Bakery,10.0,86,In Stock,Unspecified,Unspecified,86,83.0,4.465908118654584,2.3978952727983707,0.0,0.0,0,3.0,Decreased (Sold)
+36683,10.0,91.0,In Stock,كولا,4,السعادة شعفوط,دير البلح,Bakery,10.0,92,In Stock,Unspecified,Unspecified,92,91.0,4.532599493153256,2.3978952727983707,0.0,0.0,0,1.0,Decreased (Sold)
+36828,7.0,1000.0,In Stock,سلطة ملفوف احمر,15,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.0794415416798357,0.0,0.0,0,0.0,Stable
+36829,7.0,1000.0,In Stock,سلطة كول سلو,12,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.0794415416798357,0.0,0.0,0,0.0,Stable
+36830,7.0,1000.0,In Stock,سلطة تركية,10,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.0794415416798357,0.0,0.0,0,0.0,Stable
+36832,6.0,1000.0,In Stock,بطاطا مقلية,11,مطعم أضنة-Adana,Unspecified,Restaurant,6.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,1.9459101490553132,0.0,0.0,0,0.0,Stable
+36839,12.0,1000.0,In Stock,تشيز كيك,8,مطعم أضنة-Adana,Unspecified,Restaurant,12.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.5649493574615367,0.0,0.0,0,0.0,Stable
+36844,5.0,999.0,In Stock,مشروب غاري,10,مطعم أضنة-Adana,Unspecified,Restaurant,5.0,999,In Stock,Unspecified,Unspecified,999,999.0,6.907755278982137,1.791759469228055,0.0,0.0,0,0.0,Stable
+36859,40.0,1000.0,In Stock,مكس الشيف,9,بيسترو عرفات,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.713572066704308,0.0,0.0,0,0.0,Stable
+36876,20.0,1000.0,In Stock,فرشوحة شاورما دبل,17,بيسترو عرفات,Unspecified,Restaurant,20.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.044522437723423,0.0,0.0,0,0.0,Stable
+36886,5.0,999.0,In Stock,دقوس,4,مطعم إيوان,Unspecified,Restaurant,5.0,999,In Stock,Unspecified,Unspecified,999,999.0,6.907755278982137,1.791759469228055,0.0,0.0,0,0.0,Stable
+36890,40.0,1000.0,In Stock,ماتش بايت,9,مطعم إيوان,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.713572066704308,0.0,0.0,0,0.0,Stable
+36941,40.0,100.0,In Stock,تشكن رول مشوي,13,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+36949,30.0,99.0,In Stock,تشيزي فرايز,11,سنونو,Unspecified,Restaurant,30.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,3.4339872044851463,0.0,0.0,0,0.0,Stable
+36952,25.0,100.0,In Stock,فرشوحة شاورما عادي,18,سنونو,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+36953,27.0,100.0,In Stock,شاورما دبل,10,سنونو,Unspecified,Restaurant,27.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.332204510175204,0.0,0.0,0,0.0,Stable
+36957,40.0,100.0,In Stock,صفيحة شاورما,12,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+36963,10.0,99.0,In Stock,صحن بطاطا,9,سنونو,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified,100,99.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,1.0,Decreased (Sold)
+36972,12.0,100.0,In Stock,تشيز كيك,8,مطعم إيوان,Unspecified,Restaurant,12.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+36975,15.0,100.0,In Stock,ترليتشي,7,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+36981,20.0,100.0,In Stock,وجبة أصابع جبنة,15,مطعم إيوان,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+36989,15.0,100.0,In Stock,سلاش بلو بيري,13,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+37004,15.0,100.0,In Stock,هوت بستاشيو,11,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+37008,3.0,80.0,In Stock,بيتا عادي,9,نمر عكيلة,Unspecified,Other,3.0,80,In Stock,Unspecified,Unspecified,80,80.0,4.394449154672439,1.3862943611198906,0.0,0.0,0,0.0,Stable
+37035,12.0,100.0,In Stock,فرشوحة كبدة,11,نمر عكيلة,Unspecified,Other,12.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+37042,5.0,100.0,In Stock,بتنجان مقلي,11,نمر عكيلة,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+37211,55.0,100.0,In Stock,فتة لحم عجل,11,وليمة,Unspecified,Restaurant,55.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.02535169073515,0.0,0.0,0,0.0,Stable
+37217,10.0,100.0,In Stock,رز يمني,7,وليمة,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+37221,10.0,100.0,In Stock,رز كبسة,7,وليمة,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+37238,160.0,0.0,Removed / Unavailable,كوكا كولا,9,وليمة,Unspecified,Restaurant,7.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,2.0794415416798357,153.0,2185.714285714286,1,100.0,Out of Stock / Removed
+37281,28.0,100.0,In Stock,لقيمات مكس,10,فايب كافي,Unspecified,Other,28.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+37282,5.0,100.0,In Stock,إضافة ايس كريم,14,فايب كافي,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+37287,15.0,100.0,In Stock,موس لوتس,8,فايب كافي,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+37294,20.0,98.0,In Stock,سان سباستيان,12,فايب كافي,Unspecified,Other,20.0,98,In Stock,Unspecified,Unspecified,98,98.0,4.59511985013459,3.044522437723423,0.0,0.0,0,0.0,Stable
+37296,15.0,100.0,In Stock,موس فراولة,10,فايب كافي,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+37318,20.0,100.0,In Stock,نوتيلا كافيه,12,فايب كافي,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+37331,7.0,100.0,In Stock,شاي,3,فايب كافي,Unspecified,Other,7.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+37333,18.0,100.0,In Stock,كابتشينو سبشاليتي,17,فايب كافي,Unspecified,Other,18.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+37365,160.0,0.0,Removed / Unavailable,كيك كراميل,10,مزاج,Unspecified,Restaurant,65.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,4.189654742026425,95.0,146.15384615384613,1,100.0,Out of Stock / Removed
+37367,160.0,0.0,Removed / Unavailable,كيك بلاك فورست,14,مزاج,Unspecified,Restaurant,65.0,99,In Stock,Unspecified,Unspecified,99,0.0,4.605170185988092,4.189654742026425,95.0,146.15384615384613,1,99.0,Out of Stock / Removed
+37369,160.0,0.0,Removed / Unavailable,كيك بيكان,9,مزاج,Unspecified,Restaurant,80.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,4.394449154672439,80.0,100.0,1,100.0,Out of Stock / Removed
+37371,160.0,0.0,Removed / Unavailable,كيك نوتيلا,10,مزاج,Unspecified,Restaurant,80.0,96,In Stock,Unspecified,Unspecified,96,0.0,4.574710978503383,4.394449154672439,80.0,100.0,1,96.0,Out of Stock / Removed
+37378,160.0,0.0,Removed / Unavailable,كيك جورميه وسط,14,مزاج,Unspecified,Restaurant,100.0,99,In Stock,Unspecified,Unspecified,99,0.0,4.605170185988092,4.61512051684126,60.0,60.0,1,99.0,Out of Stock / Removed
+37381,160.0,0.0,Removed / Unavailable,كيك دولسي تشوكلت صغير,21,مزاج,Unspecified,Restaurant,65.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,4.189654742026425,95.0,146.15384615384613,1,100.0,Out of Stock / Removed
+37390,160.0,0.0,Removed / Unavailable,لقيمات باللوتس,14,مزاج,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.1354942159291497,138.0,627.2727272727273,1,100.0,Out of Stock / Removed
+37404,160.0,0.0,Removed / Unavailable,شمام,4,مزاج,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.044522437723423,140.0,700.0,1,100.0,Out of Stock / Removed
+37405,160.0,0.0,Removed / Unavailable,مانجا باشون,11,مزاج,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.258096538021482,135.0,540.0,1,100.0,Out of Stock / Removed
+37429,90.0,50.0,In Stock,قطاعة خضار وفواكه يدوية,23,Complete Store,Unspecified,Other,90.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,4.51085950651685,0.0,0.0,0,0.0,Stable
+37485,160.0,0.0,Removed / Unavailable,عنب أسود حلو,12,UTLOB MART,Unspecified,Supermarket,7.5,95,In Stock,Unspecified,Unspecified,95,0.0,4.564348191467836,2.1400661634962708,152.5,2033.3333333333333,1,95.0,Out of Stock / Removed
+38182,4.0,50.0,In Stock,بيتزا رول,9,مجموعة مخابز اليازجي,Unspecified,Bakery,4.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.6094379124341003,0.0,0.0,0,0.0,Stable
+38184,160.0,0.0,Removed / Unavailable,اصبع نقانق,10,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified,50,0.0,3.9318256327243257,1.3862943611198906,157.0,5233.333333333334,1,50.0,Out of Stock / Removed
+38187,13.0,50.0,In Stock,غريبة سادة,10,مجموعة مخابز اليازجي,Unspecified,Bakery,13.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.639057329615259,0.0,0.0,0,0.0,Stable
+38192,18.0,50.0,In Stock,بيتيفور شوكولاتة,16,مجموعة مخابز اليازجي,Unspecified,Bakery,18.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.9444389791664403,0.0,0.0,0,0.0,Stable
+38193,160.0,0.0,Removed / Unavailable,فطير مشلتت,10,مجموعة مخابز اليازجي,Unspecified,Bakery,12.0,50,In Stock,Unspecified,Unspecified,50,0.0,3.9318256327243257,2.5649493574615367,148.0,1233.3333333333335,1,50.0,Out of Stock / Removed
+38198,160.0,0.0,Removed / Unavailable,معكوفة,6,مجموعة مخابز اليازجي,Unspecified,Bakery,25.0,50,In Stock,Unspecified,Unspecified,50,0.0,3.9318256327243257,3.258096538021482,135.0,540.0,1,50.0,Out of Stock / Removed
+38199,3.0,50.0,In Stock,دونات,5,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.3862943611198906,0.0,0.0,0,0.0,Stable
+38203,3.0,50.0,In Stock,بيتزا صفائح,11,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,1.3862943611198906,0.0,0.0,0,0.0,Stable
+38215,70.0,50.0,In Stock,ستيك دجاج,9,Ajwaa,Unspecified,Other,70.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,4.2626798770413155,0.0,0.0,0,0.0,Stable
+38216,70.0,50.0,In Stock,مشكل مشاوي,10,Ajwaa,Unspecified,Other,70.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,4.2626798770413155,0.0,0.0,0,0.0,Stable
+38219,20.0,50.0,In Stock,ساندويش مسحب,12,Ajwaa,Unspecified,Other,20.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,3.044522437723423,0.0,0.0,0,0.0,Stable
+38221,15.0,50.0,In Stock,ساندويش كباب,12,Ajwaa,Unspecified,Other,15.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.772588722239781,0.0,0.0,0,0.0,Stable
+38224,33.0,50.0,In Stock,دجاج بالكاري,12,Ajwaa,Unspecified,Other,33.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,3.5263605246161616,0.0,0.0,0,0.0,Stable
+38236,75.0,50.0,In Stock,سينزلنج بلاتر,13,Ajwaa,Unspecified,Other,75.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,4.330733340286331,0.0,0.0,0,0.0,Stable
+38239,35.0,50.0,In Stock,برجر الا كينج,13,Ajwaa,Unspecified,Other,35.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,3.58351893845611,0.0,0.0,0,0.0,Stable
+38250,6.0,100.0,In Stock,أقلام رصاص ناندو,16,مكتبة حلاوة,Unspecified,Stationery,6.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+38252,5.0,99.0,In Stock,أقلام رصاص فلامنجو,18,مكتبة حلاوة,Unspecified,Stationery,5.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,1.791759469228055,0.0,0.0,0,0.0,Stable
+38271,1.0,95.0,In Stock,قلم جاف KLASS,13,مكتبة حلاوة,Unspecified,Stationery,1.0,95,In Stock,Unspecified,Unspecified,95,95.0,4.564348191467836,0.6931471805599453,0.0,0.0,0,0.0,Stable
+38276,5.0,99.0,In Stock,قلم سنان بايلوت 0.5,19,مكتبة حلاوة,Unspecified,Stationery,5.0,99,In Stock,Unspecified,Unspecified,99,99.0,4.605170185988092,1.791759469228055,0.0,0.0,0,0.0,Stable
+38283,7.0,100.0,In Stock,بكج قلم تحديد هاي لايتر-شوكولاه,31,مكتبة حلاوة,Unspecified,Stationery,7.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+38285,1.0,100.0,In Stock,دفتر عربي ٤٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,1.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+38286,2.0,100.0,In Stock,دفتر عربي ٦٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+38287,3.0,100.0,In Stock,دفتر عربي ٨٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,3.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+38288,4.0,100.0,In Stock,دفتر عربي ١٠٠ ورقة,18,مكتبة حلاوة,Unspecified,Stationery,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+38295,10.0,100.0,In Stock,أقلام تلوين ١٢ قلم  RINGO,25,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38301,12.0,100.0,In Stock,أقلام تلوين الخير المستديم ١٢ قلم,33,مكتبة حلاوة,Unspecified,Stationery,12.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+38308,10.0,100.0,In Stock,دفتر سلك وسط,12,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38319,6.0,100.0,In Stock,دفتر تلوين رسومات ٤٨ صفحة,25,مكتبة حلاوة,Unspecified,Stationery,6.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+38320,20.0,100.0,In Stock,دفتر تعلم الأرقام,17,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+38338,28.0,100.0,In Stock,لعبة تركيب الساعة والحشرات,26,مكتبة حلاوة,Unspecified,Stationery,28.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+38339,25.0,100.0,In Stock,لعبة تركيب الساعة والأيام والرزنامة ( انجليزي),46,مكتبة حلاوة,Unspecified,Stationery,25.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+38345,40.0,100.0,In Stock,مقص كنجارو,10,مكتبة حلاوة,Unspecified,Stationery,40.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+38346,10.0,100.0,In Stock,شريط لاصق,9,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38353,8.0,100.0,In Stock,ملف إنجاز 10 فايل قابل للطي,27,مكتبة حلاوة,Unspecified,Stationery,8.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+38360,12.0,100.0,In Stock,غراء UHU,8,مكتبة حلاوة,Unspecified,Stationery,12.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+38371,50.0,100.0,In Stock,كوب حراري,9,مكتبة حلاوة,Unspecified,Stationery,50.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+38373,120.0,100.0,In Stock,لوح كانفاس 80*120,17,مكتبة حلاوة,Unspecified,Stationery,120.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.795790545596741,0.0,0.0,0,0.0,Stable
+38374,100.0,100.0,In Stock,لوح كانفاس 100*80,17,مكتبة حلاوة,Unspecified,Stationery,100.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.61512051684126,0.0,0.0,0,0.0,Stable
+38403,15.0,40.0,In Stock,طقم هاي لايتر 6 لون,19,مكتبة حلاوة,Unspecified,Stationery,15.0,40,In Stock,Unspecified,Unspecified,40,40.0,3.713572066704308,2.772588722239781,0.0,0.0,0,0.0,Stable
+38405,10.0,48.0,In Stock,ملفوف ابيض محشي وزن ٢،٥ ك,25,UTLOB MART,Unspecified,Supermarket,25.0,48,In Stock,Unspecified,Unspecified,48,48.0,3.8918202981106265,3.258096538021482,-15.0,-60.0,1,0.0,Stable
+38410,2.0,100.0,In Stock,سنان 0.5 غزال,13,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+38431,160.0,0.0,Removed / Unavailable,سينامون,7,مزاج,Unspecified,Restaurant,12.0,46,In Stock,Unspecified,Unspecified,46,0.0,3.8501476017100584,2.5649493574615367,148.0,1233.3333333333335,1,46.0,Out of Stock / Removed
+38457,10.0,47.0,In Stock,سلطة ذرة بالمايونيز,19,مطعم الملكي,النصيرات,Restaurant,10.0,47,In Stock,Unspecified,Unspecified,47,47.0,3.8712010109078907,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38458,10.0,49.0,In Stock,سلطة ملفوف احمر,15,مطعم الملكي,النصيرات,Restaurant,10.0,49,In Stock,Unspecified,Unspecified,49,49.0,3.912023005428146,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38463,7.0,50.0,In Stock,حمص,3,مطعم الملكي,النصيرات,Restaurant,7.0,50,In Stock,Unspecified,Unspecified,50,50.0,3.9318256327243257,2.0794415416798357,0.0,0.0,0,0.0,Stable
+38465,160.0,0.0,Removed / Unavailable,لفة مشاوي,9,مزاج,Unspecified,Restaurant,18.0,100,In Stock,كجم,Weight,100,0.0,4.61512051684126,2.9444389791664403,142.0,788.8888888888889,1,100.0,Out of Stock / Removed
+38476,25.0,1000.0,In Stock,(Ferroglobin syr),17,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.258096538021482,0.0,0.0,0,0.0,Stable
+38491,25.0,1000.0,In Stock,(Deltavit B12 sublingual),25,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,3.258096538021482,0.0,0.0,0,0.0,Stable
+38498,30.0,1000.0,In Stock,Caldin c 30 tab,15,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.4339872044851463,0.0,0.0,0,0.0,Stable
+38502,30.0,10000.0,In Stock,Melanofree cream,16,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.4339872044851463,0.0,0.0,0,0.0,Stable
+38511,30.0,1000.0,In Stock,Hepta panthenol plus,20,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.4339872044851463,0.0,0.0,0,0.0,Stable
+38525,25.0,1243.0,In Stock,L carnitin 350mg 20 cap,23,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1243,In Stock,عبوة,Pack/Box,1243,1243.0,7.126087273299125,3.258096538021482,0.0,0.0,0,0.0,Stable
+38526,80.0,999.0,In Stock,Lero C plus zinc 120 gummy,26,صيدلية الترا ليان,Unspecified,Pharmacy,80.0,999,In Stock,عبوة,Pack/Box,999,999.0,6.907755278982137,4.394449154672439,0.0,0.0,0,0.0,Stable
+38542,85.0,1000.0,In Stock,Organic nation magnesium glyceinat 60tab,40,صيدلية الترا ليان,Unspecified,Pharmacy,85.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,4.454347296253507,0.0,0.0,0,0.0,Stable
+38543,30.0,1000.0,In Stock,Magnesium plus 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,3.4339872044851463,0.0,0.0,0,0.0,Stable
+38554,10.0,998.0,In Stock,Betaderm cream,14,صيدلية الترا ليان,Unspecified,Pharmacy,10.0,998,In Stock,عبوة,Pack/Box,998,998.0,6.906754778648554,2.3978952727983707,0.0,0.0,0,0.0,Stable
+38562,15.0,1000.0,In Stock,(Simethicone oral emulsion 30 ml),33,صيدلية الترا ليان,Unspecified,Pharmacy,15.0,1000,In Stock,عبوة,Pack/Box,1000,1000.0,6.90875477931522,2.772588722239781,0.0,0.0,0,0.0,Stable
+38570,25.0,10000.0,In Stock,Davalindi 10000 iu30 tab,24,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,10000,In Stock,عبوة,Pack/Box,10000,10000.0,9.210440366976517,3.258096538021482,0.0,0.0,0,0.0,Stable
+38580,2.0,88.0,In Stock,جرادة- ربطة صغيرة,17,UTLOB MART,Unspecified,Supermarket,2.0,97,In Stock,Unspecified,Unspecified,97,88.0,4.584967478670572,1.0986122886681096,0.0,0.0,0,9.0,Decreased (Sold)
+38626,13.0,100.0,In Stock,كوسا مقورة,10,عمو عماد خضروات وفواكه,Unspecified,Supermarket,12.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.5649493574615367,1.0,8.333333333333332,1,0.0,Stable
+38627,5.0,100.0,In Stock,ثوم بلدي,8,عمو عماد خضروات وفواكه,Unspecified,Supermarket,5.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+38635,6.0,100.0,In Stock,كوسا,4,عمو عماد خضروات وفواكه,Unspecified,Supermarket,6.5,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.0149030205422647,-0.5,-7.6923076923076925,1,0.0,Stable
+38637,2.0,100.0,In Stock,بقدونس - ربطة صغيرة,19,عمو عماد خضروات وفواكه,Unspecified,Supermarket,2.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+38644,4.0,99.0,In Stock,فلفل رومي,9,عمو عماد خضروات وفواكه,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,99.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,1.0,Decreased (Sold)
+38671,40.0,99.0,In Stock,معكرونة بقطع الدجاج بالكريمة,28,بيتزا الطابون,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,99.0,4.61512051684126,3.713572066704308,0.0,0.0,0,1.0,Decreased (Sold)
+38693,65.0,100.0,In Stock,كريم الثوم الاسود,17,سوافيه كوزمتكس,Unspecified,Perfumer,65.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,4.189654742026425,0.0,0.0,0,0.0,Stable
+38697,3.0,500.0,In Stock,لزق فيران,9,سوافيه كوزمتكس,Unspecified,Perfumer,3.0,500,In Stock,قطعة,Piece/Item,500,500.0,6.2166061010848646,1.3862943611198906,0.0,0.0,0,0.0,Stable
+38698,160.0,0.0,Removed / Unavailable,عرض مميز,8,Lamma,Unspecified,Restaurant,100.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,4.61512051684126,60.0,60.0,1,100.0,Out of Stock / Removed
+38700,20.0,100.0,In Stock,فرشوحة عادي,11,Lamma,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+38703,45.0,100.0,In Stock,سوري بالجبنة,12,Lamma,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.828641396489095,0.0,0.0,0,0.0,Stable
+41029,3.0,0.0,Out of Stock,لبن زبادو المراعي 220 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,99,In Stock,علبة,Pack/Box,99,0.0,4.605170185988092,1.3862943611198906,0.0,0.0,0,99.0,Out of Stock / Removed
+41032,15.0,100.0,In Stock,دبس رمان الشيخ قاسم 375 م,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41054,3.0,0.0,Removed / Unavailable,جبنة جرين لاند 250 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,0.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,100.0,Out of Stock / Removed
+41060,3.0,100.0,In Stock,فول هارفست,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41078,10.0,100.0,In Stock,ارز ابو العيال 1 كجم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,كيس,Bag/Bundle,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41080,12.0,100.0,In Stock,سمنة النخلتين علبة صغيرة 800 جرام,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+41081,5.0,100.0,In Stock,منجرينا الهنا,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+41083,11.0,100.0,In Stock,سمنة روابي 700 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,11.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.4849066497880004,0.0,0.0,0,0.0,Stable
+41088,6.0,100.0,In Stock,لحمة لانشون/مرتديلا/ الوزة 200 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+41090,35.0,100.0,In Stock,زيت زيتون تلال 1 لتر,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,35.0,100,In Stock,زجاجة,Bottle/Jar,100,100.0,4.61512051684126,3.58351893845611,0.0,0.0,0,0.0,Stable
+41097,21.0,100.0,In Stock,سمك بكلا مجمد,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,22.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.1354942159291497,-1.0,-4.545454545454546,1,0.0,Stable
+41098,18.0,100.0,In Stock,جناح حبش مجمد 1 كيلو,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41104,5.0,100.0,In Stock,تونة ناعمة تي سي بوي 185 جم,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+41105,15.0,100.0,In Stock,ماجي مرطبان بيونير 1 كجم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41116,12.0,100.0,In Stock,ورق عنب الارض المقدسة 660 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+41122,8.0,100.0,In Stock,زيتون حب اسرائيلي كابول 560 جم,30,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41130,18.0,100.0,In Stock,طحينة ابو حميد 900 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41132,3.0,100.0,In Stock,قشطة مري لاند 155 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41140,3.0,100.0,In Stock,صلصة النخلة 200 جم,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41146,8.0,100.0,In Stock,شاي اخضر الربيع 25 فتلة,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41152,30.0,100.0,In Stock,مبيض كفي ميت 400 جرام,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+41177,8.0,100.0,In Stock,طحينة ابو عيطة 450 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41178,12.0,100.0,In Stock,طحينة الوادي 450 جم,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+41183,7.0,100.0,In Stock,فانتا تنك 330 مل,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41186,7.0,100.0,In Stock,كولا RC 330 م,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41192,5.0,100.0,In Stock,مشروب بذور ريحان IMAM 290 م,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+41201,3.0,100.0,In Stock,حليب المراعي 200 مل,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41212,2.0,100.0,In Stock,عصير سن توب 250 م,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+41222,10.0,100.0,In Stock,حليب مكثف يو اي بي 397 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41225,6.0,100.0,In Stock,سائل جلي  اوكسي 600 جرام,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+41227,6.0,100.0,In Stock,حلاوة ازالة شعر فيت,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+41229,20.0,100.0,In Stock,شامبو اوليف 800 م,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+41232,50.0,100.0,In Stock,فحم الشامي 500 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,50.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.9318256327243257,0.0,0.0,0,0.0,Stable
+41234,18.0,100.0,In Stock,فوط مماسح شايني 10 قطع,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41240,10.0,100.0,In Stock,جل شعر الشاعر كبير,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41242,15.0,100.0,In Stock,مزيل عرق GALAXY 200M,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41245,2.0,100.0,In Stock,عيدان اذن مشكل,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+41252,15.0,100.0,In Stock,شامبو دوف 400 م,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41253,28.0,100.0,In Stock,كريم شعر BUKHARI 500M,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,28.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+41254,18.0,100.0,In Stock,شامبو شعر best 1 L,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41264,16.0,100.0,In Stock,كاكاو الشيخ قاسم 110 جم,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,16.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.833213344056216,0.0,0.0,0,0.0,Stable
+41271,3.0,100.0,In Stock,جيلي دريم 70 جم,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41279,3.0,100.0,In Stock,اكياس حراري لمار +برلي 4 اكياس,30,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41281,13.0,100.0,In Stock,سلفان قصدير كنج هوم 45 سم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.639057329615259,0.0,0.0,0,0.0,Stable
+41283,22.0,100.0,In Stock,عسل بالمكسرات الشيخ قاسم 420 جم,31,سوبر ماركت بيت الجملة,Unspecified,Supermarket,22.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+41286,15.0,100.0,In Stock,صوص اوسم 320 جم,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+41290,0.5,100.0,In Stock,شيكولاتة ميلكا 20 جرام,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,0.5,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+41296,45.0,100.0,In Stock,ماكنتوش كوالتي ستريت 550 جم,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,45.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.828641396489095,0.0,0.0,0,0.0,Stable
+41301,30.0,100.0,In Stock,نسكافيه الملكة كلاسيك 200 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+41309,2.0,100.0,In Stock,عصير قمبلة بوم 60 م,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+41313,8.0,100.0,In Stock,شيكولاتة فخد دجاج تابي 50 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41318,9.0,100.0,In Stock,اندومي كوري صحن 120 جم,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,9.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.302585092994046,0.0,0.0,0,0.0,Stable
+41319,8.0,100.0,In Stock,ليدن مينتو 70 جم,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41320,5.0,100.0,In Stock,حلويات مشكلة ثلاجة,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+41337,13.0,98.0,In Stock,تفاح احمر,9,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,99,In Stock,Unspecified,Unspecified,99,98.0,4.605170185988092,2.639057329615259,0.0,0.0,0,1.0,Decreased (Sold)
+41345,12.0,100.0,In Stock,فرسمونة,7,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,ميزان,Weight,100,100.0,4.61512051684126,2.3978952727983707,2.0,20.0,1,0.0,Stable
+41354,30.0,98.0,In Stock,صدر دجاج كامل,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,Unspecified,Unspecified,100,98.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,2.0,Decreased (Sold)
+41363,10.0,100.0,In Stock,خميرة بينوير 400 جم,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41398,2.0,225.0,In Stock,خضار مشكلة /بقدونس +نعنع+جرادة 1 كيلو,37,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,230,In Stock,ميزان,Weight,230,225.0,5.442417710521793,1.0986122886681096,0.0,0.0,0,5.0,Decreased (Sold)
+41401,12.0,44.0,In Stock,انجاص كوستا,11,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,44,In Stock,ميزان,Weight,44,44.0,3.8066624897703196,2.3978952727983707,2.0,20.0,1,0.0,Stable
+41402,13.0,81.0,In Stock,افوكادو اس,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,81,In Stock,ميزان,Weight,81,81.0,4.406719247264253,2.639057329615259,0.0,0.0,0,0.0,Stable
+41406,25.0,40.0,In Stock,قشطة,4,سوبر ماركت بيت الجملة,Unspecified,Supermarket,25.0,40,In Stock,ميزان,Weight,40,40.0,3.713572066704308,3.258096538021482,0.0,0.0,0,0.0,Stable
+41416,150.0,100.0,In Stock,سيروم ايفكلار من لاروش بوزيه,28,سوافيه كوزمتكس,Unspecified,Perfumer,150.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,5.017279836814924,0.0,0.0,0,0.0,Stable
+41417,45.0,100.0,In Stock,صابونة ميلانو V.c,17,سوافيه كوزمتكس,Unspecified,Perfumer,45.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,3.828641396489095,0.0,0.0,0,0.0,Stable
+41423,8.0,95.0,In Stock,ليمون,5,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,99,In Stock,ميزان,Weight,99,95.0,4.605170185988092,2.1972245773362196,0.0,0.0,0,4.0,Decreased (Sold)
+41427,10.0,40.0,In Stock,لبنة كحيل,9,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,40,In Stock,علبة,Pack/Box,40,40.0,3.713572066704308,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41451,8.0,160.0,In Stock,شيبسي Lays 90g,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,160,In Stock,علبة,Pack/Box,160,160.0,5.081404364984463,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41457,5.0,20.0,In Stock,سلطة متبل باذنجان ابو عيطة 180 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,20,In Stock,كيس,Bag/Bundle,20,20.0,3.044522437723423,1.791759469228055,0.0,0.0,0,0.0,Stable
+41459,60.0,100.0,In Stock,كلماري مجمد 1 كيلو,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,60.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.110873864173311,0.0,0.0,0,0.0,Stable
+41461,20.0,14.0,In Stock,سمك بوري مجمد,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,14,In Stock,Unspecified,Unspecified,14,14.0,2.70805020110221,3.044522437723423,0.0,0.0,0,0.0,Stable
+41477,18.0,1000.0,In Stock,طاووق دوروم,11,مطعم أضنة-Adana,Unspecified,Restaurant,18.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41478,100.0,100.0,In Stock,كريمKORMESIC 5X Neck Brightening,32,سوافيه كوزمتكس,Unspecified,Perfumer,100.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,4.61512051684126,0.0,0.0,0,0.0,Stable
+41500,20.0,15.0,In Stock,زنجبيل,6,سوبر ماركت بيت الجملة,Unspecified,Supermarket,32.0,15,In Stock,ميزان,Weight,15,15.0,2.772588722239781,3.4965075614664802,-12.0,-37.5,1,0.0,Stable
+41544,0.5,96.0,In Stock,فانيلا + بكنج باودر اسرائيلية 10 جم,35,سوبر ماركت بيت الجملة,Unspecified,Supermarket,0.5,96,In Stock,كيس,Bag/Bundle,96,96.0,4.574710978503383,0.4054651081081644,0.0,0.0,0,0.0,Stable
+41546,8.0,82.0,In Stock,سميد TAT 1 جم,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,82,In Stock,كيس,Bag/Bundle,82,82.0,4.418840607796598,2.1972245773362196,0.0,0.0,0,0.0,Stable
+41547,20.0,105.0,In Stock,تمر عنقود 1 كيلو,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,105,In Stock,ميزان,Weight,105,105.0,4.663439094112067,3.044522437723423,0.0,0.0,0,0.0,Stable
+41549,7.0,82.0,In Stock,شوكلاتة رافيلو 3قطع,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,82,In Stock,حبة,Piece/Item,82,82.0,4.418840607796598,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41551,18.0,103.0,In Stock,قهوة بن الحموي 180 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,103,In Stock,حبة,Piece/Item,103,103.0,4.6443908991413725,2.9444389791664403,0.0,0.0,0,0.0,Stable
+41552,3.0,180.0,In Stock,قهوة بن الحموي 20 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,180,In Stock,كيس,Bag/Bundle,180,180.0,5.198497031265826,1.3862943611198906,0.0,0.0,0,0.0,Stable
+41562,5.0,244.0,In Stock,بزر شمس 125 جرام,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,244,In Stock,125 جم,Weight,244,244.0,5.501258210544727,1.791759469228055,0.0,0.0,0,0.0,Stable
+41574,1.0,43.0,In Stock,شعر بنات 1 شيكل,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,1.0,43,In Stock,حبة,Piece/Item,43,43.0,3.784189633918261,0.6931471805599453,0.0,0.0,0,0.0,Stable
+41587,5.0,14.0,In Stock,بامية ابو تاج علب 400 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,14,In Stock,علبة,Pack/Box,14,14.0,2.70805020110221,1.791759469228055,0.0,0.0,0,0.0,Stable
+41593,5.0,7.0,In Stock,ذرة حلوة فودي 400 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,7,In Stock,علبة,Pack/Box,7,7.0,2.0794415416798357,1.791759469228055,0.0,0.0,0,0.0,Stable
+41609,10.0,5.0,In Stock,مرتديلا المقدسية 450 جم,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,5,In Stock,اصبع,Piece/Item,5,5.0,1.791759469228055,2.3978952727983707,0.0,0.0,0,0.0,Stable
+41619,13.0,2.0,In Stock,لبنة سيدار 300 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,2,In Stock,علبة,Pack/Box,2,2.0,1.0986122886681096,2.639057329615259,0.0,0.0,0,0.0,Stable
+41621,7.0,8.0,In Stock,لبن مش ابو عيطة 400 جرام,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,8,In Stock,علبة,Pack/Box,8,8.0,2.1972245773362196,2.0794415416798357,0.0,0.0,0,0.0,Stable
+41625,13.0,7.0,In Stock,لبن رايب النادي 1 لتر,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,7,In Stock,علبة,Pack/Box,7,7.0,2.0794415416798357,2.639057329615259,0.0,0.0,0,0.0,Stable
+41649,300.0,100.0,In Stock,مجموعة اكسفولياك للبشرة الدهنية والمختلطة والمعروضة لحب الشباب,62,صيدلية الترا ليان,Unspecified,Pharmacy,300.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,5.707110264748875,0.0,0.0,0,0.0,Stable
+41658,30.0,100.0,In Stock,بيتزا بيبروني,13,davinci coffe,Unspecified,Restaurant,30.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+41660,20.0,100.0,In Stock,سلطة دافنشي,11,davinci coffe,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.044522437723423,0.0,0.0,0,0.0,Stable
+41668,75.0,100.0,In Stock,عيون حلبي,9,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,75.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.330733340286331,0.0,0.0,0,0.0,Stable
+41678,75.0,1000.0,In Stock,بقلاوة تركية بالحلبي,20,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,75.0,1000,In Stock,Unspecified,Unspecified,1000,1000.0,6.90875477931522,4.330733340286331,0.0,0.0,0,0.0,Stable
+41687,160.0,0.0,Removed / Unavailable,سوري شاورما,11,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.58351893845611,125.0,357.14285714285717,1,100.0,Out of Stock / Removed
+41691,160.0,0.0,Removed / Unavailable,اساور عربية بالجبنة,19,شاورما أبو حصيرة,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.713572066704308,120.0,300.0,1,100.0,Out of Stock / Removed
+41697,160.0,0.0,Removed / Unavailable,تشكن بيتزا,10,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.58351893845611,125.0,357.14285714285717,1,100.0,Out of Stock / Removed
+41702,160.0,0.0,Removed / Unavailable,برجر دبل,8,شاورما أبو حصيرة,Unspecified,Restaurant,45.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,3.828641396489095,115.0,255.55555555555554,1,1000.0,Out of Stock / Removed
+41710,160.0,0.0,Removed / Unavailable,بيتزا خضار,10,شاورما أبو حصيرة,Unspecified,Restaurant,12.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,2.5649493574615367,148.0,1233.3333333333335,1,1000.0,Out of Stock / Removed
+41715,160.0,0.0,Removed / Unavailable,بيتزا مكس لحوم,14,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,3.58351893845611,125.0,357.14285714285717,1,100.0,Out of Stock / Removed
+41716,160.0,0.0,Removed / Unavailable,الفصول الاربعة,14,شاورما أبو حصيرة,Unspecified,Restaurant,30.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,3.4339872044851463,130.0,433.3333333333333,1,1000.0,Out of Stock / Removed
+41718,160.0,0.0,Removed / Unavailable,كريب مكس,8,شاورما أبو حصيرة,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,3.713572066704308,120.0,300.0,1,1000.0,Out of Stock / Removed
+41721,160.0,0.0,Removed / Unavailable,ذرة بالمايونيز,14,شاورما أبو حصيرة,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified,1000,0.0,6.90875477931522,2.3978952727983707,150.0,1500.0,1,1000.0,Out of Stock / Removed
+41730,30.0,999999998.0,In Stock,دبوس دجاج مشوي,14,مشاوي الجرجاوي,دير البلح,Restaurant,30.0,999999999,In Stock,Unspecified,Unspecified,10000,10000.0,9.210440366976517,3.4339872044851463,0.0,0.0,0,0.0,Stable
+41738,90.0,100.0,In Stock,"Jamieson Biotin 1,000 mcg",25,صيدلية الترا ليان,Unspecified,Pharmacy,90.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.51085950651685,0.0,0.0,0,0.0,Stable
+41740,60.0,100.0,In Stock,Jamieson B 100 Complex (Timed Release),38,صيدلية الترا ليان,Unspecified,Pharmacy,60.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.110873864173311,0.0,0.0,0,0.0,Stable
+41746,130.0,100.0,In Stock,Jamieson Collagen AR,20,صيدلية الترا ليان,Unspecified,Pharmacy,130.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.875197323201151,0.0,0.0,0,0.0,Stable
+41748,80.0,100.0,In Stock,Jamieson Multi 100% Complete Vitamin – Men,42,صيدلية الترا ليان,Unspecified,Pharmacy,80.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,4.394449154672439,0.0,0.0,0,0.0,Stable
+42264,160.0,0.0,Removed / Unavailable,بصل صغير للشوي,14,UTLOB MART,Unspecified,Supermarket,7.0,100,In Stock,Unspecified,Unspecified,100,0.0,4.61512051684126,2.0794415416798357,153.0,2185.714285714286,1,100.0,Out of Stock / Removed
+42267,9.0,100.0,In Stock,سيرج نباتي 1 لتر,16,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.302585092994046,0.0,0.0,0,0.0,Stable
+42277,0.5,100.0,In Stock,فانيلا / بيكينج باودر الشنار 9 جم,33,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,ظرف,Pack/Box,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42305,10.0,100.0,In Stock,فيزون حريمي,11,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42307,2.0,98.0,In Stock,اندومي سيداب 85 جم,18,ديريال مول,دير البلح,Supermarket,2.0,98,In Stock,باكو,Pack/Box,98,98.0,4.59511985013459,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42314,0.5,100.0,In Stock,نسكافيه كوفي ستريك مكس 3×1,26,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,اصبع,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,-0.5,-50.0,1,0.0,Stable
+42326,10.0,100.0,In Stock,بلوزة حريمي كت,14,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42333,4.0,100.0,In Stock,ملح طعام بيور 1 كيلو,20,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42334,21.0,100.0,In Stock,ورق محارم بيونير 800 جم,23,ديريال مول,دير البلح,Supermarket,21.0,100,In Stock,ربطة,Bag/Bundle,100,100.0,4.61512051684126,3.091042453358316,0.0,0.0,0,0.0,Stable
+42339,15.0,100.0,In Stock,حليب بودرة لارين 400 جم,23,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,2.833213344056216,-1.0,-6.25,1,0.0,Stable
+42341,160.0,0.0,Removed / Unavailable,عصير بيتي 235 مل,16,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,عبوة,Pack/Box,100,0.0,4.61512051684126,1.252762968495368,157.5,6300.0,1,100.0,Out of Stock / Removed
+42346,3.5,100.0,In Stock,مسبحة فول مع حمص  بيونير 400 جم,31,ديريال مول,دير البلح,Supermarket,3.5,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.5040773967762742,0.0,0.0,0,0.0,Stable
+42357,5.0,100.0,In Stock,ذرة صابحة 340 جرام,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42361,1.5,100.0,In Stock,مينتوس نعنع,11,ديريال مول,دير البلح,Supermarket,1.5,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,0.9162907318741551,0.0,0.0,0,0.0,Stable
+42363,6.0,100.0,In Stock,مسحوق غسيل بينجو 1 كيلو,23,ديريال مول,دير البلح,Supermarket,7.5,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.1400661634962708,-1.5,-20.0,1,0.0,Stable
+42378,1.0,100.0,In Stock,صلصة النخلة 70جم,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42381,1.5,98.0,In Stock,سلك جلي زنبرك صغير,18,ديريال مول,دير البلح,Supermarket,1.5,98,In Stock,حبة,Piece/Item,98,98.0,4.59511985013459,0.9162907318741551,0.0,0.0,0,0.0,Stable
+42388,6.5,98.0,In Stock,بصل,3,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,Unspecified,Unspecified,100,98.0,4.61512051684126,1.9459101490553132,0.5,8.333333333333332,1,2.0,Decreased (Sold)
+42393,27.0,100.0,In Stock,حفاضات تافي,11,ديريال مول,دير البلح,Supermarket,27.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,3.332204510175204,0.0,0.0,0,0.0,Stable
+42397,3.0,100.0,In Stock,لزق عريض صغير,13,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42406,3.0,100.0,In Stock,معجون اسنان سيجنال صغير signal,30,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,اصبع,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42413,5.0,100.0,In Stock,تونة بيونير 160 جم,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42418,3.0,100.0,In Stock,"صحن ميلامين 5""",14,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42430,5.0,100.0,In Stock,مربى ورد 500 جم,15,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42432,7.0,100.0,In Stock,بندورة مقطعة بيونير 400 جم,26,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42440,4.0,100.0,In Stock,تونة سفانة 140 جم,17,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42452,3.0,100.0,In Stock,ورق تواليت سيلفا 4 طبقات,24,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,لفة,Bag/Bundle,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42457,2.5,100.0,In Stock,صلصة لافيجو 300 جرام,20,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,-0.5,-16.666666666666664,1,0.0,Stable
+42458,4.5,100.0,In Stock,عصير راني 235 مل,16,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,1.6094379124341003,0.5,12.5,1,0.0,Stable
+42467,4.0,100.0,In Stock,ذرة المتحدون 400 جم,19,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42475,25.0,100.0,In Stock,عسل كلاسيك 400 جم,17,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,بظاظ,Other,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+42483,160.0,0.0,Removed / Unavailable,كريم كراميل دريم 21 جم,22,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,باكو,Pack/Box,100,0.0,4.61512051684126,1.0986122886681096,158.0,7900.0,1,100.0,Out of Stock / Removed
+42498,0.5,99.0,In Stock,مصاص مارشملو ملون,17,ديريال مول,دير البلح,Supermarket,0.5,99,In Stock,قطعة,Piece/Item,99,99.0,4.605170185988092,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42500,25.0,100.0,In Stock,سكر تركي تاريم 5 كجم,20,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+42501,7.0,100.0,In Stock,بقسماط ابو حميد 200 جم,22,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42504,1.0,100.0,In Stock,شوكولاتة باولا سوداني 19.8 جم,29,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42513,2.5,96.0,In Stock,جبنة فيتا المراعي 250 جم,24,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,علبة,Pack/Box,100,96.0,4.61512051684126,1.0986122886681096,0.5,25.0,1,4.0,Decreased (Sold)
+42523,30.0,100.0,In Stock,زيت زيتون لاسبانولا 1 لتر,25,ديريال مول,دير البلح,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,3.4339872044851463,0.0,0.0,0,0.0,Stable
+42538,3.0,100.0,In Stock,ويفر ساريلا 33 جم,17,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42550,160.0,0.0,Removed / Unavailable,لحمة وزة يونيون لوف 200 جرام,28,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box,100,0.0,4.61512051684126,1.791759469228055,155.0,3100.0,1,100.0,Out of Stock / Removed
+42553,160.0,0.0,Removed / Unavailable,ترمس حلو,8,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,وزن,Weight,100,0.0,4.61512051684126,2.1972245773362196,152.0,1900.0,1,100.0,Out of Stock / Removed
+42554,5.0,97.0,In Stock,ذرة مجمدة 230 جم,16,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item,100,97.0,4.61512051684126,1.791759469228055,0.0,0.0,0,3.0,Decreased (Sold)
+42557,4.5,100.0,In Stock,ذرة شيلات 340 جم,16,ديريال مول,دير البلح,Supermarket,4.5,100,In Stock,اصبع,Piece/Item,100,100.0,4.61512051684126,1.7047480922384253,0.0,0.0,0,0.0,Stable
+42564,8.0,100.0,In Stock,لحمة مدائن اكسترا 310 جرام,26,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+42579,1.0,100.0,In Stock,مشط بلاستيك,11,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42581,7.0,100.0,In Stock,شاي احمد 25 فتلة,16,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42589,27.0,100.0,In Stock,براد شاي كيتيل 0.5 لتر,22,ديريال مول,دير البلح,Supermarket,27.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.332204510175204,0.0,0.0,0,0.0,Stable
+42595,10.0,100.0,In Stock,ارز بسمتي ابو حميد 1 كجم اخضر,29,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,ظرف,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42605,28.0,100.0,In Stock,سيرج نباتي يونجا 3 لتر  yonca,29,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,أصبع,Piece/Item,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+42609,12.0,100.0,In Stock,زعتر بزيت الزيتون بلدي ابو حميد 250جم,37,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+42615,0.5,96.0,In Stock,كيك هوهوز 24 جم,15,ديريال مول,دير البلح,Supermarket,0.5,96,In Stock,زجاجة,Bottle/Jar,96,96.0,4.574710978503383,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42620,6.0,100.0,In Stock,سائل بريل متعدد الاستعمال 600 مل,32,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+42641,160.0,0.0,Removed / Unavailable,عصير سبرينج 1.5 لتر,19,ديريال مول,دير البلح,Supermarket,9.0,99,In Stock,عبوة,Pack/Box,99,0.0,4.605170185988092,2.302585092994046,151.0,1677.7777777777778,1,99.0,Out of Stock / Removed
+42643,8.0,100.0,In Stock,صحن ميلامين مفرود رقم 3,23,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,وزن,Weight,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+42656,15.0,100.0,In Stock,شامبو دوف 400 مل dove,21,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.639057329615259,2.0,15.384615384615385,1,0.0,Stable
+42663,18.0,100.0,In Stock,شامبو لوريال الفيف 400 مل,25,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+42671,8.0,100.0,In Stock,قشارة بطاطا اصلية,17,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+42673,22.0,100.0,In Stock,عطر,3,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+42674,10.0,100.0,In Stock,ريد بول 250 مل,14,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42679,3.0,100.0,In Stock,قشطة الفصول الاربعة 155 جم,26,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,كاسة,Bottle/Jar,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42688,10.0,100.0,In Stock,صحن 7.5 انش,11,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42695,7.0,100.0,In Stock,مج محزز,7,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعه,Piece/Item,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42724,5.0,100.0,In Stock,ورق محارم مايلو 170,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42726,6.0,100.0,In Stock,صلصة يونجا 400 جم,17,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+42728,25.0,100.0,In Stock,اسبريه ماركة,12,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,لوح,Piece/Item,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+42731,7.0,100.0,In Stock,ارز بسمتي العوافي 1كيلو,23,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قالب,Piece/Item,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42732,15.0,98.0,In Stock,جبنة جريتست 500 جم,18,ديريال مول,دير البلح,Supermarket,23.0,98,In Stock,حبة,Piece/Item,98,98.0,4.59511985013459,3.1780538303479458,-8.0,-34.78260869565217,1,0.0,Stable
+42738,160.0,0.0,Removed / Unavailable,كولا  1لتر SARIYER,18,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,ظرف,Pack/Box,100,0.0,4.61512051684126,2.9444389791664403,142.0,788.8888888888889,1,100.0,Out of Stock / Removed
+42745,28.0,100.0,In Stock,سمسم محمص,9,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,3.367295829986474,0.0,0.0,0,0.0,Stable
+42759,4.0,100.0,In Stock,مياه داملا 1.5 لتر,18,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42764,1.0,96.0,In Stock,شوكلاتة سنكرز 18 جم,19,ديريال مول,دير البلح,Supermarket,1.0,96,In Stock,قطعة,Piece/Item,96,96.0,4.574710978503383,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42766,6.0,100.0,In Stock,سائل جلي اوكسي,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.9459101490553132,0.0,0.0,0,0.0,Stable
+42767,18.0,100.0,In Stock,شاي احمد 100 فتلة,17,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,كرتونة,Pack/Box,100,100.0,4.61512051684126,2.9444389791664403,0.0,0.0,0,0.0,Stable
+42768,7.0,100.0,In Stock,لانشون المدائن 300 جم,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42770,160.0,0.0,Removed / Unavailable,مايونيز جرين فود ٢٣٧ جم,23,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,مرطبان,Bottle/Jar,100,0.0,4.61512051684126,2.0794415416798357,153.0,2185.714285714286,1,100.0,Out of Stock / Removed
+42771,8.0,100.0,In Stock,أرز بسمتي الموسم 1 كيلو,23,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,2.1972245773362196,0.0,0.0,0,0.0,Stable
+42772,3.0,100.0,In Stock,جبنة بريجو مثلثات 8 قطع,23,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,1.252762968495368,0.5,20.0,1,0.0,Stable
+42786,160.0,0.0,Removed / Unavailable,طحينية الميزان 225 جم,21,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,علبة,Pack/Box,100,0.0,4.61512051684126,1.9459101490553132,154.0,2566.666666666667,1,100.0,Out of Stock / Removed
+42788,15.0,100.0,In Stock,كريمة تنوفا 250 مل,18,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.772588722239781,0.0,0.0,0,0.0,Stable
+42790,3.0,100.0,In Stock,توابل المعدلة,13,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42791,16.0,100.0,In Stock,فوط غبرة شايني 10 قــ,21,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,ربطة,Bag/Bundle,100,100.0,4.61512051684126,2.833213344056216,0.0,0.0,0,0.0,Stable
+42792,0.5,100.0,In Stock,قرطاس شوكلاتة بلاس تينج,23,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42793,9.0,100.0,In Stock,انجاص,5,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.4849066497880004,-2.0,-18.181818181818183,1,0.0,Stable
+42794,16.0,100.0,In Stock,فلفل سلطان,10,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,1.9459101490553132,10.0,166.66666666666669,1,0.0,Stable
+42795,5.0,100.0,In Stock,مربى آد مي 360 جم,17,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42805,10.0,100.0,In Stock,كحل مشكل قلم,12,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,اصبع,Piece/Item,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42806,1.0,100.0,In Stock,شوكو اريا 125 مل,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,0.6931471805599453,0.0,0.0,0,0.0,Stable
+42809,10.0,100.0,In Stock,معطر ارضيات اجاكس 1 لتر,23,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42813,36.0,100.0,In Stock,جوز هند خشن,11,ديريال مول,دير البلح,Supermarket,36.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,3.6109179126442243,0.0,0.0,0,0.0,Stable
+42817,11.0,100.0,In Stock,تفاح امريكي,11,ديريال مول,دير البلح,Supermarket,9.5,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.3513752571634776,1.5,15.789473684210526,1,0.0,Stable
+42823,5.0,100.0,In Stock,مشروم كرنفال 400 جم,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42824,10.0,100.0,In Stock,ماء ورد صابحة 500 مل,20,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42829,5.0,100.0,In Stock,مشروم النخلة 400 جم,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42830,48.0,100.0,In Stock,بهار حب,7,ديريال مول,دير البلح,Supermarket,48.0,100,In Stock,وزن,Weight,100,100.0,4.61512051684126,3.8918202981106265,0.0,0.0,0,0.0,Stable
+42833,8.5,100.0,In Stock,أرز أبو العيال 1 كيلو,21,ديريال مول,دير البلح,Supermarket,8.5,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.2512917986064953,0.0,0.0,0,0.0,Stable
+42834,4.0,0.0,Removed / Unavailable,حمص حب رويال هيلز 400 جم,24,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box,100,0.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,100.0,Out of Stock / Removed
+42840,160.0,0.0,Removed / Unavailable,نقانق زجلوبك 400 جم,19,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,قالب,Piece/Item,100,0.0,4.61512051684126,2.833213344056216,144.0,900.0,1,100.0,Out of Stock / Removed
+42841,0.5,100.0,In Stock,كيكسترا ميني,12,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42842,9.0,100.0,In Stock,صحن بورسلان مفرود رقم 5,23,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,قطعه,Piece/Item,100,100.0,4.61512051684126,2.302585092994046,0.0,0.0,0,0.0,Stable
+42847,2.5,100.0,In Stock,ورق مبلل رونزا 40 ورقة,22,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.252762968495368,0.0,0.0,0,0.0,Stable
+42848,10.5,100.0,In Stock,مرتديلا سلوى القدس 450 جم,25,ديريال مول,دير البلح,Supermarket,10.5,100,In Stock,عمود,Other,100,100.0,4.61512051684126,2.4423470353692043,0.0,0.0,0,0.0,Stable
+42849,4.0,100.0,In Stock,صحن ميلامين صغير 1,18,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعه,Piece/Item,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42850,13.0,100.0,In Stock,مماسح ارضيات شايني 3 قـ,23,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,2.639057329615259,0.0,0.0,0,0.0,Stable
+42862,10.0,100.0,In Stock,كلور جل 750 مل ABC,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42863,3.0,100.0,In Stock,مولتو ماجنوم 80 جم,18,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42869,3.0,100.0,In Stock,شوربة جولدن 55 جم,17,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42870,11.0,0.0,Removed / Unavailable,بامية فريو مجمدة 400 غرام,25,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,باكو,Pack/Box,100,0.0,4.61512051684126,2.4849066497880004,0.0,0.0,0,100.0,Out of Stock / Removed
+42874,10.0,100.0,In Stock,شامبو جسم لوكس 250 مل,21,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable
+42875,25.0,100.0,In Stock,شامبو لوريال 600 مل,19,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,3.258096538021482,0.0,0.0,0,0.0,Stable
+42877,2.0,100.0,In Stock,مارشملو مارشزون 60 جم,21,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42881,22.0,100.0,In Stock,زيت شعر,7,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,حبة,Piece/Item,100,100.0,4.61512051684126,3.1354942159291497,0.0,0.0,0,0.0,Stable
+42882,3.0,100.0,In Stock,شوكولاتة أولكر دريم 40.5 جم,27,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42892,2.0,97.0,In Stock,شوكلاتة ساريلا 33 جم,20,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,قطعة,Piece/Item,99,97.0,4.605170185988092,1.0986122886681096,0.0,0.0,0,2.0,Decreased (Sold)
+42902,160.0,0.0,Removed / Unavailable,شيبس ويز 12 جم,14,ديريال مول,دير البلح,Supermarket,0.5,99,In Stock,قطعة,Piece/Item,99,0.0,4.605170185988092,0.4054651081081644,159.5,31900.0,1,99.0,Out of Stock / Removed
+42903,7.0,100.0,In Stock,ملقط طعام سلطة ستانلس,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42904,34.0,100.0,In Stock,زيت زيتون الارض المقدسة 1 لتر,29,ديريال مول,دير البلح,Supermarket,34.0,100,In Stock,عبوة,Pack/Box,100,100.0,4.61512051684126,3.5553480614894135,0.0,0.0,0,0.0,Stable
+42913,160.0,0.0,Removed / Unavailable,زيتون اسود مقطع بريشن 560 جم,28,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,علبة,Pack/Box,100,0.0,4.61512051684126,2.1972245773362196,152.0,1900.0,1,100.0,Out of Stock / Removed
+42914,38.0,100.0,In Stock,حفاضات مولفيكس رقم 1- 40 قـ,27,ديريال مول,دير البلح,Supermarket,38.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,3.6635616461296463,0.0,0.0,0,0.0,Stable
+42920,2.0,99.0,In Stock,شيبس بيوجلز 25 جم,17,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,باكو,Pack/Box,99,99.0,4.605170185988092,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42922,4.0,100.0,In Stock,مصفاة شاي صغيرة,15,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42930,12.0,100.0,In Stock,شالة ديجيتال,12,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,2.5649493574615367,0.0,0.0,0,0.0,Stable
+42933,160.0,0.0,Removed / Unavailable,برازق /قرشلة النور اصبع 500 جرام,32,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box,100,0.0,4.61512051684126,2.639057329615259,147.0,1130.769230769231,1,100.0,Out of Stock / Removed
+42934,7.0,99.0,In Stock,مجرود بلاستيك شايني SHINY,25,ديريال مول,دير البلح,Supermarket,7.0,99,In Stock,عدد,Piece/Item,99,99.0,4.605170185988092,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42944,2.0,100.0,In Stock,صحون زبادي,10,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,ربطة,Bag/Bundle,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42945,40.0,100.0,In Stock,دقة نفل,7,ديريال مول,دير البلح,Supermarket,40.0,100,In Stock,وزن,Weight,100,100.0,4.61512051684126,3.713572066704308,0.0,0.0,0,0.0,Stable
+42946,5.0,100.0,In Stock,صلصة هاينز 360 جرام,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42949,2.0,100.0,In Stock,قهوة ابو حميد صغير,18,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,1.0986122886681096,0.0,0.0,0,0.0,Stable
+42963,3.0,100.0,In Stock,جبنة مثلثات توب فاليو 8 قـ,26,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,علبة,Pack/Box,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42965,9.0,100.0,In Stock,ويفر اميرتي 125 جم,18,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.302585092994046,0.0,0.0,0,0.0,Stable
+42967,7.0,100.0,In Stock,شفر فلامينجو 3 قطع,18,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,كرت,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42969,5.0,100.0,In Stock,مسحوق غسيل بيروس 450 جم,23,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box,100,100.0,4.61512051684126,1.791759469228055,0.0,0.0,0,0.0,Stable
+42970,0.5,100.0,In Stock,بسكويت لوش 34 جم,16,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,عدد,Piece/Item,100,100.0,4.61512051684126,0.4054651081081644,0.0,0.0,0,0.0,Stable
+42971,4.0,100.0,In Stock,مارشملو مستر سويت 35 جم,23,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42973,3.0,100.0,In Stock,صحن بلاستيك ملون مفرود 1,24,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.3862943611198906,0.0,0.0,0,0.0,Stable
+42980,7.0,100.0,In Stock,ملاقط غسيل 24 قـ LALE,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,باكو,Pack/Box,100,100.0,4.61512051684126,2.0794415416798357,0.0,0.0,0,0.0,Stable
+42983,4.0,100.0,In Stock,ممسحة ارضيات - رمادي,20,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item,100,100.0,4.61512051684126,1.6094379124341003,0.0,0.0,0,0.0,Stable
+42984,16.0,100.0,In Stock,بقسماط اسرائيلي نفل,19,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,Unspecified,Unspecified,100,100.0,4.61512051684126,2.833213344056216,0.0,0.0,0,0.0,Stable
+42987,160.0,0.0,Removed / Unavailable,دبس رمان نيوم 750 جم,20,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box,100,0.0,4.61512051684126,2.3978952727983707,150.0,1500.0,1,100.0,Out of Stock / Removed
+43002,10.0,100.0,In Stock,دبس تمر الارض المقدسة 500 جم,28,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,مرطبان,Bottle/Jar,100,100.0,4.61512051684126,2.3978952727983707,0.0,0.0,0,0.0,Stable

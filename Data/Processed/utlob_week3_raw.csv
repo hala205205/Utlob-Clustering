@@ -1,0 +1,751 @@
+product_id,price_w3,stock_quantity_w3,availability_w3
+19242,10.0,1000.0,In Stock
+19243,20.0,1000.0,In Stock
+19247,10.0,1000.0,In Stock
+19249,10.0,1000.0,In Stock
+19256,50.0,8999.0,In Stock
+19257,50.0,1000.0,In Stock
+19273,40.0,1000.0,In Stock
+19280,80.0,96.0,In Stock
+19285,25.0,183.0,In Stock
+19353,45.0,996.0,In Stock
+19359,40.0,10000.0,In Stock
+19360,80.0,1000.0,In Stock
+19368,20.0,1900.0,In Stock
+19381,35.0,1888.0,In Stock
+19402,60.0,1900.0,In Stock
+19409,90.0,999.0,In Stock
+19419,80.0,996.0,In Stock
+19424,80.0,9997.0,In Stock
+19425,130.0,10000.0,In Stock
+19426,35.0,1900.0,In Stock
+19434,40.0,101.0,In Stock
+19439,25.0,1000.0,In Stock
+19448,31.0,1699.0,In Stock
+20298,35.0,92.0,In Stock
+20318,35.0,1000.0,In Stock
+20495,22.0,100.0,In Stock
+20508,80.0,114.0,In Stock
+20559,35.0,34.0,In Stock
+20593,20.0,105.0,In Stock
+20596,18.0,148.0,In Stock
+20646,29.0,100.0,In Stock
+20667,160.0,,Removed / Unavailable
+20702,160.0,,Removed / Unavailable
+20703,160.0,,Removed / Unavailable
+20725,160.0,,Removed / Unavailable
+20758,15.0,1000.0,In Stock
+20806,70.0,98.0,In Stock
+20812,7.0,97.0,In Stock
+20879,20.0,1000.0,In Stock
+21142,40.0,999.0,In Stock
+21144,50.0,996.0,In Stock
+21159,20.0,997.0,In Stock
+21215,25.0,10000.0,In Stock
+25549,40.0,9996.0,In Stock
+25570,35.0,9984.0,In Stock
+25573,30.0,9998.0,In Stock
+25587,35.0,20.0,In Stock
+25669,28.0,10000.0,In Stock
+25704,30.0,1000.0,In Stock
+27922,40.0,9999.0,In Stock
+27924,40.0,10000.0,In Stock
+31557,6.0,93.0,In Stock
+32351,45.0,999.0,In Stock
+33177,50.0,100.0,In Stock
+33220,10.0,100.0,In Stock
+33229,20.0,100.0,In Stock
+33281,4.0,100.0,In Stock
+33314,4.0,100.0,In Stock
+33315,4.0,100.0,In Stock
+33318,4.0,100.0,In Stock
+33322,4.0,100.0,In Stock
+33334,4.0,100.0,In Stock
+33344,15.0,100.0,In Stock
+33871,22.0,100.0,In Stock
+33877,22.0,100.0,In Stock
+34011,38.0,38.0,In Stock
+34039,10.0,30.0,In Stock
+34046,3.0,30.0,In Stock
+34055,16.0,50.0,In Stock
+34063,5.0,50.0,In Stock
+34078,15.0,50.0,In Stock
+34080,10.0,50.0,In Stock
+34088,38.0,38.0,In Stock
+34379,35.0,996.0,In Stock
+35312,7.0,7.0,In Stock
+35313,18.0,18.0,In Stock
+35320,20.0,19.0,In Stock
+36286,50.0,100.0,In Stock
+36316,25.0,100.0,In Stock
+36318,40.0,100.0,In Stock
+36666,30.0,98.0,In Stock
+36678,10.0,100.0,In Stock
+36836,7.0,1000.0,In Stock
+36933,25.0,100.0,In Stock
+36950,40.0,100.0,In Stock
+36969,4.0,100.0,In Stock
+36993,8.0,100.0,In Stock
+37016,6.0,100.0,In Stock
+37031,8.0,100.0,In Stock
+37232,20.0,100.0,In Stock
+37292,18.0,100.0,In Stock
+37314,20.0,100.0,In Stock
+37315,17.0,100.0,In Stock
+37383,160.0,,Removed / Unavailable
+37448,10.0,100.0,In Stock
+37487,3.5,70.0,In Stock
+38185,7.0,50.0,In Stock
+38186,6.0,50.0,In Stock
+38241,35.0,48.0,In Stock
+38272,2.0,100.0,In Stock
+38282,3.0,100.0,In Stock
+38305,20.0,100.0,In Stock
+38314,20.0,100.0,In Stock
+38377,300.0,50.0,In Stock
+38392,1.0,192.0,In Stock
+38482,35.0,998.0,In Stock
+38546,20.0,1997.0,In Stock
+38625,12.0,100.0,In Stock
+38651,7.0,100.0,In Stock
+41007,10.0,98.0,In Stock
+41069,6.0,100.0,In Stock
+41091,6.0,100.0,In Stock
+41137,1.0,100.0,In Stock
+41172,20.0,100.0,In Stock
+41219,5.0,99.0,In Stock
+41228,4.0,100.0,In Stock
+41274,2.0,100.0,In Stock
+41288,15.0,100.0,In Stock
+41291,6.0,99.0,In Stock
+41303,15.0,100.0,In Stock
+41327,5.0,100.0,In Stock
+41332,7.0,99.0,In Stock
+41357,27.0,100.0,In Stock
+41484,100.0,100.0,In Stock
+41581,90.0,3.0,In Stock
+41594,12.0,7.0,In Stock
+41608,21.0,13.0,In Stock
+41637,30.0,100.0,In Stock
+41652,27.0,100.0,In Stock
+41684,15.0,100.0,In Stock
+41732,200.0,100.0,In Stock
+41742,100.0,100.0,In Stock
+41755,50.0,100.0,In Stock
+42284,1.0,100.0,In Stock
+42300,2.0,100.0,In Stock
+42311,1.0,100.0,In Stock
+42321,2.5,100.0,In Stock
+42349,1.0,100.0,In Stock
+42367,14.0,100.0,In Stock
+42382,11.5,98.0,In Stock
+42396,2.5,96.0,In Stock
+42436,1.0,100.0,In Stock
+42465,10.0,100.0,In Stock
+42657,10.0,100.0,In Stock
+42664,11.0,100.0,In Stock
+42667,1.0,100.0,In Stock
+42692,1.0,100.0,In Stock
+42697,1.0,98.0,In Stock
+42739,0.5,100.0,In Stock
+42746,7.0,100.0,In Stock
+42769,4.0,94.0,In Stock
+42814,2.0,99.0,In Stock
+42818,1.0,100.0,In Stock
+42845,5.0,100.0,In Stock
+42878,11.0,100.0,In Stock
+42891,25.0,100.0,In Stock
+42921,1.0,99.0,In Stock
+42923,28.0,100.0,In Stock
+42926,22.0,100.0,In Stock
+42972,1.0,100.0,In Stock
+43001,24.0,100.0,In Stock
+43041,7.0,100.0,In Stock
+43063,5.0,100.0,In Stock
+43169,3.0,100.0,In Stock
+43184,5.0,100.0,In Stock
+43199,10.0,100.0,In Stock
+43210,18.0,100.0,In Stock
+43211,48.0,100.0,In Stock
+43227,14.0,100.0,In Stock
+43265,20.0,100.0,In Stock
+43270,15.0,100.0,In Stock
+43287,15.0,56.0,In Stock
+43290,21.0,186.0,In Stock
+43295,13.0,24.0,In Stock
+43298,10.0,140.0,In Stock
+43324,7.0,144.0,In Stock
+43346,7.0,503.0,In Stock
+43379,10.0,100.0,In Stock
+43420,7.0,100.0,In Stock
+43474,5.0,50.0,In Stock
+43524,11.0,37.0,In Stock
+20313,40.0,1000.0,In Stock
+20319,30.0,98.0,In Stock
+20344,22.0,1000.0,In Stock
+20365,53.0,1000.0,In Stock
+20372,45.0,1000.0,In Stock
+20379,10.0,997.0,In Stock
+20380,5.0,1000.0,In Stock
+20477,25.0,67.0,In Stock
+20487,12.0,118.0,In Stock
+20497,45.0,109.0,In Stock
+20512,80.0,200.0,In Stock
+20517,80.0,119.0,In Stock
+20550,30.0,231.0,In Stock
+20554,35.0,90.0,In Stock
+20585,45.0,13.0,In Stock
+20598,18.0,149.0,In Stock
+20601,23.0,100.0,In Stock
+20603,14.0,100.0,In Stock
+20604,20.0,100.0,In Stock
+20605,23.0,100.0,In Stock
+20612,20.0,100.0,In Stock
+20613,23.0,100.0,In Stock
+20624,23.0,100.0,In Stock
+20626,34.0,100.0,In Stock
+20627,28.0,100.0,In Stock
+20635,34.0,100.0,In Stock
+20641,25.0,100.0,In Stock
+20643,25.0,100.0,In Stock
+20645,25.0,89.0,In Stock
+20648,29.0,100.0,In Stock
+20649,29.0,100.0,In Stock
+20651,29.0,100.0,In Stock
+20655,20.0,500.0,In Stock
+20657,20.0,999.0,In Stock
+20662,20.0,998.0,In Stock
+20663,20.0,1000.0,In Stock
+20665,160.0,,Removed / Unavailable
+20674,160.0,,Removed / Unavailable
+20684,160.0,,Removed / Unavailable
+20695,160.0,,Removed / Unavailable
+20699,160.0,,Removed / Unavailable
+20704,160.0,,Removed / Unavailable
+20709,160.0,,Removed / Unavailable
+20728,160.0,,Removed / Unavailable
+20745,160.0,,Removed / Unavailable
+20791,50.0,100.0,In Stock
+20805,120.0,99.0,In Stock
+20811,20.0,98.0,In Stock
+20817,35.0,100.0,In Stock
+20872,25.0,2999.0,In Stock
+20943,15.0,1000.0,In Stock
+20945,160.0,,Removed / Unavailable
+20952,160.0,,Removed / Unavailable
+20957,160.0,,Removed / Unavailable
+20962,160.0,,Removed / Unavailable
+20963,160.0,,Removed / Unavailable
+20965,160.0,,Removed / Unavailable
+21061,10.0,9964.0,In Stock
+21077,10.0,5011.0,In Stock
+21082,8.0,48.0,In Stock
+21084,3.0,50.0,In Stock
+21088,4.0,20.0,In Stock
+21090,3.0,43.0,In Stock
+21093,1.0,100.0,In Stock
+21095,5.0,50.0,In Stock
+21156,30.0,4997.0,In Stock
+21160,20.0,2000.0,In Stock
+21179,45.0,998.0,In Stock
+21201,30.0,10000.0,In Stock
+25548,5.0,9986.0,In Stock
+25553,35.0,10000.0,In Stock
+25559,27.0,9999.0,In Stock
+25560,27.0,9994.0,In Stock
+25563,30.0,9998.0,In Stock
+25574,25.0,1000.0,In Stock
+25580,15.0,9999.0,In Stock
+25582,25.0,10000.0,In Stock
+25592,20.0,1000.0,In Stock
+25609,160.0,,Removed / Unavailable
+25614,35.0,28.0,In Stock
+25617,160.0,,Removed / Unavailable
+25635,25.0,999999990.0,In Stock
+25657,30.0,30000.0,In Stock
+25659,30.0,10000.0,In Stock
+25662,22.0,1000.0,In Stock
+25683,12.0,118.0,In Stock
+25705,35.0,1000.0,In Stock
+27921,160.0,,Removed / Unavailable
+27932,10.0,997.0,In Stock
+27934,20.0,999.0,In Stock
+27935,25.0,9999.0,In Stock
+27943,25.0,1000.0,In Stock
+27944,8.0,9995.0,In Stock
+27946,31.0,9997.0,In Stock
+32289,5.0,76.0,In Stock
+32309,3.5,61.0,In Stock
+32310,6.0,81.0,In Stock
+32364,35.0,10000.0,In Stock
+32366,45.0,10000.0,In Stock
+32372,25.0,10000.0,In Stock
+32484,10.0,99999992.0,In Stock
+33125,20.0,95.0,In Stock
+33137,160.0,,Removed / Unavailable
+33145,19.0,99.0,In Stock
+33150,160.0,,Removed / Unavailable
+33156,15.0,100.0,In Stock
+33160,160.0,,Removed / Unavailable
+33190,35.0,100.0,In Stock
+33210,20.0,100.0,In Stock
+33211,40.0,100.0,In Stock
+33212,10.0,100.0,In Stock
+33217,10.0,100.0,In Stock
+33218,10.0,100.0,In Stock
+33224,20.0,100.0,In Stock
+33241,64.0,100.0,In Stock
+33251,32.0,100.0,In Stock
+33252,32.0,100.0,In Stock
+33254,24.0,100.0,In Stock
+33260,32.0,100.0,In Stock
+33278,50.0,100.0,In Stock
+33303,4.0,100.0,In Stock
+33305,4.0,100.0,In Stock
+33307,4.0,100.0,In Stock
+33309,4.0,100.0,In Stock
+33312,4.0,100.0,In Stock
+33320,4.0,100.0,In Stock
+33321,4.0,100.0,In Stock
+33326,4.0,100.0,In Stock
+33336,160.0,,Removed / Unavailable
+33340,160.0,,Removed / Unavailable
+33341,160.0,,Removed / Unavailable
+33343,160.0,,Removed / Unavailable
+33348,160.0,,Removed / Unavailable
+33868,22.0,100.0,In Stock
+33870,25.0,100.0,In Stock
+33890,20.0,100.0,In Stock
+34010,42.0,42.0,In Stock
+34014,35.0,35.0,In Stock
+34015,36.0,36.0,In Stock
+34019,38.0,37.0,In Stock
+34024,32.0,32.0,In Stock
+34029,53.0,53.0,In Stock
+34030,49.0,49.0,In Stock
+34037,7.0,30.0,In Stock
+34040,10.0,30.0,In Stock
+34047,3.0,30.0,In Stock
+34052,16.0,50.0,In Stock
+34057,17.0,50.0,In Stock
+34058,8.0,50.0,In Stock
+34064,7.0,50.0,In Stock
+34073,15.0,50.0,In Stock
+34077,15.0,50.0,In Stock
+34081,20.0,50.0,In Stock
+34086,22.0,50.0,In Stock
+34090,39.0,39.0,In Stock
+34093,37.0,37.0,In Stock
+34094,37.0,37.0,In Stock
+34096,42.0,42.0,In Stock
+34098,42.0,42.0,In Stock
+34100,38.0,38.0,In Stock
+34101,32.0,32.0,In Stock
+34106,33.0,33.0,In Stock
+34107,20.0,20.0,In Stock
+34329,55.0,149.0,In Stock
+35316,20.0,20.0,In Stock
+35322,45.0,45.0,In Stock
+35325,29.0,29.0,In Stock
+35327,10.0,10.0,In Stock
+35328,10.0,10.0,In Stock
+35329,10.0,10.0,In Stock
+35330,10.0,10.0,In Stock
+35331,7.0,7.0,In Stock
+36264,20.0,96.0,In Stock
+36265,22.0,100.0,In Stock
+36268,35.0,97.0,In Stock
+36279,59.0,100.0,In Stock
+36295,35.0,100.0,In Stock
+36307,3.0,100.0,In Stock
+36326,20.0,100.0,In Stock
+36328,10.0,100.0,In Stock
+36331,15.0,100.0,In Stock
+36332,120.0,100.0,In Stock
+36333,80.0,100.0,In Stock
+36334,60.0,100.0,In Stock
+36338,30.0,100.0,In Stock
+36367,5.0,100.0,In Stock
+36545,,,Removed / Unavailable
+36550,35.0,100.0,In Stock
+36551,35.0,100.0,In Stock
+36553,35.0,99.0,In Stock
+36558,40.0,100.0,In Stock
+36568,50.0,99.0,In Stock
+36583,45.0,100.0,In Stock
+36585,85.0,100.0,In Stock
+36606,30.0,98.0,In Stock
+36610,45.0,100.0,In Stock
+36620,35.0,84.0,In Stock
+36625,50.0,95.0,In Stock
+36627,50.0,91.0,In Stock
+36629,30.0,87.0,In Stock
+36631,60.0,99.0,In Stock
+36638,35.0,99.0,In Stock
+36643,60.0,100.0,In Stock
+36649,40.0,95.0,In Stock
+36669,45.0,98.0,In Stock
+36673,10.0,83.0,In Stock
+36683,10.0,91.0,In Stock
+36828,7.0,1000.0,In Stock
+36829,7.0,1000.0,In Stock
+36830,7.0,1000.0,In Stock
+36832,6.0,1000.0,In Stock
+36839,12.0,1000.0,In Stock
+36844,5.0,999.0,In Stock
+36859,40.0,1000.0,In Stock
+36876,20.0,1000.0,In Stock
+36886,5.0,999.0,In Stock
+36890,40.0,1000.0,In Stock
+36941,40.0,100.0,In Stock
+36949,30.0,99.0,In Stock
+36952,25.0,100.0,In Stock
+36953,27.0,100.0,In Stock
+36957,40.0,100.0,In Stock
+36963,10.0,99.0,In Stock
+36972,12.0,100.0,In Stock
+36975,15.0,100.0,In Stock
+36981,20.0,100.0,In Stock
+36989,15.0,100.0,In Stock
+37004,15.0,100.0,In Stock
+37008,3.0,80.0,In Stock
+37035,12.0,100.0,In Stock
+37042,5.0,100.0,In Stock
+37211,55.0,100.0,In Stock
+37217,10.0,100.0,In Stock
+37221,10.0,100.0,In Stock
+37238,160.0,,Removed / Unavailable
+37281,28.0,100.0,In Stock
+37282,5.0,100.0,In Stock
+37287,15.0,100.0,In Stock
+37294,20.0,98.0,In Stock
+37296,15.0,100.0,In Stock
+37318,20.0,100.0,In Stock
+37331,7.0,100.0,In Stock
+37333,18.0,100.0,In Stock
+37365,160.0,,Removed / Unavailable
+37367,160.0,,Removed / Unavailable
+37369,160.0,,Removed / Unavailable
+37371,160.0,,Removed / Unavailable
+37378,160.0,,Removed / Unavailable
+37381,160.0,,Removed / Unavailable
+37390,160.0,,Removed / Unavailable
+37404,160.0,,Removed / Unavailable
+37405,160.0,,Removed / Unavailable
+37429,90.0,50.0,In Stock
+37485,160.0,,Removed / Unavailable
+38182,4.0,50.0,In Stock
+38184,160.0,,Removed / Unavailable
+38187,13.0,50.0,In Stock
+38192,18.0,50.0,In Stock
+38193,160.0,,Removed / Unavailable
+38198,160.0,,Removed / Unavailable
+38199,3.0,50.0,In Stock
+38203,3.0,50.0,In Stock
+38215,70.0,50.0,In Stock
+38216,70.0,50.0,In Stock
+38219,20.0,50.0,In Stock
+38221,15.0,50.0,In Stock
+38224,33.0,50.0,In Stock
+38236,75.0,50.0,In Stock
+38239,35.0,50.0,In Stock
+38250,6.0,100.0,In Stock
+38252,5.0,99.0,In Stock
+38271,1.0,95.0,In Stock
+38276,5.0,99.0,In Stock
+38283,7.0,100.0,In Stock
+38285,1.0,100.0,In Stock
+38286,2.0,100.0,In Stock
+38287,3.0,100.0,In Stock
+38288,4.0,100.0,In Stock
+38295,10.0,100.0,In Stock
+38301,12.0,100.0,In Stock
+38308,10.0,100.0,In Stock
+38319,6.0,100.0,In Stock
+38320,20.0,100.0,In Stock
+38338,28.0,100.0,In Stock
+38339,25.0,100.0,In Stock
+38345,40.0,100.0,In Stock
+38346,10.0,100.0,In Stock
+38353,8.0,100.0,In Stock
+38360,12.0,100.0,In Stock
+38371,50.0,100.0,In Stock
+38373,120.0,100.0,In Stock
+38374,100.0,100.0,In Stock
+38403,15.0,40.0,In Stock
+38405,10.0,48.0,In Stock
+38410,2.0,100.0,In Stock
+38431,160.0,,Removed / Unavailable
+38457,10.0,47.0,In Stock
+38458,10.0,49.0,In Stock
+38463,7.0,50.0,In Stock
+38465,160.0,,Removed / Unavailable
+38476,25.0,1000.0,In Stock
+38491,25.0,1000.0,In Stock
+38498,30.0,1000.0,In Stock
+38502,30.0,10000.0,In Stock
+38511,30.0,1000.0,In Stock
+38525,25.0,1243.0,In Stock
+38526,80.0,999.0,In Stock
+38542,85.0,1000.0,In Stock
+38543,30.0,1000.0,In Stock
+38554,10.0,998.0,In Stock
+38562,15.0,1000.0,In Stock
+38570,25.0,10000.0,In Stock
+38580,2.0,88.0,In Stock
+38626,13.0,100.0,In Stock
+38627,5.0,100.0,In Stock
+38635,6.0,100.0,In Stock
+38637,2.0,100.0,In Stock
+38644,4.0,99.0,In Stock
+38671,40.0,99.0,In Stock
+38693,65.0,100.0,In Stock
+38697,3.0,500.0,In Stock
+38698,160.0,,Removed / Unavailable
+38700,20.0,100.0,In Stock
+38703,45.0,100.0,In Stock
+41029,3.0,0.0,Out of Stock
+41032,15.0,100.0,In Stock
+41054,,,Removed / Unavailable
+41060,3.0,100.0,In Stock
+41078,10.0,100.0,In Stock
+41080,12.0,100.0,In Stock
+41081,5.0,100.0,In Stock
+41083,11.0,100.0,In Stock
+41088,6.0,100.0,In Stock
+41090,35.0,100.0,In Stock
+41097,21.0,100.0,In Stock
+41098,18.0,100.0,In Stock
+41104,5.0,100.0,In Stock
+41105,15.0,100.0,In Stock
+41116,12.0,100.0,In Stock
+41122,8.0,100.0,In Stock
+41130,18.0,100.0,In Stock
+41132,3.0,100.0,In Stock
+41140,3.0,100.0,In Stock
+41146,8.0,100.0,In Stock
+41152,30.0,100.0,In Stock
+41177,8.0,100.0,In Stock
+41178,12.0,100.0,In Stock
+41183,7.0,100.0,In Stock
+41186,7.0,100.0,In Stock
+41192,5.0,100.0,In Stock
+41201,3.0,100.0,In Stock
+41212,2.0,100.0,In Stock
+41222,10.0,100.0,In Stock
+41225,6.0,100.0,In Stock
+41227,6.0,100.0,In Stock
+41229,20.0,100.0,In Stock
+41232,50.0,100.0,In Stock
+41234,18.0,100.0,In Stock
+41240,10.0,100.0,In Stock
+41242,15.0,100.0,In Stock
+41245,2.0,100.0,In Stock
+41252,15.0,100.0,In Stock
+41253,28.0,100.0,In Stock
+41254,18.0,100.0,In Stock
+41264,16.0,100.0,In Stock
+41271,3.0,100.0,In Stock
+41279,3.0,100.0,In Stock
+41281,13.0,100.0,In Stock
+41283,22.0,100.0,In Stock
+41286,15.0,100.0,In Stock
+41290,0.5,100.0,In Stock
+41296,45.0,100.0,In Stock
+41301,30.0,100.0,In Stock
+41309,2.0,100.0,In Stock
+41313,8.0,100.0,In Stock
+41318,9.0,100.0,In Stock
+41319,8.0,100.0,In Stock
+41320,5.0,100.0,In Stock
+41337,13.0,98.0,In Stock
+41345,12.0,100.0,In Stock
+41354,30.0,98.0,In Stock
+41363,10.0,100.0,In Stock
+41398,2.0,225.0,In Stock
+41401,12.0,44.0,In Stock
+41402,13.0,81.0,In Stock
+41406,25.0,40.0,In Stock
+41416,150.0,100.0,In Stock
+41417,45.0,100.0,In Stock
+41423,8.0,95.0,In Stock
+41427,10.0,40.0,In Stock
+41451,8.0,160.0,In Stock
+41457,5.0,20.0,In Stock
+41459,60.0,100.0,In Stock
+41461,20.0,14.0,In Stock
+41477,18.0,1000.0,In Stock
+41478,100.0,100.0,In Stock
+41500,20.0,15.0,In Stock
+41544,0.5,96.0,In Stock
+41546,8.0,82.0,In Stock
+41547,20.0,105.0,In Stock
+41549,7.0,82.0,In Stock
+41551,18.0,103.0,In Stock
+41552,3.0,180.0,In Stock
+41562,5.0,244.0,In Stock
+41574,1.0,43.0,In Stock
+41587,5.0,14.0,In Stock
+41593,5.0,7.0,In Stock
+41609,10.0,5.0,In Stock
+41619,13.0,2.0,In Stock
+41621,7.0,8.0,In Stock
+41625,13.0,7.0,In Stock
+41649,300.0,100.0,In Stock
+41658,30.0,100.0,In Stock
+41660,20.0,100.0,In Stock
+41668,75.0,100.0,In Stock
+41678,75.0,1000.0,In Stock
+41687,160.0,,Removed / Unavailable
+41691,160.0,,Removed / Unavailable
+41697,160.0,,Removed / Unavailable
+41702,160.0,,Removed / Unavailable
+41710,160.0,,Removed / Unavailable
+41715,160.0,,Removed / Unavailable
+41716,160.0,,Removed / Unavailable
+41718,160.0,,Removed / Unavailable
+41721,160.0,,Removed / Unavailable
+41730,30.0,999999998.0,In Stock
+41738,90.0,100.0,In Stock
+41740,60.0,100.0,In Stock
+41746,130.0,100.0,In Stock
+41748,80.0,100.0,In Stock
+42264,160.0,,Removed / Unavailable
+42267,9.0,100.0,In Stock
+42277,0.5,100.0,In Stock
+42305,10.0,100.0,In Stock
+42307,2.0,98.0,In Stock
+42314,0.5,100.0,In Stock
+42326,10.0,100.0,In Stock
+42333,4.0,100.0,In Stock
+42334,21.0,100.0,In Stock
+42339,15.0,100.0,In Stock
+42341,160.0,,Removed / Unavailable
+42346,3.5,100.0,In Stock
+42357,5.0,100.0,In Stock
+42361,1.5,100.0,In Stock
+42363,6.0,100.0,In Stock
+42378,1.0,100.0,In Stock
+42381,1.5,98.0,In Stock
+42388,6.5,98.0,In Stock
+42393,27.0,100.0,In Stock
+42397,3.0,100.0,In Stock
+42406,3.0,100.0,In Stock
+42413,5.0,100.0,In Stock
+42418,3.0,100.0,In Stock
+42430,5.0,100.0,In Stock
+42432,7.0,100.0,In Stock
+42440,4.0,100.0,In Stock
+42452,3.0,100.0,In Stock
+42457,2.5,100.0,In Stock
+42458,4.5,100.0,In Stock
+42467,4.0,100.0,In Stock
+42475,25.0,100.0,In Stock
+42483,160.0,,Removed / Unavailable
+42498,0.5,99.0,In Stock
+42500,25.0,100.0,In Stock
+42501,7.0,100.0,In Stock
+42504,1.0,100.0,In Stock
+42513,2.5,96.0,In Stock
+42523,30.0,100.0,In Stock
+42538,3.0,100.0,In Stock
+42550,160.0,,Removed / Unavailable
+42553,160.0,,Removed / Unavailable
+42554,5.0,97.0,In Stock
+42557,4.5,100.0,In Stock
+42564,8.0,100.0,In Stock
+42579,1.0,100.0,In Stock
+42581,7.0,100.0,In Stock
+42589,27.0,100.0,In Stock
+42595,10.0,100.0,In Stock
+42605,28.0,100.0,In Stock
+42609,12.0,100.0,In Stock
+42615,0.5,96.0,In Stock
+42620,6.0,100.0,In Stock
+42641,160.0,,Removed / Unavailable
+42643,8.0,100.0,In Stock
+42656,15.0,100.0,In Stock
+42663,18.0,100.0,In Stock
+42671,8.0,100.0,In Stock
+42673,22.0,100.0,In Stock
+42674,10.0,100.0,In Stock
+42679,3.0,100.0,In Stock
+42688,10.0,100.0,In Stock
+42695,7.0,100.0,In Stock
+42724,5.0,100.0,In Stock
+42726,6.0,100.0,In Stock
+42728,25.0,100.0,In Stock
+42731,7.0,100.0,In Stock
+42732,15.0,98.0,In Stock
+42738,160.0,,Removed / Unavailable
+42745,28.0,100.0,In Stock
+42759,4.0,100.0,In Stock
+42764,1.0,96.0,In Stock
+42766,6.0,100.0,In Stock
+42767,18.0,100.0,In Stock
+42768,7.0,100.0,In Stock
+42770,160.0,,Removed / Unavailable
+42771,8.0,100.0,In Stock
+42772,3.0,100.0,In Stock
+42786,160.0,,Removed / Unavailable
+42788,15.0,100.0,In Stock
+42790,3.0,100.0,In Stock
+42791,16.0,100.0,In Stock
+42792,0.5,100.0,In Stock
+42793,9.0,100.0,In Stock
+42794,16.0,100.0,In Stock
+42795,5.0,100.0,In Stock
+42805,10.0,100.0,In Stock
+42806,1.0,100.0,In Stock
+42809,10.0,100.0,In Stock
+42813,36.0,100.0,In Stock
+42817,11.0,100.0,In Stock
+42823,5.0,100.0,In Stock
+42824,10.0,100.0,In Stock
+42829,5.0,100.0,In Stock
+42830,48.0,100.0,In Stock
+42833,8.5,100.0,In Stock
+42834,,,Removed / Unavailable
+42840,160.0,,Removed / Unavailable
+42841,0.5,100.0,In Stock
+42842,9.0,100.0,In Stock
+42847,2.5,100.0,In Stock
+42848,10.5,100.0,In Stock
+42849,4.0,100.0,In Stock
+42850,13.0,100.0,In Stock
+42862,10.0,100.0,In Stock
+42863,3.0,100.0,In Stock
+42869,3.0,100.0,In Stock
+42870,,,Removed / Unavailable
+42874,10.0,100.0,In Stock
+42875,25.0,100.0,In Stock
+42877,2.0,100.0,In Stock
+42881,22.0,100.0,In Stock
+42882,3.0,100.0,In Stock
+42892,2.0,97.0,In Stock
+42902,160.0,,Removed / Unavailable
+42903,7.0,100.0,In Stock
+42904,34.0,100.0,In Stock
+42913,160.0,,Removed / Unavailable
+42914,38.0,100.0,In Stock
+42920,2.0,99.0,In Stock
+42922,4.0,100.0,In Stock
+42930,12.0,100.0,In Stock
+42933,160.0,,Removed / Unavailable
+42934,7.0,99.0,In Stock
+42944,2.0,100.0,In Stock
+42945,40.0,100.0,In Stock
+42946,5.0,100.0,In Stock
+42949,2.0,100.0,In Stock
+42963,3.0,100.0,In Stock
+42965,9.0,100.0,In Stock
+42967,7.0,100.0,In Stock
+42969,5.0,100.0,In Stock
+42970,0.5,100.0,In Stock
+42971,4.0,100.0,In Stock
+42973,3.0,100.0,In Stock
+42980,7.0,100.0,In Stock
+42983,4.0,100.0,In Stock
+42984,16.0,100.0,In Stock
+42987,160.0,,Removed / Unavailable
+43002,10.0,100.0,In Stock

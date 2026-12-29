@@ -1,0 +1,4 @@
+Algorithm,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Index
+K-Means,0.2657,0.9058,217.9649
+Agglomerative,0.2375,0.9862,190.5287
+DBSCAN,0.2621,0.9187,29.2605

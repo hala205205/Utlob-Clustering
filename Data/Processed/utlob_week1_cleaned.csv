@@ -1,0 +1,866 @@
+﻿product_id,title,title_length,store_name,store_location,category,price,stock_quantity,availability,unit_type,unit_type_clean
+19242,خضار,4,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified
+19243,سلطة يونانية,12,مطعم إيوان,Unspecified,Restaurant,20.0,1000,In Stock,Unspecified,Unspecified
+19247,ملفوف أبيض,10,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified
+19249,خيار بلبن,9,مطعم إيوان,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified
+19256,وجبة ستيك دجاج,14,مطعم إيوان,Unspecified,Restaurant,50.0,8999,In Stock,Unspecified,Unspecified
+19257,وجبة شيش طاووق,14,مطعم إيوان,Unspecified,Restaurant,50.0,1000,In Stock,Unspecified,Unspecified
+19273,تشكن باربكيو,12,مطعم إيوان,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified
+19280,دجاج مع الأرز,13,مطعم إيوان,Unspecified,Restaurant,80.0,96,In Stock,Unspecified,Unspecified
+19285,بيتزا  خضار,11,بيتزا الطابون,Unspecified,Restaurant,25.0,185,In Stock,Unspecified,Unspecified
+19353,Limitless women max,19,UTLOB PHARM,Unspecified,Pharmacy,45.0,997,In Stock,عبوة,Pack/Box
+19359,Limitless prenatal 30 tab,25,UTLOB PHARM,Unspecified,Pharmacy,40.0,10000,In Stock,عبوة,Pack/Box
+19360,Limitless Turmeric,18,UTLOB PHARM,Unspecified,Pharmacy,80.0,1000,In Stock,عبوة,Pack/Box
+19368,Neurovit tab,12,UTLOB PHARM,Unspecified,Pharmacy,20.0,1900,In Stock,عبوة,Pack/Box
+19381,Ferrotorn 30 tab,16,UTLOB PHARM,Unspecified,Pharmacy,35.0,1888,In Stock,عبوة,Pack/Box
+19402,Hepta panthenol face serum,26,UTLOB PHARM,Unspecified,Pharmacy,60.0,1900,In Stock,عبوة,Pack/Box
+19409,L Argenin 1000mg mepa,21,UTLOB PHARM,Unspecified,Pharmacy,90.0,999,In Stock,عبوة,Pack/Box
+19419,Bene Bone 120 gummies,21,UTLOB PHARM,Unspecified,Pharmacy,80.0,996,In Stock,عبوة,Pack/Box
+19424,Kolagra drytouch spf 50,23,UTLOB PHARM,Unspecified,Pharmacy,80.0,9997,In Stock,قطعة,Piece/Item
+19425,Celenes sunscreen fluid spf50,29,UTLOB PHARM,Unspecified,Pharmacy,130.0,10000,In Stock,قطعة,Piece/Item
+19426,Skinorich cream,15,UTLOB PHARM,Unspecified,Pharmacy,35.0,1900,In Stock,قطعة,Piece/Item
+19434,Fast Freez gel 100g,19,UTLOB PHARM,Unspecified,Pharmacy,40.0,101,In Stock,عبوة,Pack/Box
+19439,(Rotamind omega 3 30 Soft Gelatin Capsules),43,UTLOB PHARM,Unspecified,Pharmacy,25.0,1000,In Stock,عبوة,Pack/Box
+19448,(Vita Launch Orange flavor 120 ml),34,UTLOB PHARM,Unspecified,Pharmacy,31.0,1699,In Stock,عبوة,Pack/Box
+20298,شاورما سوري | O2,16,O2,Unspecified,Other,35.0,92,In Stock,Unspecified,Unspecified
+20313,سترامبولي,9,مطعم مزات,Unspecified,Restaurant,40.0,1000,In Stock,قطعة,Piece/Item
+20318,طعجة فونجي دجاج,15,مطعم مزات,Unspecified,Restaurant,35.0,1000,In Stock,قطعة,Piece/Item
+20319,طعجة شنيتسل,11,مطعم مزات,Unspecified,Restaurant,30.0,98,In Stock,Unspecified,Unspecified
+20344,بيتزا سويس,10,مطعم مزات,Unspecified,Restaurant,22.0,1000,In Stock,Unspecified,Unspecified
+20365,سكلوبيني,8,مطعم مزات,Unspecified,Restaurant,53.0,1000,In Stock,Unspecified,Unspecified
+20372,دجاج بالكاري,12,مطعم مزات,Unspecified,Restaurant,45.0,1000,In Stock,Unspecified,Unspecified
+20379,شيبس,4,مطعم مزات,Unspecified,Restaurant,10.0,997,In Stock,Unspecified,Unspecified
+20380,صوص مزات,8,مطعم مزات,Unspecified,Restaurant,5.0,1000,In Stock,Unspecified,Unspecified
+20477,وافل فاخر,9,مطعم الملكي,النصيرات,Restaurant,25.0,67,In Stock,Unspecified,Unspecified
+20487,كأس تيراميسو | الملكي,21,مطعم الملكي,النصيرات,Restaurant,12.0,118,In Stock,Unspecified,Unspecified
+20495,ربع دجاجة مع الأرز,18,مطعم الملكي,النصيرات,Restaurant,22.0,100,In Stock,Unspecified,Unspecified
+20497,نصف دجاجة بالخضار,17,مطعم الملكي,النصيرات,Restaurant,45.0,109,In Stock,Unspecified,Unspecified
+20508,فتة عائلية مع كيلو لحم عجل موز,30,مطعم الملكي,النصيرات,Restaurant,80.0,114,In Stock,Unspecified,Unspecified
+20512,نصف دجاجة بالخضار  حراري,24,مطعم الملكي,النصيرات,Restaurant,80.0,200,In Stock,Unspecified,Unspecified
+20517,دجاجة مسخن فلسطيني أصيل,23,مطعم الملكي,النصيرات,Restaurant,80.0,119,In Stock,Unspecified,Unspecified
+20550,بيتزا ذرة وسط,13,مطعم الملكي,النصيرات,Restaurant,30.0,231,In Stock,Unspecified,Unspecified
+20554,تشيكن بيتزا,11,مطعم الملكي,النصيرات,Restaurant,35.0,90,In Stock,Unspecified,Unspecified
+20559,باروتشي,7,مطعم الملكي,النصيرات,Restaurant,35.0,35,In Stock,Unspecified,Unspecified
+20585,نابلسية شاورما,14,مطعم الملكي,النصيرات,Restaurant,45.0,13,In Stock,Unspecified,Unspecified
+20593,فرشوحة عادي,11,مطعم الملكي,النصيرات,Restaurant,20.0,105,In Stock,Unspecified,Unspecified
+20596,آيس لاتيه / آيس كافيه,21,مطعم الملكي,النصيرات,Restaurant,18.0,148,In Stock,Unspecified,Unspecified
+20598,موهيتو منعش,11,مطعم الملكي,النصيرات,Restaurant,18.0,149,In Stock,Unspecified,Unspecified
+20601,دبل شوت,7,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified
+20603,قهوة كابريسو بالهيل,19,كابريسو كافيه,Unspecified,Restaurant,14.0,100,In Stock,Unspecified,Unspecified
+20604,امريكانو,8,كابريسو كافيه,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+20605,كراميل مكياتو,13,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified
+20612,كورتادو,7,كابريسو كافيه,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+20613,هوت لوتس,8,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified
+20624,موهيتو مكس كابريسو,18,كابريسو كافيه,Unspecified,Restaurant,23.0,100,In Stock,Unspecified,Unspecified
+20626,ميلك شيك موكا,13,كابريسو كافيه,Unspecified,Restaurant,34.0,100,In Stock,Unspecified,Unspecified
+20627,ميلك شيك شوكلاته,16,كابريسو كافيه,Unspecified,Restaurant,28.0,100,In Stock,Unspecified,Unspecified
+20635,ميلك شيك مستكة بالفستق الحلبي,29,كابريسو كافيه,Unspecified,Restaurant,34.0,100,In Stock,Unspecified,Unspecified
+20641,ايس لاتيه فانيلا,16,كابريسو كافيه,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+20643,ايس لاتيه بندق,14,كابريسو كافيه,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+20645,ايس سبانش لاتيه,15,كابريسو كافيه,Unspecified,Restaurant,25.0,89,In Stock,Unspecified,Unspecified
+20646,ايس لوتس,8,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified
+20648,ايس موكا,8,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified
+20649,ايس وايت موكا,13,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified
+20651,فرابيه شوكلاته,14,كابريسو كافيه,Unspecified,Restaurant,29.0,100,In Stock,Unspecified,Unspecified
+20655,أعشاب حرق دهون,14,عطارات بلبل,Unspecified,Supermarket,20.0,500,In Stock,عبوة,Pack/Box
+20657,أعشاب  تخسيس,12,عطارات بلبل,Unspecified,Supermarket,20.0,999,In Stock,عبوة,Pack/Box
+20662,أعشاب الهندباء,14,عطارات بلبل,Unspecified,Supermarket,20.0,998,In Stock,عبوة,Pack/Box
+20663,اعشاب إلتهابات,14,عطارات بلبل,Unspecified,Supermarket,20.0,1000,In Stock,عبوة,Pack/Box
+20665,بيتزا خضار,10,مزاج,Unspecified,Restaurant,12.0,937,In Stock,قطعة,Piece/Item
+20667,بيتزا مارجريتا,14,مزاج,Unspecified,Restaurant,12.0,998,In Stock,قطعة,Piece/Item
+20674,تشيكن باربكيو,13,مزاج,Unspecified,Restaurant,20.0,990,In Stock,قطعة,Piece/Item
+20684,تونا,4,مزاج,Unspecified,Restaurant,16.0,999,In Stock,قطعة,Piece/Item
+20695,بيتزا مكس,9,مزاج,Unspecified,Restaurant,15.0,976,In Stock,قطعة,Piece/Item
+20699,ايس سينامون لاتيه,17,مزاج,Unspecified,Restaurant,20.0,998,In Stock,عبوة,Pack/Box
+20702,ميلك شيك كلاسيك (شوكولاه),25,مزاج,Unspecified,Restaurant,17.0,983,In Stock,عبوة,Pack/Box
+20703,ميلك شيك كلاسيك (فراولة),24,مزاج,Unspecified,Restaurant,17.0,995,In Stock,عبوة,Pack/Box
+20704,آيس سولتد كراميل,16,مزاج,Unspecified,Restaurant,20.0,999,In Stock,عبوة,Pack/Box
+20709,ميلك شيك تشيز كيك,17,مزاج,Unspecified,Restaurant,22.0,9997,In Stock,عبوة,Pack/Box
+20725,سولتد كراميل كابتشينو,21,مزاج,Unspecified,Restaurant,25.0,1000,In Stock,Unspecified,Unspecified
+20728,شوكلاته بالكراميل,17,مزاج,Unspecified,Restaurant,17.0,999,In Stock,عبوة,Pack/Box
+20745,لقيمات بالنوتيلا,16,مزاج,Unspecified,Restaurant,20.0,97,In Stock,Unspecified,Unspecified
+20758,طحين,4,عطارات بلبل,Unspecified,Supermarket,15.0,1000,In Stock,Unspecified,Unspecified
+20791,شرمب فرايد,10,مطعم طلة بحر,Unspecified,Restaurant,50.0,100,In Stock,Unspecified,Unspecified
+20805,فروتي ديماري,12,مطعم طلة بحر,Unspecified,Restaurant,120.0,99,In Stock,Unspecified,Unspecified
+20806,سلمون ناتا,10,مطعم طلة بحر,Unspecified,Restaurant,70.0,98,In Stock,Unspecified,Unspecified
+20811,شوربة طلة بحر,13,مطعم طلة بحر,Unspecified,Restaurant,20.0,98,In Stock,Unspecified,Unspecified
+20812,بقدونسية,8,مطعم طلة بحر,Unspecified,Restaurant,7.0,97,In Stock,Unspecified,Unspecified
+20817,فرادورا ماري,12,مطعم طلة بحر,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+20872,براونيز,7,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,25.0,2999,In Stock,عبوة,Pack/Box
+20879,موس تشوكليت,11,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,20.0,1000,In Stock,قطعة,Piece/Item
+20943,بودرة عرق,9,عطارات بلبل,Unspecified,Supermarket,15.0,1000,In Stock,عبوة,Pack/Box
+20945,القفطان الملكي,14,fashionista,Unspecified,Other,700.0,100,In Stock,قطعة,Piece/Item
+20952,طقم 3 قطع,9,fashionista,Unspecified,Other,350.0,25,In Stock,قطعة,Piece/Item
+20957,طقم,3,fashionista,Unspecified,Other,320.0,10,In Stock,قطعة,Piece/Item
+20962,فابيانو,7,fashionista,Unspecified,Other,500.0,12,In Stock,قطعة,Piece/Item
+20963,فستان سهرة,10,fashionista,Unspecified,Other,350.0,5,In Stock,قطعة,Piece/Item
+20965,اطلانطس,7,fashionista,Unspecified,Other,550.0,6,In Stock,قطعة,Piece/Item
+21061,شيبس,4,بيتزا الطابون,Unspecified,Restaurant,10.0,9968,In Stock,عبوة,Pack/Box
+21077,خبز فينو | 12 حبة,17,مخبز السفراء,Unspecified,Bakery,10.0,5011,In Stock,Unspecified,Unspecified
+21082,قرشلة سادة نصف كيلو,19,Utlob-Bakery,Unspecified,Bakery,8.0,49,In Stock,Unspecified,Unspecified
+21084,غريبة,5,Utlob-Bakery,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified
+21088,كعك بالعجوة,11,Utlob-Bakery,Unspecified,Bakery,4.0,20,In Stock,Unspecified,Unspecified
+21090,معجنات متعددة,13,Utlob-Bakery,Unspecified,Bakery,3.0,43,In Stock,Unspecified,Unspecified
+21093,خبز رقاق صاج,12,Utlob-Bakery,Unspecified,Bakery,1.0,100,In Stock,Unspecified,Unspecified
+21095,خبز برجر ( طبة) 4 حبات,22,Utlob-Bakery,Unspecified,Bakery,5.0,50,In Stock,Unspecified,Unspecified
+21142,فتة لحم عجل,11,مطعم بلدنا,Unspecified,Restaurant,40.0,999,In Stock,Unspecified,Unspecified
+21144,منسف بلحم الضاني,16,مطعم بلدنا,Unspecified,Restaurant,50.0,996,In Stock,Unspecified,Unspecified
+21156,أجنحة كريسبي (٦ قطع),20,مطعم بلدنا,Unspecified,Restaurant,30.0,4997,In Stock,عبوة,Pack/Box
+21159,بيتزا خضار,10,مطعم بلدنا,Unspecified,Restaurant,20.0,997,In Stock,قطعة,Piece/Item
+21160,بيتزا مارجيريتا,15,مطعم بلدنا,Unspecified,Restaurant,20.0,2000,In Stock,قطعة,Piece/Item
+21179,مشكل مشاوي,10,مطعم بلدنا,Unspecified,Restaurant,45.0,998,In Stock,Unspecified,Unspecified
+21201,كريب,4,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,30.0,10000,In Stock,قطعة,Piece/Item
+21215,ميلك شيك,8,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,25.0,10000,In Stock,عبوة,Pack/Box
+25548,صحن شيبس (بطاطا),16,مطعم التايلندي,Unspecified,Restaurant,5.0,9987,In Stock,عبوة,Pack/Box
+25549,وجبة مشاوي,10,مطعم التايلندي,Unspecified,Restaurant,40.0,9996,In Stock,عبوة,Pack/Box
+25553,وجبة سبايسي,11,مطعم التايلندي,Unspecified,Restaurant,35.0,10000,In Stock,عبوة,Pack/Box
+25559,فاهيتا دجاج,11,مطعم التايلندي,Unspecified,Restaurant,27.0,9999,In Stock,قطعة,Piece/Item
+25560,ساندوتش دجاج بالذرة,19,مطعم التايلندي,Unspecified,Restaurant,27.0,9994,In Stock,قطعة,Piece/Item
+25563,اسكالوبيني,10,مطعم التايلندي,Unspecified,Restaurant,30.0,9998,In Stock,قطعة,Piece/Item
+25570,الفطيرة الذهبية,15,مطعم التايلندي,Unspecified,Restaurant,35.0,9984,In Stock,قطعة,Piece/Item
+25573,بيتزا شاورما وسط,16,مطعم التايلندي,Unspecified,Restaurant,30.0,9998,In Stock,قطعة,Piece/Item
+25574,بيتزا بالذرة,12,مطعم التايلندي,Unspecified,Restaurant,25.0,1000,In Stock,قطعة,Piece/Item
+25580,أيس بأنواعه,11,مطعم التايلندي,Unspecified,Restaurant,15.0,9999,In Stock,عبوة,Pack/Box
+25582,كوكتيل طبيعي,12,مطعم التايلندي,Unspecified,Restaurant,25.0,10000,In Stock,عبوة,Pack/Box
+25587,وافل,4,مطعم التايلندي,Unspecified,Restaurant,35.0,20,In Stock,قطعة,Piece/Item
+25592,كيك دبي,7,مطعم التايلندي,Unspecified,Restaurant,20.0,1000,In Stock,قطعة,Piece/Item
+25609,وجبة مسحب فخد,13,مطعم بالميرا,Unspecified,Restaurant,40.0,48,In Stock,Unspecified,Unspecified
+25614,تشكن بيتزا,10,مطعم بالميرا,Unspecified,Restaurant,35.0,28,In Stock,Unspecified,Unspecified
+25617,صحن بطاطا,9,مطعم بالميرا,Unspecified,Restaurant,10.0,130,In Stock,Unspecified,Unspecified
+25635,جناح دجاج مشوي,14,مشاوي الجرجاوي,دير البلح,Restaurant,25.0,999999992,In Stock,Unspecified,Unspecified
+25657,ألاكنج,6,مطعم أضنة-Adana,Unspecified,Restaurant,30.0,30000,In Stock,قطعة,Piece/Item
+25659,تشيكن بيتزا,11,مطعم أضنة-Adana,Unspecified,Restaurant,30.0,10000,In Stock,قطعة,Piece/Item
+25662,شنيتسل,6,مطعم أضنة-Adana,Unspecified,Restaurant,22.0,1000,In Stock,Unspecified,Unspecified
+25669,كباب اضنة,9,مطعم أضنة-Adana,Unspecified,Restaurant,28.0,10000,In Stock,قطعة,Piece/Item
+25683,قطعة كيك,8,مطعم الملكي,النصيرات,Restaurant,12.0,118,In Stock,Unspecified,Unspecified
+25704,برجر تشيز,9,بيسترو عرفات,Unspecified,Restaurant,30.0,1000,In Stock,عبوة,Pack/Box
+25705,ناشفل برجر,10,بيسترو عرفات,Unspecified,Restaurant,35.0,1000,In Stock,عبوة,Pack/Box
+27921,أوركا ريد فيلفيت,16,أوركا,Unspecified,Other,37.0,9999,In Stock,عبوة,Pack/Box
+27922,بابا كريسبي,11,أوركا,Unspecified,Other,40.0,9999,In Stock,عبوة,Pack/Box
+27924,فرايز أند تشيكن ساندوتش,23,أوركا,Unspecified,Other,40.0,10000,In Stock,Unspecified,Unspecified
+27932,المقبلات,8,أوركا,Unspecified,Other,10.0,997,In Stock,عبوة,Pack/Box
+27934,تشيز كيك,8,أوركا,Unspecified,Other,20.0,999,In Stock,قطعة,Piece/Item
+27935,سان سباستيان,12,أوركا,Unspecified,Other,25.0,9999,In Stock,قطعة,Piece/Item
+27943,آيس أوركا,9,أوركا,Unspecified,Other,25.0,1000,In Stock,عبوة,Pack/Box
+27944,مشروبات غازية,13,أوركا,Unspecified,Other,8.0,9995,In Stock,عبوة,Pack/Box
+27946,فاير هاوس fire house,20,أوركا,Unspecified,Other,31.0,9997,In Stock,عبوة,Pack/Box
+31557,كوسا,4,UTLOB MART,Unspecified,Supermarket,6.5,94,In Stock,Unspecified,Unspecified
+32289,خيار - جودة ممتازة,18,UTLOB MART,Unspecified,Supermarket,5.0,84,In Stock,Unspecified,Unspecified
+32309,بطاطا بلدية - جودة ممتازة,25,UTLOB MART,Unspecified,Supermarket,3.5,72,In Stock,Unspecified,Unspecified
+32310,موز - جودة ممتازة,17,UTLOB MART,Unspecified,Supermarket,5.0,87,In Stock,Unspecified,Unspecified
+32351,أساور بالجبنة,13,Lamma,Unspecified,Restaurant,45.0,999,In Stock,عبوة,Pack/Box
+32364,كالزوني,7,Lamma,Unspecified,Restaurant,35.0,10000,In Stock,قطعة,Piece/Item
+32366,بيتزا إيطالي سلامي,18,Lamma,Unspecified,Restaurant,45.0,10000,In Stock,عبوة,Pack/Box
+32372,ميلك شيك,8,Lamma,Unspecified,Restaurant,25.0,10000,In Stock,عبوة,Pack/Box
+32484,فرشوحة كباب,11,مشاوي الجرجاوي,دير البلح,Restaurant,10.0,99999994,In Stock,Unspecified,Unspecified
+33125,بورما قشطة,10,حلويات ساق الله,Unspecified,Bakery,20.0,96,In Stock,Unspecified,Unspecified
+33137,اساور فستق,10,حلويات ساق الله,Unspecified,Bakery,35.0,100,In Stock,Unspecified,Unspecified
+33145,عيون مشكل,9,حلويات ساق الله,Unspecified,Bakery,70.0,99,In Stock,Unspecified,Unspecified
+33150,مقطوعة,6,حلويات ساق الله,Unspecified,Bakery,45.0,100,In Stock,Unspecified,Unspecified
+33156,وربات عين جمل,13,حلويات ساق الله,Unspecified,Bakery,60.0,100,In Stock,Unspecified,Unspecified
+33160,بلورية شكولاتة,14,حلويات ساق الله,Unspecified,Bakery,150.0,100,In Stock,Unspecified,Unspecified
+33177,مشكل نابلسية عربية,18,حلويات ساق الله,Unspecified,Bakery,50.0,100,In Stock,Unspecified,Unspecified
+33190,بيتي فور ميزرا,14,حلويات ساق الله,Unspecified,Bakery,35.0,100,In Stock,Unspecified,Unspecified
+33210,لقيمات,6,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified
+33211,لقيمات سبشل,11,حلويات ساق الله,Unspecified,Bakery,40.0,100,In Stock,Unspecified,Unspecified
+33212,ايس كيك,7,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+33217,ايس كريم عربية,14,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+33218,ايس كريم لوتس,13,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+33220,ايس كريم نسكافيه,16,حلويات ساق الله,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+33224,ميلك شيك فانيليا وشوكلاتة,25,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified
+33229,ميلك شيك سنيكرز,15,حلويات ساق الله,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified
+33241,فستق حلبي محمص,14,محمص أبو إسكندر,Unspecified,Supermarket,68.0,100,In Stock,Unspecified,Unspecified
+33251,فول محمص,8,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified
+33252,قضامة حلوة,10,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified
+33254,فول سوداني مقشر,15,محمص أبو إسكندر,Unspecified,Supermarket,24.0,100,In Stock,Unspecified,Unspecified
+33260,مكسرات هندي,11,محمص أبو إسكندر,Unspecified,Supermarket,32.0,100,In Stock,Unspecified,Unspecified
+33278,قالب كيك,8,محمص أبو إسكندر,Unspecified,Supermarket,50.0,100,In Stock,Unspecified,Unspecified
+33281,مشاوي,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33303,سماق مطحون,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33305,برياني,6,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33307,سمسم محمص,9,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33309,دقة,3,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33312,بهار فلافل,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33314,شطة ناعمة,9,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33315,شطة قرون,8,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33318,بيتزا,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33320,اوزي,4,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33321,قرفة مطحونة,11,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33322,مرمية,5,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33326,كبسة مطحون,10,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33334,بابونج,6,محمص أبو إسكندر,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+33336,فراشيح الشاورما,15,شعفـوط,النصيرات,Bakery,20.0,130,In Stock,Unspecified,Unspecified
+33340,فينو شاورما,11,شعفـوط,النصيرات,Bakery,20.0,98,In Stock,Unspecified,Unspecified
+33341,سوري شاورما,11,شعفـوط,النصيرات,Bakery,35.0,51,In Stock,Unspecified,Unspecified
+33343,شاورما صاروخ,12,شعفـوط,النصيرات,Bakery,45.0,100,In Stock,Unspecified,Unspecified
+33344,نوتيلا كيك,10,محمص أبو إسكندر,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified
+33348,شاورما عربي أساور,17,شعفـوط,النصيرات,Bakery,45.0,96,In Stock,Unspecified,Unspecified
+33868,آيس موكا,8,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified
+33870,ايس دولشي دي ليتشي,18,Fruit Bar,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+33871,آيس كراميل,10,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified
+33877,نوتيلا,6,Fruit Bar,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified
+33890,عصائر طبيعية,12,Fruit Bar,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+34010,تشيكن ألفريدو,13,Grillin,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified
+34011,تشكن كاري,9,Grillin,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified
+34014,شنيتسل,6,Grillin,Unspecified,Restaurant,35.0,35,In Stock,Unspecified,Unspecified
+34015,مكسيكانو,8,Grillin,Unspecified,Restaurant,36.0,36,In Stock,Unspecified,Unspecified
+34019,تشيكن توينز,11,Grillin,Unspecified,Restaurant,38.0,37,In Stock,Unspecified,Unspecified
+34024,كيذز ميل | وجبة الأطفال,23,Grillin,Unspecified,Restaurant,32.0,32,In Stock,Unspecified,Unspecified
+34029,وجبة ألفريدو سلايس,18,Grillin,Unspecified,Restaurant,53.0,53,In Stock,Unspecified,Unspecified
+34030,وجبة كوردن بلو,14,Grillin,Unspecified,Restaurant,49.0,49,In Stock,Unspecified,Unspecified
+34037,بطاطا,5,Grillin,Unspecified,Restaurant,7.0,30,In Stock,Unspecified,Unspecified
+34039,ذرة بالمايونيز,14,Grillin,Unspecified,Restaurant,10.0,30,In Stock,Unspecified,Unspecified
+34040,سلطة ملفوف,10,Grillin,Unspecified,Restaurant,10.0,30,In Stock,Unspecified,Unspecified
+34046,صوص ثومية,9,Grillin,Unspecified,Restaurant,3.0,30,In Stock,Unspecified,Unspecified
+34047,صوص تاوزند,10,Grillin,Unspecified,Restaurant,3.0,30,In Stock,Unspecified,Unspecified
+34052,كراميل ميكاتو,13,Coffe Box,Unspecified,Restaurant,16.0,50,In Stock,Unspecified,Unspecified
+34055,هوت شوكليت,10,Coffe Box,Unspecified,Restaurant,16.0,50,In Stock,Unspecified,Unspecified
+34057,شوكولاتة بالكراميل,18,Coffe Box,Unspecified,Restaurant,17.0,50,In Stock,Unspecified,Unspecified
+34058,قهوة تركي,9,Coffe Box,Unspecified,Restaurant,8.0,50,In Stock,Unspecified,Unspecified
+34063,شاي,3,Coffe Box,Unspecified,Restaurant,5.0,50,In Stock,Unspecified,Unspecified
+34064,شاي أخضر,8,Coffe Box,Unspecified,Restaurant,7.0,50,In Stock,Unspecified,Unspecified
+34073,براونيز [قطعة],14,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified
+34077,كيك نوتيلا,10,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified
+34078,كيك لوتس,8,Coffe Box,Unspecified,Restaurant,15.0,50,In Stock,Unspecified,Unspecified
+34080,كيك كراميل,10,Coffe Box,Unspecified,Restaurant,10.0,50,In Stock,Unspecified,Unspecified
+34081,كيك دي أور,10,Coffe Box,Unspecified,Restaurant,20.0,50,In Stock,Unspecified,Unspecified
+34086,بان كيك نوتيلا,14,Coffe Box,Unspecified,Restaurant,22.0,50,In Stock,Unspecified,Unspecified
+34088,بي. بي. كيو برجر,16,Street Burger,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified
+34090,شيتاكي برجر,11,Street Burger,Unspecified,Restaurant,39.0,39,In Stock,Unspecified,Unspecified
+34093,تشيكن برجر,10,Street Burger,Unspecified,Restaurant,37.0,37,In Stock,Unspecified,Unspecified
+34094,كريسبي برجر,11,Street Burger,Unspecified,Restaurant,37.0,37,In Stock,Unspecified,Unspecified
+34096,تشيز كينغ,9,Street Burger,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified
+34098,وجبة كرانشي بايت 2 قطعة,23,Street Burger,Unspecified,Restaurant,42.0,42,In Stock,Unspecified,Unspecified
+34100,تشيكن تندر,10,Street Burger,Unspecified,Restaurant,38.0,38,In Stock,Unspecified,Unspecified
+34101,كيدي بوكس - كرسبي او تشيكن برجر,31,Street Burger,Unspecified,Restaurant,32.0,32,In Stock,Unspecified,Unspecified
+34106,أصابع دجاج مقرمشة,17,Street Burger,Unspecified,Restaurant,33.0,33,In Stock,Unspecified,Unspecified
+34107,كارلي,5,Street Burger,Unspecified,Restaurant,20.0,20,In Stock,Unspecified,Unspecified
+34329,وجبة كرسبي دجاج,15,مطعم بالميرا,Unspecified,Restaurant,55.0,149,In Stock,Unspecified,Unspecified
+34379,ساندويش توسكانا راب,19,davinci coffe,Unspecified,Restaurant,35.0,996,In Stock,قطعة,Piece/Item
+35312,منقوشة زعتر وجبنة صفراء,23,بيتزا هب Pizza Hub,Unspecified,Restaurant,7.0,7,In Stock,Unspecified,Unspecified
+35313,تشيز مشروم,10,بيتزا هب Pizza Hub,Unspecified,Restaurant,18.0,18,In Stock,Unspecified,Unspecified
+35316,بيتزا مارجريتا,14,بيتزا هب Pizza Hub,Unspecified,Restaurant,20.0,20,In Stock,Unspecified,Unspecified
+35320,بيتزا ذرة,9,بيتزا هب Pizza Hub,Unspecified,Restaurant,20.0,19,In Stock,Unspecified,Unspecified
+35322,تشيكن ديفيلا,12,بيتزا هب Pizza Hub,Unspecified,Restaurant,45.0,45,In Stock,Unspecified,Unspecified
+35325,صفيحة باللحمة,13,بيتزا هب Pizza Hub,Unspecified,Restaurant,29.0,29,In Stock,Unspecified,Unspecified
+35327,سلطة معكرونة بالخضار,20,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified
+35328,كول سلو,7,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified
+35329,ذرة بالمايونيز,14,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified
+35330,ملفوف أحمر بالمايونيز,21,بيتزا هب Pizza Hub,Unspecified,Restaurant,10.0,10,In Stock,Unspecified,Unspecified
+35331,بطاطا,5,بيتزا هب Pizza Hub,Unspecified,Restaurant,7.0,7,In Stock,Unspecified,Unspecified
+36264,شاورما دجاج عادي,16,Ajwaa,Unspecified,Other,20.0,96,In Stock,Unspecified,Unspecified
+36265,فرشوحة دجاج دبل خبز,19,Ajwaa,Unspecified,Other,22.0,100,In Stock,Unspecified,Unspecified
+36268,شاورما سوري,11,Ajwaa,Unspecified,Other,35.0,97,In Stock,Unspecified,Unspecified
+36279,تشاومي بالكاجو,14,Ajwaa,Unspecified,Other,59.0,100,In Stock,Unspecified,Unspecified
+36286,جناح دجاج,9,Ajwaa,Unspecified,Other,50.0,100,In Stock,Unspecified,Unspecified
+36295,تشيكن زنجر,10,Ajwaa,Unspecified,Other,35.0,100,In Stock,Unspecified,Unspecified
+36307,بيتزا صغيرة,11,Ajwaa,Unspecified,Other,3.0,100,In Stock,Unspecified,Unspecified
+36316,نمورة,5,Ajwaa,Unspecified,Other,25.0,100,In Stock,Unspecified,Unspecified
+36318,بسبوسة لوتس,11,Ajwaa,Unspecified,Other,40.0,100,In Stock,Unspecified,Unspecified
+36326,كريب كلاسيك,11,Ajwaa,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified
+36328,لاير كيك,8,Ajwaa,Unspecified,Other,10.0,100,In Stock,Unspecified,Unspecified
+36331,قطعة كيك,8,Ajwaa,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified
+36332,قالب كيك كبير,13,Ajwaa,Unspecified,Other,120.0,100,In Stock,Unspecified,Unspecified
+36333,قالب كيك وسط,12,Ajwaa,Unspecified,Other,80.0,100,In Stock,Unspecified,Unspecified
+36334,قالب كيك صغير,13,Ajwaa,Unspecified,Other,60.0,100,In Stock,Unspecified,Unspecified
+36338,فاتوتشيني,9,Ajwaa,Unspecified,Other,30.0,100,In Stock,Unspecified,Unspecified
+36367,مخللات,6,Ajwaa,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified
+36545,فرشوحة عادي / دجاج,18,مطعم أمجد,Unspecified,Restaurant,20.0,74,In Stock,Unspecified,Unspecified
+36550,فرشوحة دبل شاورما / عجل,23,مطعم أمجد,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+36551,فرشوحة دبل دبل / دجاج,21,مطعم أمجد,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+36553,فرشوحة نابلسي / دجاج,20,مطعم أمجد,Unspecified,Restaurant,35.0,99,In Stock,Unspecified,Unspecified
+36558,فرشوحة مكس / عجل,16,مطعم أمجد,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+36568,صفيحة / عجل,11,مطعم أمجد,Unspecified,Restaurant,50.0,99,In Stock,Unspecified,Unspecified
+36583,وجبة لشخص / عجل,15,مطعم أمجد,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified
+36585,وجبة لشخصين / عجل,17,مطعم أمجد,Unspecified,Restaurant,85.0,100,In Stock,Unspecified,Unspecified
+36606,دبوس,4,مطعم أمجد,Unspecified,Restaurant,55.0,100,In Stock,Unspecified,Unspecified
+36610,وجبة مشاوي,10,مطعم أمجد,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified
+36620,شاورما سوري,11,السعادة شعفوط,دير البلح,Bakery,35.0,91,In Stock,Unspecified,Unspecified
+36625,شاورما صاروخ,12,السعادة شعفوط,دير البلح,Bakery,50.0,99,In Stock,Unspecified,Unspecified
+36627,شاورما نابلسي,13,السعادة شعفوط,دير البلح,Bakery,50.0,91,In Stock,Unspecified,Unspecified
+36629,صحن شاورما,10,السعادة شعفوط,دير البلح,Bakery,30.0,94,In Stock,Unspecified,Unspecified
+36631,كساديا وجبة,11,السعادة شعفوط,دير البلح,Bakery,60.0,99,In Stock,Unspecified,Unspecified
+36638,دجاج بالجبنة ساندوتش,20,السعادة شعفوط,دير البلح,Bakery,35.0,99,In Stock,Unspecified,Unspecified
+36643,تشكن بيتزا وجبة,15,السعادة شعفوط,دير البلح,Bakery,60.0,100,In Stock,Unspecified,Unspecified
+36649,مسحب بالجبنة,12,السعادة شعفوط,دير البلح,Bakery,40.0,97,In Stock,Unspecified,Unspecified
+36666,كيلو جناح,9,السعادة شعفوط,دير البلح,Bakery,30.0,99,In Stock,Unspecified,Unspecified
+36669,كيلو دجاج عالفحم,16,السعادة شعفوط,دير البلح,Bakery,45.0,99,In Stock,Unspecified,Unspecified
+36673,ذرة بالمايونيز,14,السعادة شعفوط,دير البلح,Bakery,10.0,86,In Stock,Unspecified,Unspecified
+36678,سلطة بالطحينية,14,السعادة شعفوط,دير البلح,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+36683,كولا,4,السعادة شعفوط,دير البلح,Bakery,10.0,92,In Stock,Unspecified,Unspecified
+36828,سلطة ملفوف احمر,15,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified
+36829,سلطة كول سلو,12,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified
+36830,سلطة تركية,10,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified
+36832,بطاطا مقلية,11,مطعم أضنة-Adana,Unspecified,Restaurant,6.0,1000,In Stock,Unspecified,Unspecified
+36836,صوص رومية,9,مطعم أضنة-Adana,Unspecified,Restaurant,7.0,1000,In Stock,Unspecified,Unspecified
+36839,تشيز كيك,8,مطعم أضنة-Adana,Unspecified,Restaurant,12.0,1000,In Stock,Unspecified,Unspecified
+36844,مشروب غاري,10,مطعم أضنة-Adana,Unspecified,Restaurant,5.0,999,In Stock,Unspecified,Unspecified
+36859,مكس الشيف,9,بيسترو عرفات,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified
+36876,فرشوحة شاورما دبل,17,بيسترو عرفات,Unspecified,Restaurant,20.0,1000,In Stock,Unspecified,Unspecified
+36886,دقوس,4,مطعم إيوان,Unspecified,Restaurant,5.0,999,In Stock,Unspecified,Unspecified
+36890,ماتش بايت,9,مطعم إيوان,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified
+36933,وافل نوتيلا,11,مطعم إيوان,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+36941,تشكن رول مشوي,13,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+36949,تشيزي فرايز,11,سنونو,Unspecified,Restaurant,30.0,99,In Stock,Unspecified,Unspecified
+36950,تشيكن فرايز,11,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+36952,فرشوحة شاورما عادي,18,سنونو,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+36953,شاورما دبل,10,سنونو,Unspecified,Restaurant,27.0,100,In Stock,Unspecified,Unspecified
+36957,صفيحة شاورما,12,سنونو,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+36963,صحن بطاطا,9,سنونو,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified
+36969,ثوم حار,7,سنونو,Unspecified,Restaurant,4.0,100,In Stock,Unspecified,Unspecified
+36972,تشيز كيك,8,مطعم إيوان,Unspecified,Restaurant,12.0,100,In Stock,Unspecified,Unspecified
+36975,ترليتشي,7,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified
+36981,وجبة أصابع جبنة,15,مطعم إيوان,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+36989,سلاش بلو بيري,13,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified
+36993,اسبرسو,6,مطعم إيوان,Unspecified,Restaurant,8.0,100,In Stock,Unspecified,Unspecified
+37004,هوت بستاشيو,11,مطعم إيوان,Unspecified,Restaurant,15.0,100,In Stock,Unspecified,Unspecified
+37008,بيتا عادي,9,نمر عكيلة,Unspecified,Other,3.0,80,In Stock,Unspecified,Unspecified
+37016,علبة حمص صغيرة,14,نمر عكيلة,Unspecified,Other,6.0,100,In Stock,Unspecified,Unspecified
+37031,بيتا كبدة,9,نمر عكيلة,Unspecified,Other,8.0,100,In Stock,Unspecified,Unspecified
+37035,فرشوحة كبدة,11,نمر عكيلة,Unspecified,Other,12.0,100,In Stock,Unspecified,Unspecified
+37042,بتنجان مقلي,11,نمر عكيلة,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified
+37211,فتة لحم عجل,11,وليمة,Unspecified,Restaurant,55.0,100,In Stock,Unspecified,Unspecified
+37217,رز يمني,7,وليمة,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified
+37221,رز كبسة,7,وليمة,Unspecified,Restaurant,10.0,100,In Stock,Unspecified,Unspecified
+37232,سلطة وليمة,10,وليمة,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+37238,كوكا كولا,9,وليمة,Unspecified,Restaurant,7.0,100,In Stock,Unspecified,Unspecified
+37281,لقيمات مكس,10,فايب كافي,Unspecified,Other,28.0,100,In Stock,Unspecified,Unspecified
+37282,إضافة ايس كريم,14,فايب كافي,Unspecified,Other,5.0,100,In Stock,Unspecified,Unspecified
+37287,موس لوتس,8,فايب كافي,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified
+37292,كنافة ايس كريم,14,فايب كافي,Unspecified,Other,18.0,100,In Stock,Unspecified,Unspecified
+37294,سان سباستيان,12,فايب كافي,Unspecified,Other,20.0,98,In Stock,Unspecified,Unspecified
+37296,موس فراولة,10,فايب كافي,Unspecified,Other,15.0,100,In Stock,Unspecified,Unspecified
+37314,موكا كافيه,10,فايب كافي,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified
+37315,كافيه لاتيه,11,فايب كافي,Unspecified,Other,17.0,100,In Stock,Unspecified,Unspecified
+37318,نوتيلا كافيه,12,فايب كافي,Unspecified,Other,20.0,100,In Stock,Unspecified,Unspecified
+37331,شاي,3,فايب كافي,Unspecified,Other,7.0,100,In Stock,Unspecified,Unspecified
+37333,كابتشينو سبشاليتي,17,فايب كافي,Unspecified,Other,18.0,100,In Stock,Unspecified,Unspecified
+37365,كيك كراميل,10,مزاج,Unspecified,Restaurant,65.0,100,In Stock,Unspecified,Unspecified
+37367,كيك بلاك فورست,14,مزاج,Unspecified,Restaurant,65.0,99,In Stock,Unspecified,Unspecified
+37369,كيك بيكان,9,مزاج,Unspecified,Restaurant,80.0,100,In Stock,Unspecified,Unspecified
+37371,كيك نوتيلا,10,مزاج,Unspecified,Restaurant,80.0,96,In Stock,Unspecified,Unspecified
+37378,كيك جورميه وسط,14,مزاج,Unspecified,Restaurant,100.0,99,In Stock,Unspecified,Unspecified
+37381,كيك دولسي تشوكلت صغير,21,مزاج,Unspecified,Restaurant,65.0,100,In Stock,Unspecified,Unspecified
+37383,كباب خضار,9,مزاج,Unspecified,Restaurant,80.0,100,In Stock,كجم,Weight
+37390,لقيمات باللوتس,14,مزاج,Unspecified,Restaurant,22.0,100,In Stock,Unspecified,Unspecified
+37404,شمام,4,مزاج,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+37405,مانجا باشون,11,مزاج,Unspecified,Restaurant,25.0,100,In Stock,Unspecified,Unspecified
+37429,قطاعة خضار وفواكه يدوية,23,Complete Store,Unspecified,Other,90.0,50,In Stock,Unspecified,Unspecified
+37448,فرشوحة شاورما,13,البركة,دير البلح,Other,10.0,100,In Stock,Unspecified,Unspecified
+37485,عنب أسود حلو,12,UTLOB MART,Unspecified,Supermarket,7.5,95,In Stock,Unspecified,Unspecified
+37487,برتقال - جودة ممتازة,20,UTLOB MART,Unspecified,Supermarket,3.5,82,In Stock,Unspecified,Unspecified
+38182,بيتزا رول,9,مجموعة مخابز اليازجي,Unspecified,Bakery,4.0,50,In Stock,Unspecified,Unspecified
+38184,اصبع نقانق,10,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified
+38185,مبرومة بالعجوة,14,مجموعة مخابز اليازجي,Unspecified,Bakery,7.0,50,In Stock,Unspecified,Unspecified
+38186,برازق بالسمسم,13,مجموعة مخابز اليازجي,Unspecified,Bakery,6.0,50,In Stock,Unspecified,Unspecified
+38187,غريبة سادة,10,مجموعة مخابز اليازجي,Unspecified,Bakery,13.0,50,In Stock,Unspecified,Unspecified
+38192,بيتيفور شوكولاتة,16,مجموعة مخابز اليازجي,Unspecified,Bakery,18.0,50,In Stock,Unspecified,Unspecified
+38193,فطير مشلتت,10,مجموعة مخابز اليازجي,Unspecified,Bakery,12.0,50,In Stock,Unspecified,Unspecified
+38198,معكوفة,6,مجموعة مخابز اليازجي,Unspecified,Bakery,25.0,50,In Stock,Unspecified,Unspecified
+38199,دونات,5,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified
+38203,بيتزا صفائح,11,مجموعة مخابز اليازجي,Unspecified,Bakery,3.0,50,In Stock,Unspecified,Unspecified
+38215,ستيك دجاج,9,Ajwaa,Unspecified,Other,70.0,50,In Stock,Unspecified,Unspecified
+38216,مشكل مشاوي,10,Ajwaa,Unspecified,Other,70.0,50,In Stock,Unspecified,Unspecified
+38219,ساندويش مسحب,12,Ajwaa,Unspecified,Other,20.0,50,In Stock,Unspecified,Unspecified
+38221,ساندويش كباب,12,Ajwaa,Unspecified,Other,15.0,50,In Stock,Unspecified,Unspecified
+38224,دجاج بالكاري,12,Ajwaa,Unspecified,Other,33.0,50,In Stock,Unspecified,Unspecified
+38236,سينزلنج بلاتر,13,Ajwaa,Unspecified,Other,75.0,50,In Stock,Unspecified,Unspecified
+38239,برجر الا كينج,13,Ajwaa,Unspecified,Other,35.0,50,In Stock,Unspecified,Unspecified
+38241,كالزوني دجاج,12,Ajwaa,Unspecified,Other,35.0,48,In Stock,Unspecified,Unspecified
+38250,أقلام رصاص ناندو,16,مكتبة حلاوة,Unspecified,Stationery,6.0,100,In Stock,Unspecified,Unspecified
+38252,أقلام رصاص فلامنجو,18,مكتبة حلاوة,Unspecified,Stationery,5.0,99,In Stock,Unspecified,Unspecified
+38271,قلم جاف KLASS,13,مكتبة حلاوة,Unspecified,Stationery,1.0,95,In Stock,Unspecified,Unspecified
+38272,قلم حبر  سائل BINBAO,20,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified
+38276,قلم سنان بايلوت 0.5,19,مكتبة حلاوة,Unspecified,Stationery,5.0,99,In Stock,Unspecified,Unspecified
+38282,قلم تحديد ماركر - روج,21,مكتبة حلاوة,Unspecified,Stationery,3.0,100,In Stock,Unspecified,Unspecified
+38283,بكج قلم تحديد هاي لايتر-شوكولاه,31,مكتبة حلاوة,Unspecified,Stationery,7.0,100,In Stock,Unspecified,Unspecified
+38285,دفتر عربي ٤٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,1.0,100,In Stock,Unspecified,Unspecified
+38286,دفتر عربي ٦٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified
+38287,دفتر عربي ٨٠ ورقة,17,مكتبة حلاوة,Unspecified,Stationery,3.0,100,In Stock,Unspecified,Unspecified
+38288,دفتر عربي ١٠٠ ورقة,18,مكتبة حلاوة,Unspecified,Stationery,4.0,100,In Stock,Unspecified,Unspecified
+38295,أقلام تلوين ١٢ قلم  RINGO,25,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified
+38301,أقلام تلوين الخير المستديم ١٢ قلم,33,مكتبة حلاوة,Unspecified,Stationery,12.0,100,In Stock,Unspecified,Unspecified
+38305,أجندة نوت بوك غلاف فاخر,23,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified
+38308,دفتر سلك وسط,12,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified
+38314,خرامة أوراق,11,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified
+38319,دفتر تلوين رسومات ٤٨ صفحة,25,مكتبة حلاوة,Unspecified,Stationery,6.0,100,In Stock,Unspecified,Unspecified
+38320,دفتر تعلم الأرقام,17,مكتبة حلاوة,Unspecified,Stationery,20.0,100,In Stock,Unspecified,Unspecified
+38338,لعبة تركيب الساعة والحشرات,26,مكتبة حلاوة,Unspecified,Stationery,28.0,100,In Stock,Unspecified,Unspecified
+38339,لعبة تركيب الساعة والأيام والرزنامة ( انجليزي),46,مكتبة حلاوة,Unspecified,Stationery,25.0,100,In Stock,Unspecified,Unspecified
+38345,مقص كنجارو,10,مكتبة حلاوة,Unspecified,Stationery,40.0,100,In Stock,Unspecified,Unspecified
+38346,شريط لاصق,9,مكتبة حلاوة,Unspecified,Stationery,10.0,100,In Stock,Unspecified,Unspecified
+38353,ملف إنجاز 10 فايل قابل للطي,27,مكتبة حلاوة,Unspecified,Stationery,8.0,100,In Stock,Unspecified,Unspecified
+38360,غراء UHU,8,مكتبة حلاوة,Unspecified,Stationery,12.0,100,In Stock,Unspecified,Unspecified
+38371,كوب حراري,9,مكتبة حلاوة,Unspecified,Stationery,50.0,100,In Stock,Unspecified,Unspecified
+38373,لوح كانفاس 80*120,17,مكتبة حلاوة,Unspecified,Stationery,120.0,100,In Stock,Unspecified,Unspecified
+38374,لوح كانفاس 100*80,17,مكتبة حلاوة,Unspecified,Stationery,100.0,100,In Stock,Unspecified,Unspecified
+38377,جهاز الالتراسونيك,17,Complete Store,Unspecified,Other,300.0,50,In Stock,Unspecified,Unspecified
+38392,قلم سن رايز / مستر بن,21,مكتبة حلاوة,Unspecified,Stationery,1.0,192,In Stock,Unspecified,Unspecified
+38403,طقم هاي لايتر 6 لون,19,مكتبة حلاوة,Unspecified,Stationery,15.0,40,In Stock,Unspecified,Unspecified
+38405,ملفوف ابيض محشي وزن ٢،٥ ك,25,UTLOB MART,Unspecified,Supermarket,25.0,48,In Stock,Unspecified,Unspecified
+38410,سنان 0.5 غزال,13,مكتبة حلاوة,Unspecified,Stationery,2.0,100,In Stock,Unspecified,Unspecified
+38431,سينامون,7,مزاج,Unspecified,Restaurant,12.0,46,In Stock,Unspecified,Unspecified
+38457,سلطة ذرة بالمايونيز,19,مطعم الملكي,النصيرات,Restaurant,10.0,47,In Stock,Unspecified,Unspecified
+38458,سلطة ملفوف احمر,15,مطعم الملكي,النصيرات,Restaurant,10.0,49,In Stock,Unspecified,Unspecified
+38463,حمص,3,مطعم الملكي,النصيرات,Restaurant,7.0,50,In Stock,Unspecified,Unspecified
+38465,لفة مشاوي,9,مزاج,Unspecified,Restaurant,18.0,100,In Stock,كجم,Weight
+38476,(Ferroglobin syr),17,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1000,In Stock,عبوة,Pack/Box
+38482,Carnvita forte 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,35.0,998,In Stock,Unspecified,Unspecified
+38491,(Deltavit B12 sublingual),25,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1000,In Stock,Unspecified,Unspecified
+38498,Caldin c 30 tab,15,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box
+38502,Melanofree cream,16,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,10000,In Stock,عبوة,Pack/Box
+38511,Hepta panthenol plus,20,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box
+38525,L carnitin 350mg 20 cap,23,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,1243,In Stock,عبوة,Pack/Box
+38526,Lero C plus zinc 120 gummy,26,صيدلية الترا ليان,Unspecified,Pharmacy,80.0,999,In Stock,عبوة,Pack/Box
+38542,Organic nation magnesium glyceinat 60tab,40,صيدلية الترا ليان,Unspecified,Pharmacy,85.0,1000,In Stock,عبوة,Pack/Box
+38543,Magnesium plus 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,30.0,1000,In Stock,عبوة,Pack/Box
+38546,Folic acid 5mg 30 tab,21,صيدلية الترا ليان,Unspecified,Pharmacy,20.0,1997,In Stock,عبوة,Pack/Box
+38554,Betaderm cream,14,صيدلية الترا ليان,Unspecified,Pharmacy,10.0,998,In Stock,عبوة,Pack/Box
+38562,(Simethicone oral emulsion 30 ml),33,صيدلية الترا ليان,Unspecified,Pharmacy,15.0,1000,In Stock,عبوة,Pack/Box
+38570,Davalindi 10000 iu30 tab,24,صيدلية الترا ليان,Unspecified,Pharmacy,25.0,10000,In Stock,عبوة,Pack/Box
+38580,جرادة- ربطة صغيرة,17,UTLOB MART,Unspecified,Supermarket,2.0,97,In Stock,Unspecified,Unspecified
+38625,انجاص,5,عمو عماد خضروات وفواكه,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified
+38626,كوسا مقورة,10,عمو عماد خضروات وفواكه,Unspecified,Supermarket,12.0,100,In Stock,Unspecified,Unspecified
+38627,ثوم بلدي,8,عمو عماد خضروات وفواكه,Unspecified,Supermarket,5.0,100,In Stock,Unspecified,Unspecified
+38635,كوسا,4,عمو عماد خضروات وفواكه,Unspecified,Supermarket,6.5,100,In Stock,Unspecified,Unspecified
+38637,بقدونس - ربطة صغيرة,19,عمو عماد خضروات وفواكه,Unspecified,Supermarket,2.0,100,In Stock,Unspecified,Unspecified
+38644,فلفل رومي,9,عمو عماد خضروات وفواكه,Unspecified,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+38651,بطاطا,5,عمو عماد خضروات وفواكه,Unspecified,Supermarket,7.0,100,In Stock,Unspecified,Unspecified
+38671,معكرونة بقطع الدجاج بالكريمة,28,بيتزا الطابون,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+38693,كريم الثوم الاسود,17,سوافيه كوزمتكس,Unspecified,Perfumer,65.0,100,In Stock,قطعة,Piece/Item
+38697,لزق فيران,9,سوافيه كوزمتكس,Unspecified,Perfumer,3.0,500,In Stock,قطعة,Piece/Item
+38698,عرض مميز,8,Lamma,Unspecified,Restaurant,100.0,100,In Stock,Unspecified,Unspecified
+38700,فرشوحة عادي,11,Lamma,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+38703,سوري بالجبنة,12,Lamma,Unspecified,Restaurant,45.0,100,In Stock,Unspecified,Unspecified
+41007,ملفوف ابيض,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,99,In Stock,Unspecified,Unspecified
+41029,لبن زبادو المراعي 220 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,99,In Stock,علبة,Pack/Box
+41032,دبس رمان الشيخ قاسم 375 م,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41054,جبنة جرين لاند 250 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41060,فول هارفست,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41069,ذرة حلوة امريكانا 400 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41078,ارز ابو العيال 1 كجم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,كيس,Bag/Bundle
+41080,سمنة النخلتين علبة صغيرة 800 جرام,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,علبة,Pack/Box
+41081,منجرينا الهنا,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,حبة,Piece/Item
+41083,سمنة روابي 700 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,11.0,100,In Stock,علبة,Pack/Box
+41088,لحمة لانشون/مرتديلا/ الوزة 200 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41090,زيت زيتون تلال 1 لتر,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,35.0,100,In Stock,زجاجة,Bottle/Jar
+41091,لحمة عيدان/مرتديلا/  مدخنة 200 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41097,سمك بكلا مجمد,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,22.0,100,In Stock,Unspecified,Unspecified
+41098,جناح حبش مجمد 1 كيلو,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,Unspecified,Unspecified
+41104,تونة ناعمة تي سي بوي 185 جم,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+41105,ماجي مرطبان بيونير 1 كجم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,مرطبان,Bottle/Jar
+41116,ورق عنب الارض المقدسة 660 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,مرطبان,Bottle/Jar
+41122,زيتون حب اسرائيلي كابول 560 جم,30,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+41130,طحينة ابو حميد 900 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,مرطبان,Bottle/Jar
+41132,قشطة مري لاند 155 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41137,صلصة بيونير 70 جم,17,بيت الجملة ماركت,دير البلح,Supermarket,1.0,100,In Stock,كيس,Bag/Bundle
+41140,صلصة النخلة 200 جم,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41146,شاي اخضر الربيع 25 فتلة,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+41152,مبيض كفي ميت 400 جرام,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar
+41172,دقة ابو حميد كرتون 500 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,100,In Stock,علبة,Pack/Box
+41177,طحينة ابو عيطة 450 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+41178,طحينة الوادي 450 جم,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,100,In Stock,مرطبان,Bottle/Jar
+41183,فانتا تنك 330 مل,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,100,In Stock,علبة,Pack/Box
+41186,كولا RC 330 م,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,100,In Stock,علبة,Pack/Box
+41192,مشروب بذور ريحان IMAM 290 م,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+41201,حليب المراعي 200 مل,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41212,عصير سن توب 250 م,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box
+41219,سحلب سعد الدين 125 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,99,In Stock,علبة,Pack/Box
+41222,حليب مكثف يو اي بي 397 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,علبة,Pack/Box
+41225,سائل جلي  اوكسي 600 جرام,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41227,حلاوة ازالة شعر فيت,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41228,حلاوة نواعم 80 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,4.0,100,In Stock,علبة,Pack/Box
+41229,شامبو اوليف 800 م,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,100,In Stock,علبة,Pack/Box
+41232,فحم الشامي 500 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,50.0,100,In Stock,علبة,Pack/Box
+41234,فوط مماسح شايني 10 قطع,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,علبة,Pack/Box
+41240,جل شعر الشاعر كبير,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,علبة,Pack/Box
+41242,مزيل عرق GALAXY 200M,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41245,عيدان اذن مشكل,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box
+41252,شامبو دوف 400 م,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41253,كريم شعر BUKHARI 500M,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,28.0,100,In Stock,علبة,Pack/Box
+41254,شامبو شعر best 1 L,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,100,In Stock,علبة,Pack/Box
+41264,كاكاو الشيخ قاسم 110 جم,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,16.0,100,In Stock,علبة,Pack/Box
+41271,جيلي دريم 70 جم,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41274,توابل شيبس سعد الدين,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box
+41279,اكياس حراري لمار +برلي 4 اكياس,30,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+41281,سلفان قصدير كنج هوم 45 سم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,100,In Stock,علبة,Pack/Box
+41283,عسل بالمكسرات الشيخ قاسم 420 جم,31,سوبر ماركت بيت الجملة,Unspecified,Supermarket,22.0,100,In Stock,مرطبان,Bottle/Jar
+41286,صوص اوسم 320 جم,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41288,دبس تركي 1000 جم,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41290,شيكولاتة ميلكا 20 جرام,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,0.5,100,In Stock,علبة,Pack/Box
+41291,شتوي 6 حبات,11,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+41296,ماكنتوش كوالتي ستريت 550 جم,27,سوبر ماركت بيت الجملة,Unspecified,Supermarket,45.0,100,In Stock,علبة,Pack/Box
+41301,نسكافيه الملكة كلاسيك 200 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar
+41303,بسكويت جولون Ronditas 186 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,100,In Stock,علبة,Pack/Box
+41309,عصير قمبلة بوم 60 م,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,100,In Stock,علبة,Pack/Box
+41313,شيكولاتة فخد دجاج تابي 50 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+41318,اندومي كوري صحن 120 جم,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,9.0,100,In Stock,علبة,Pack/Box
+41319,ليدن مينتو 70 جم,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+41320,حلويات مشكلة ثلاجة,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+41327,اندومي كوري 65 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+41332,بطاطا حلوة,10,بيت الجملة ماركت,دير البلح,Supermarket,7.0,99,In Stock,Unspecified,Unspecified
+41337,تفاح احمر,9,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,99,In Stock,Unspecified,Unspecified
+41345,فرسمونة,7,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,ميزان,Weight
+41354,صدر دجاج كامل,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,30.0,100,In Stock,Unspecified,Unspecified
+41357,صدر حبش,7,سوبر ماركت بيت الجملة,Unspecified,Supermarket,27.0,100,In Stock,Unspecified,Unspecified
+41363,خميرة بينوير 400 جم,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,100,In Stock,حبة,Piece/Item
+41398,خضار مشكلة /بقدونس +نعنع+جرادة 1 كيلو,37,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,230,In Stock,ميزان,Weight
+41401,انجاص كوستا,11,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,44,In Stock,ميزان,Weight
+41402,افوكادو اس,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,81,In Stock,ميزان,Weight
+41406,قشطة,4,سوبر ماركت بيت الجملة,Unspecified,Supermarket,25.0,40,In Stock,ميزان,Weight
+41416,سيروم ايفكلار من لاروش بوزيه,28,سوافيه كوزمتكس,Unspecified,Perfumer,150.0,100,In Stock,قطعة,Piece/Item
+41417,صابونة ميلانو V.c,17,سوافيه كوزمتكس,Unspecified,Perfumer,45.0,100,In Stock,قطعة,Piece/Item
+41423,ليمون,5,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,99,In Stock,ميزان,Weight
+41427,لبنة كحيل,9,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,40,In Stock,علبة,Pack/Box
+41451,شيبسي Lays 90g,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,160,In Stock,علبة,Pack/Box
+41457,سلطة متبل باذنجان ابو عيطة 180 جم,33,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,20,In Stock,كيس,Bag/Bundle
+41459,كلماري مجمد 1 كيلو,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,60.0,100,In Stock,Unspecified,Unspecified
+41461,سمك بوري مجمد,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,14,In Stock,Unspecified,Unspecified
+41477,طاووق دوروم,11,مطعم أضنة-Adana,Unspecified,Restaurant,18.0,1000,In Stock,Unspecified,Unspecified
+41478,كريمKORMESIC 5X Neck Brightening,32,سوافيه كوزمتكس,Unspecified,Perfumer,100.0,100,In Stock,قطعة,Piece/Item
+41484,كريم سيبوم من بيوديرما,22,سوافيه كوزمتكس,Unspecified,Perfumer,100.0,100,In Stock,قطعة,Piece/Item
+41500,زنجبيل,6,سوبر ماركت بيت الجملة,Unspecified,Supermarket,32.0,15,In Stock,ميزان,Weight
+41544,فانيلا + بكنج باودر اسرائيلية 10 جم,35,سوبر ماركت بيت الجملة,Unspecified,Supermarket,0.5,96,In Stock,كيس,Bag/Bundle
+41546,سميد TAT 1 جم,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,8.0,82,In Stock,كيس,Bag/Bundle
+41547,تمر عنقود 1 كيلو,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,20.0,105,In Stock,ميزان,Weight
+41549,شوكلاتة رافيلو 3قطع,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,82,In Stock,حبة,Piece/Item
+41551,قهوة بن الحموي 180 جم,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,18.0,103,In Stock,حبة,Piece/Item
+41552,قهوة بن الحموي 20 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,180,In Stock,كيس,Bag/Bundle
+41562,بزر شمس 125 جرام,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,244,In Stock,125 جم,Weight
+41574,شعر بنات 1 شيكل,15,سوبر ماركت بيت الجملة,Unspecified,Supermarket,1.0,43,In Stock,حبة,Piece/Item
+41581,مسحوق غسيل اريال 9 كجم,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,90.0,3,In Stock,كيس,Bag/Bundle
+41587,بامية ابو تاج علب 400 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,14,In Stock,علبة,Pack/Box
+41593,ذرة حلوة فودي 400 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,5.0,7,In Stock,علبة,Pack/Box
+41594,فول حب 1 كيلو,13,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,7,In Stock,Unspecified,Unspecified
+41608,مرتديلا سنيورة بقري 500 جرام,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,21.0,13,In Stock,حبة,Piece/Item
+41609,مرتديلا المقدسية 450 جم,23,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,5,In Stock,اصبع,Piece/Item
+41619,لبنة سيدار 300 جم,17,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,2,In Stock,علبة,Pack/Box
+41621,لبن مش ابو عيطة 400 جرام,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,8,In Stock,علبة,Pack/Box
+41625,لبن رايب النادي 1 لتر,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,7,In Stock,علبة,Pack/Box
+41637,شمسية أطفال  اشكال دزني,23,مكتبة حلاوة,Unspecified,Stationery,30.0,100,In Stock,Unspecified,Unspecified
+41649,مجموعة اكسفولياك للبشرة الدهنية والمختلطة والمعروضة لحب الشباب,62,صيدلية الترا ليان,Unspecified,Pharmacy,300.0,100,In Stock,Unspecified,Unspecified
+41652,تيراميسو,8,davinci coffe,Unspecified,Restaurant,27.0,100,In Stock,Unspecified,Unspecified
+41658,بيتزا بيبروني,13,davinci coffe,Unspecified,Restaurant,30.0,100,In Stock,Unspecified,Unspecified
+41660,سلطة دافنشي,11,davinci coffe,Unspecified,Restaurant,20.0,100,In Stock,Unspecified,Unspecified
+41668,عيون حلبي,9,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,75.0,100,In Stock,Unspecified,Unspecified
+41678,بقلاوة تركية بالحلبي,20,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,75.0,1000,In Stock,Unspecified,Unspecified
+41684,نمورة باللوز,12,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,15.0,100,In Stock,Unspecified,Unspecified
+41687,سوري شاورما,11,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+41691,اساور عربية بالجبنة,19,شاورما أبو حصيرة,Unspecified,Restaurant,40.0,100,In Stock,Unspecified,Unspecified
+41697,تشكن بيتزا,10,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+41702,برجر دبل,8,شاورما أبو حصيرة,Unspecified,Restaurant,45.0,1000,In Stock,Unspecified,Unspecified
+41710,بيتزا خضار,10,شاورما أبو حصيرة,Unspecified,Restaurant,12.0,1000,In Stock,Unspecified,Unspecified
+41715,بيتزا مكس لحوم,14,شاورما أبو حصيرة,Unspecified,Restaurant,35.0,100,In Stock,Unspecified,Unspecified
+41716,الفصول الاربعة,14,شاورما أبو حصيرة,Unspecified,Restaurant,30.0,1000,In Stock,Unspecified,Unspecified
+41718,كريب مكس,8,شاورما أبو حصيرة,Unspecified,Restaurant,40.0,1000,In Stock,Unspecified,Unspecified
+41721,ذرة بالمايونيز,14,شاورما أبو حصيرة,Unspecified,Restaurant,10.0,1000,In Stock,Unspecified,Unspecified
+41730,دبوس دجاج مشوي,14,مشاوي الجرجاوي,دير البلح,Restaurant,30.0,999999999,In Stock,Unspecified,Unspecified
+41732,SVR B Ampoule Hydra 30ml,24,صيدلية الترا ليان,Unspecified,Pharmacy,200.0,100,In Stock,Unspecified,Unspecified
+41738,"Jamieson Biotin 1,000 mcg",25,صيدلية الترا ليان,Unspecified,Pharmacy,90.0,100,In Stock,Unspecified,Unspecified
+41740,Jamieson B 100 Complex (Timed Release),38,صيدلية الترا ليان,Unspecified,Pharmacy,60.0,100,In Stock,Unspecified,Unspecified
+41742,Jamieson Magnesium 250 mg,25,صيدلية الترا ليان,Unspecified,Pharmacy,100.0,100,In Stock,Unspecified,Unspecified
+41746,Jamieson Collagen AR,20,صيدلية الترا ليان,Unspecified,Pharmacy,130.0,100,In Stock,Unspecified,Unspecified
+41748,Jamieson Multi 100% Complete Vitamin – Men,42,صيدلية الترا ليان,Unspecified,Pharmacy,80.0,100,In Stock,Unspecified,Unspecified
+41755,Ridlice spray,13,صيدلية الترا ليان,Unspecified,Pharmacy,50.0,100,In Stock,Unspecified,Unspecified
+42264,بصل صغير للشوي,14,UTLOB MART,Unspecified,Supermarket,7.0,100,In Stock,Unspecified,Unspecified
+42267,سيرج نباتي 1 لتر,16,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,عبوة,Pack/Box
+42277,فانيلا / بيكينج باودر الشنار 9 جم,33,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,ظرف,Pack/Box
+42284,هوت تشوكليت كوفي كرون18.5 جم,28,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,اصبع,Piece/Item
+42300,ورق محارم بيونير 80 جم,22,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,بكيت,Pack/Box
+42305,فيزون حريمي,11,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item
+42307,اندومي سيداب 85 جم,18,ديريال مول,دير البلح,Supermarket,2.0,98,In Stock,باكو,Pack/Box
+42311,مسحوق غسيل اوكسي 50 جم,22,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,حبة,Piece/Item
+42314,نسكافيه كوفي ستريك مكس 3×1,26,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,اصبع,Piece/Item
+42321,محارم روزي,10,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,بكيت,Pack/Box
+42326,بلوزة حريمي كت,14,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item
+42333,ملح طعام بيور 1 كيلو,20,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+42334,ورق محارم بيونير 800 جم,23,ديريال مول,دير البلح,Supermarket,21.0,100,In Stock,ربطة,Bag/Bundle
+42339,حليب بودرة لارين 400 جم,23,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,بكيت,Pack/Box
+42341,عصير بيتي 235 مل,16,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,عبوة,Pack/Box
+42346,مسبحة فول مع حمص  بيونير 400 جم,31,ديريال مول,دير البلح,Supermarket,3.5,100,In Stock,علبة,Pack/Box
+42349,بيجلا مقرمش 12 جم,17,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42357,ذرة صابحة 340 جرام,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,حبة,Piece/Item
+42361,مينتوس نعنع,11,ديريال مول,دير البلح,Supermarket,1.5,100,In Stock,حبة,Piece/Item
+42363,مسحوق غسيل بينجو 1 كيلو,23,ديريال مول,دير البلح,Supermarket,7.5,100,In Stock,باكو,Pack/Box
+42367,شامبو +بلسم كيف 700 مل,22,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,عبوة,Pack/Box
+42378,صلصة النخلة 70جم,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,باكو,Pack/Box
+42381,سلك جلي زنبرك صغير,18,ديريال مول,دير البلح,Supermarket,1.5,98,In Stock,حبة,Piece/Item
+42382,بندورة بلدية,12,ديريال مول,دير البلح,Supermarket,10.5,100,In Stock,Unspecified,Unspecified
+42388,بصل,3,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,Unspecified,Unspecified
+42393,حفاضات تافي,11,ديريال مول,دير البلح,Supermarket,27.0,100,In Stock,باكو,Pack/Box
+42396,جبنة فيتا بريجو 250 مل,22,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,قطعة,Piece/Item
+42397,لزق عريض صغير,13,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,حبة,Piece/Item
+42406,معجون اسنان سيجنال صغير signal,30,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,اصبع,Piece/Item
+42413,تونة بيونير 160 جم,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+42418,"صحن ميلامين 5""",14,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+42430,مربى ورد 500 جم,15,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+42432,بندورة مقطعة بيونير 400 جم,26,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,علبة,Pack/Box
+42436,شوكولاتة تورن كرانشي 32 جم,26,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42440,تونة سفانة 140 جم,17,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box
+42452,ورق تواليت سيلفا 4 طبقات,24,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,لفة,Bag/Bundle
+42457,صلصة لافيجو 300 جرام,20,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+42458,عصير راني 235 مل,16,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,عبوة,Pack/Box
+42465,ليف جلي شايني 6 قـ,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,بكيت,Pack/Box
+42467,ذرة المتحدون 400 جم,19,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box
+42475,عسل كلاسيك 400 جم,17,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,بظاظ,Other
+42483,كريم كراميل دريم 21 جم,22,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,باكو,Pack/Box
+42498,مصاص مارشملو ملون,17,ديريال مول,دير البلح,Supermarket,0.5,99,In Stock,قطعة,Piece/Item
+42500,سكر تركي تاريم 5 كجم,20,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,باكو,Pack/Box
+42501,بقسماط ابو حميد 200 جم,22,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,باكو,Pack/Box
+42504,شوكولاتة باولا سوداني 19.8 جم,29,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42513,جبنة فيتا المراعي 250 جم,24,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,علبة,Pack/Box
+42523,زيت زيتون لاسبانولا 1 لتر,25,ديريال مول,دير البلح,Supermarket,30.0,100,In Stock,مرطبان,Bottle/Jar
+42538,ويفر ساريلا 33 جم,17,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+42550,لحمة وزة يونيون لوف 200 جرام,28,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box
+42553,ترمس حلو,8,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,وزن,Weight
+42554,ذرة مجمدة 230 جم,16,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item
+42557,ذرة شيلات 340 جم,16,ديريال مول,دير البلح,Supermarket,4.5,100,In Stock,اصبع,Piece/Item
+42564,لحمة مدائن اكسترا 310 جرام,26,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box
+42579,مشط بلاستيك,11,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,عبوة,Pack/Box
+42581,شاي احمد 25 فتلة,16,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعة,Piece/Item
+42589,براد شاي كيتيل 0.5 لتر,22,ديريال مول,دير البلح,Supermarket,27.0,100,In Stock,علبة,Pack/Box
+42595,ارز بسمتي ابو حميد 1 كجم اخضر,29,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,ظرف,Pack/Box
+42605,سيرج نباتي يونجا 3 لتر  yonca,29,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,أصبع,Piece/Item
+42609,زعتر بزيت الزيتون بلدي ابو حميد 250جم,37,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,قطعة,Piece/Item
+42615,كيك هوهوز 24 جم,15,ديريال مول,دير البلح,Supermarket,0.5,96,In Stock,زجاجة,Bottle/Jar
+42620,سائل بريل متعدد الاستعمال 600 مل,32,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,قطعة,Piece/Item
+42641,عصير سبرينج 1.5 لتر,19,ديريال مول,دير البلح,Supermarket,9.0,99,In Stock,عبوة,Pack/Box
+42643,صحن ميلامين مفرود رقم 3,23,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,وزن,Weight
+42656,شامبو دوف 400 مل dove,21,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box
+42657,سمنة بيونير 700 جم,18,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,علبة,Pack/Box
+42663,شامبو لوريال الفيف 400 مل,25,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,باكو,Pack/Box
+42664,شاي مري لاند 100 فتلة,21,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,علبة,Pack/Box
+42667,مسطرة جدول 30 سم,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42671,قشارة بطاطا اصلية,17,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,قطعة,Piece/Item
+42673,عطر,3,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,علبة,Pack/Box
+42674,ريد بول 250 مل,14,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item
+42679,قشطة الفصول الاربعة 155 جم,26,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,كاسة,Bottle/Jar
+42688,صحن 7.5 انش,11,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,بكيت,Pack/Box
+42692,كابتشينو محبوبة 25 جم,21,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,كيس,Bag/Bundle
+42695,مج محزز,7,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعه,Piece/Item
+42697,مصاصة اشكال BBW,15,ديريال مول,دير البلح,Supermarket,1.0,98,In Stock,بكيت,Pack/Box
+42724,ورق محارم مايلو 170,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,عبوة,Pack/Box
+42726,صلصة يونجا 400 جم,17,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,عبوة,Pack/Box
+42728,اسبريه ماركة,12,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,لوح,Piece/Item
+42731,ارز بسمتي العوافي 1كيلو,23,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قالب,Piece/Item
+42732,جبنة جريتست 500 جم,18,ديريال مول,دير البلح,Supermarket,23.0,98,In Stock,حبة,Piece/Item
+42738,كولا  1لتر SARIYER,18,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,ظرف,Pack/Box
+42739,كابتشينو 25 جم توب كورن,23,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item
+42745,سمسم محمص,9,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,عبوة,Pack/Box
+42746,كاتشب هاينز 195جرام,19,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,بظاظ,Other
+42759,مياه داملا 1.5 لتر,18,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item
+42764,شوكلاتة سنكرز 18 جم,19,ديريال مول,دير البلح,Supermarket,1.0,96,In Stock,قطعة,Piece/Item
+42766,سائل جلي اوكسي,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,100,In Stock,Unspecified,Unspecified
+42767,شاي احمد 100 فتلة,17,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,كرتونة,Pack/Box
+42768,لانشون المدائن 300 جم,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,علبة,Pack/Box
+42769,شيبس شيبسي 60 جم,16,ديريال مول,دير البلح,Supermarket,4.0,95,In Stock,باكو,Pack/Box
+42770,مايونيز جرين فود ٢٣٧ جم,23,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,مرطبان,Bottle/Jar
+42771,أرز بسمتي الموسم 1 كيلو,23,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box
+42772,جبنة بريجو مثلثات 8 قطع,23,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,حبة,Piece/Item
+42786,طحينية الميزان 225 جم,21,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,علبة,Pack/Box
+42788,كريمة تنوفا 250 مل,18,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,عبوة,Pack/Box
+42790,توابل المعدلة,13,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,بكيت,Pack/Box
+42791,فوط غبرة شايني 10 قــ,21,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,ربطة,Bag/Bundle
+42792,قرطاس شوكلاتة بلاس تينج,23,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item
+42793,انجاص,5,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,Unspecified,Unspecified
+42794,فلفل سلطان,10,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,Unspecified,Unspecified
+42795,مربى آد مي 360 جم,17,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar
+42805,كحل مشكل قلم,12,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,اصبع,Piece/Item
+42806,شوكو اريا 125 مل,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,عبوة,Pack/Box
+42809,معطر ارضيات اجاكس 1 لتر,23,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+42813,جوز هند خشن,11,ديريال مول,دير البلح,Supermarket,36.0,100,In Stock,Unspecified,Unspecified
+42814,كراكر مخدات70 جم,16,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,باكو,Pack/Box
+42817,تفاح امريكي,11,ديريال مول,دير البلح,Supermarket,9.5,100,In Stock,Unspecified,Unspecified
+42818,شوكلاتة توركو شوكوفيست 30 جم,28,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42823,مشروم كرنفال 400 جم,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+42824,ماء ورد صابحة 500 مل,20,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+42829,مشروم النخلة 400 جم,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+42830,بهار حب,7,ديريال مول,دير البلح,Supermarket,48.0,100,In Stock,وزن,Weight
+42833,أرز أبو العيال 1 كيلو,21,ديريال مول,دير البلح,Supermarket,8.5,100,In Stock,باكو,Pack/Box
+42834,حمص حب رويال هيلز 400 جم,24,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,علبة,Pack/Box
+42840,نقانق زجلوبك 400 جم,19,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,قالب,Piece/Item
+42841,كيكسترا ميني,12,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item
+42842,صحن بورسلان مفرود رقم 5,23,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,قطعه,Piece/Item
+42845,مربى فيتراك 230 جم,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar
+42847,ورق مبلل رونزا 40 ورقة,22,ديريال مول,دير البلح,Supermarket,2.5,100,In Stock,بكيت,Pack/Box
+42848,مرتديلا سلوى القدس 450 جم,25,ديريال مول,دير البلح,Supermarket,10.5,100,In Stock,عمود,Other
+42849,صحن ميلامين صغير 1,18,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعه,Piece/Item
+42850,مماسح ارضيات شايني 3 قـ,23,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box
+42862,كلور جل 750 مل ABC,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+42863,مولتو ماجنوم 80 جم,18,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,باكو,Pack/Box
+42869,شوربة جولدن 55 جم,17,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,بكيت,Pack/Box
+42870,بامية فريو مجمدة 400 غرام,25,ديريال مول,دير البلح,Supermarket,11.0,100,In Stock,باكو,Pack/Box
+42874,شامبو جسم لوكس 250 مل,21,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+42875,شامبو لوريال 600 مل,19,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,عبوة,Pack/Box
+42877,مارشملو مارشزون 60 جم,21,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,قطعة,Piece/Item
+42878,جناح دجاج,9,ديريال مول,دير البلح,Supermarket,8.5,100,In Stock,وزن,Weight
+42881,زيت شعر,7,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,حبة,Piece/Item
+42882,شوكولاتة أولكر دريم 40.5 جم,27,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+42891,مسحوق غسيل 3 كيلو ABC,21,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,كيس,Bag/Bundle
+42892,شوكلاتة ساريلا 33 جم,20,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,قطعة,Piece/Item
+42902,شيبس ويز 12 جم,14,ديريال مول,دير البلح,Supermarket,0.5,99,In Stock,قطعة,Piece/Item
+42903,ملقط طعام سلطة ستانلس,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,قطعة,Piece/Item
+42904,زيت زيتون الارض المقدسة 1 لتر,29,ديريال مول,دير البلح,Supermarket,34.0,100,In Stock,عبوة,Pack/Box
+42913,زيتون اسود مقطع بريشن 560 جم,28,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+42914,حفاضات مولفيكس رقم 1- 40 قـ,27,ديريال مول,دير البلح,Supermarket,38.0,100,In Stock,باكو,Pack/Box
+42920,شيبس بيوجلز 25 جم,17,ديريال مول,دير البلح,Supermarket,2.0,99,In Stock,باكو,Pack/Box
+42921,بسكويت جيزي مالح 70 جم,22,ديريال مول,دير البلح,Supermarket,1.0,99,In Stock,باكو,Pack/Box
+42922,مصفاة شاي صغيرة,15,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item
+42923,جاط عجين ستانلس 40 سم,21,ديريال مول,دير البلح,Supermarket,28.0,100,In Stock,قطعة,Piece/Item
+42926,ممراح أولكر شوكو كريم 650 جم,28,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,مرطبان,Bottle/Jar
+42930,شالة ديجيتال,12,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,قطعة,Piece/Item
+42933,برازق /قرشلة النور اصبع 500 جرام,32,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,علبة,Pack/Box
+42934,مجرود بلاستيك شايني SHINY,25,ديريال مول,دير البلح,Supermarket,7.0,99,In Stock,عدد,Piece/Item
+42944,صحون زبادي,10,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,ربطة,Bag/Bundle
+42945,دقة نفل,7,ديريال مول,دير البلح,Supermarket,40.0,100,In Stock,وزن,Weight
+42946,صلصة هاينز 360 جرام,19,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,مرطبان,Bottle/Jar
+42949,قهوة ابو حميد صغير,18,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,باكو,Pack/Box
+42963,جبنة مثلثات توب فاليو 8 قـ,26,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,علبة,Pack/Box
+42965,ويفر اميرتي 125 جم,18,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,باكو,Pack/Box
+42967,شفر فلامينجو 3 قطع,18,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,كرت,Pack/Box
+42969,مسحوق غسيل بيروس 450 جم,23,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box
+42970,بسكويت لوش 34 جم,16,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,عدد,Piece/Item
+42971,مارشملو مستر سويت 35 جم,23,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item
+42972,بسكويت جود دي 52 جم,19,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+42973,صحن بلاستيك ملون مفرود 1,24,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+42980,ملاقط غسيل 24 قـ LALE,21,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,باكو,Pack/Box
+42983,ممسحة ارضيات - رمادي,20,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,قطعة,Piece/Item
+42984,بقسماط اسرائيلي نفل,19,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,Unspecified,Unspecified
+42987,دبس رمان نيوم 750 جم,20,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+43001,سوس نفل,7,ديريال مول,دير البلح,Supermarket,24.0,100,In Stock,وزن,Weight
+43002,دبس تمر الارض المقدسة 500 جم,28,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,مرطبان,Bottle/Jar
+43022,حبش كامل,8,ديريال مول,دير البلح,Supermarket,26.0,100,In Stock,وزن,Weight
+43026,شوكولاتة كادبوري مندولين 13.5 جم,32,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item
+43027,مارشملو مالو تري 300 جم,23,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,بكيت,Pack/Box
+43031,ارز بسمتي دلهي 1 كيلو,21,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box
+43034,جلي بنز 20 جم,13,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item
+43038,طحينية شكور 335 جم,18,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,علبة,Pack/Box
+43039,مايونيز جود فرانس 400 مل,24,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بظاظ,Other
+43041,زيتون جرجير بريشن 200 جم,24,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,مرطبان,Bottle/Jar
+43056,بلسم دوف 350 مل,15,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,عبوة,Pack/Box
+43057,اندومي رامين كوري 70 جم,23,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,كاسة,Bottle/Jar
+43059,معكرونة مصري 1 كيلو - بساطة,27,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,بكيت,Pack/Box
+43060,أرز ابو تاج 1 كيلو,18,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,بكيت,Pack/Box
+43062,دبابيس شالة,11,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,علبة,Pack/Box
+43063,بندانة مسكرة,12,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item
+43064,سائل جلي فيري 730 مل,20,ديريال مول,دير البلح,Supermarket,21.0,100,In Stock,عبوة,Pack/Box
+43065,انجر ستانلس 24 سم,17,ديريال مول,دير البلح,Supermarket,6.0,100,In Stock,قطعة,Piece/Item
+43066,لوح فرم عظم - كبير,18,ديريال مول,دير البلح,Supermarket,70.0,100,In Stock,قطعة,Piece/Item
+43067,قهوة ابو حميد 250 جم مرطبان,27,ديريال مول,دير البلح,Supermarket,22.0,100,In Stock,مرطبان,Bottle/Jar
+43068,لبنة مدحبرة جت 300 جم,21,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,مرطبان,Bottle/Jar
+43069,بسكويت ديو جولون 165 جم,23,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,عمود,Other
+43075,كيك اليسون بار كيك 27 جم,24,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+43076,كاسة بلاستيك بيد,16,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,قطعة,Piece/Item
+43078,ارز مصري 1كيلو مصر,18,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,باكو,Pack/Box
+43086,خل وادي فود 1 لتر,17,ديريال مول,دير البلح,Supermarket,9.0,100,In Stock,عبوة,Pack/Box
+43089,بسكويت لاجو 50 جم,17,ديريال مول,دير البلح,Supermarket,2.0,100,In Stock,قطعة,Piece/Item
+43092,صحن بلاستيك مفرود ملون 3,24,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,قطعة,Piece/Item
+43093,كاسات كرتون 2 OZ,16,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,ربطة,Bag/Bundle
+43096,مقدوس عطايا 600 جم,18,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,مرطبان,Bottle/Jar
+43099,جاط عجين ستانلس 35 سم,21,ديريال مول,دير البلح,Supermarket,24.0,100,In Stock,قطعة,Piece/Item
+43100,زبيب اصفر كبير,14,ديريال مول,دير البلح,Supermarket,40.0,100,In Stock,Unspecified,Unspecified
+43102,سمنة قطفة 750 جم,16,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,علبة,Pack/Box
+43103,زيتون محشي الارض المقدسة 660 جم,31,ديريال مول,دير البلح,Supermarket,13.0,100,In Stock,مرطبان,Bottle/Jar
+43110,لحم سلمون اسرائيلي 120 جم,25,ديريال مول,دير البلح,Supermarket,9.5,100,In Stock,قطعة,Piece/Item
+43113,بهار دجاج 65 جرام,17,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+43118,لانشون المدائن 800 جم,21,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,علبة حديد,Pack/Box
+43121,فلاش ويل دان 1 لتر,18,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,عبوة,Pack/Box
+43123,منصب غاز,8,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,قطعة,Piece/Item
+43128,ورق عنب عطايا 400 جم,20,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,مرطبان,Bottle/Jar
+43129,مرق دجاج مكعبات لاين فود 20 جم,30,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,مكعب,Piece/Item
+43137,كريمة جوز الهند الشيخ قاسم 400 مل,33,ديريال مول,دير البلح,Supermarket,14.0,100,In Stock,علبة,Pack/Box
+43140,شامبو هيد اند شولدرز 625 مل اروبي,33,ديريال مول,دير البلح,Supermarket,24.0,100,In Stock,عبوة,Pack/Box
+43143,مربى فيتراك 650 جم,18,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,مرطبان,Bottle/Jar
+43146,عصير فراجيلو 1 لتر,18,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,عبوة كرتون,Pack/Box
+43158,معطر غسيل اوستا 1 لتر,21,ديريال مول,دير البلح,Supermarket,14.0,100,In Stock,عبوة,Pack/Box
+43159,فوط مولبيد 7 قــ,16,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,باكو,Pack/Box
+43160,شوكلاتة تورن وندرفل 25 جم,25,ديريال مول,دير البلح,Supermarket,0.5,100,In Stock,قطعة,Piece/Item
+43161,كاسات اطفال بيد,15,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+43168,ويفر كرسبي 33 جم,16,ديريال مول,دير البلح,Supermarket,1.0,100,In Stock,قطعة,Piece/Item
+43169,بسكويت بون تايم 137 جم,22,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+43172,كبدة دجاج -بكيت,15,ديريال مول,دير البلح,Supermarket,16.0,100,In Stock,كيس,Bag/Bundle
+43178,صحن ميلامين أسود 1,18,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,قطعة,Piece/Item
+43179,مدقة خشب,8,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,طقم,Pack/Box
+43182,سبريد لوتس اسماكب 200 جم,24,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,علبة,Pack/Box
+43184,بهارات ابو اسكندر,17,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,بكيت,Pack/Box
+43187,زيت شعر بيور,12,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,عبوة,Pack/Box
+43191,مضرب سيلكون كريستال صغير,24,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,قطعة,Piece/Item
+43196,كركم 80جرام,11,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,Unspecified,Unspecified
+43199,شامبو فلكير 750 مل,18,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,عبوة,Pack/Box
+43202,محقن صغير,9,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,قطعة,Piece/Item
+43204,صحون فول,8,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,ربطة,Bag/Bundle
+43207,قهوة مزاج 250 جم,16,ديريال مول,دير البلح,Supermarket,20.0,100,In Stock,باكو,Pack/Box
+43210,صواني تقديم شاي مدور كبير,25,ديريال مول,دير البلح,Supermarket,18.0,100,In Stock,Unspecified,Unspecified
+43211,طقم فناجين قهوة ماربل مع صحون 6 قـ,34,ديريال مول,دير البلح,Supermarket,48.0,100,In Stock,طقم,Pack/Box
+43215,ورق عنب الشيخ قاسم 930جم,24,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,مرطبان,Bottle/Jar
+43216,زيت زينون ابو حميد 830 مل,25,ديريال مول,دير البلح,Supermarket,45.0,100,In Stock,عبوة,Pack/Box
+43225,شيبس ملتي 27 جم,15,ديريال مول,دير البلح,Supermarket,3.0,100,In Stock,باكو,Pack/Box
+43227,مضرب سيلكون كريستال وسط,23,ديريال مول,دير البلح,Supermarket,14.0,100,In Stock,قطعة,Piece/Item
+43228,فستق حلبي,9,ديريال مول,دير البلح,Supermarket,72.0,100,In Stock,Unspecified,Unspecified
+43230,عجوة ابو حميد 1 كجم,19,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,باكو,Pack/Box
+43234,سائل جلي ويل دان بوست 1.6 لتر,29,ديريال مول,دير البلح,Supermarket,20.0,100,In Stock,عبوة,Pack/Box
+43235,شيبس برنجلز 40 جم,17,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,علبة,Pack/Box
+43237,عسل امتنان زهور الربيع 450 جرام,31,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,مرطبان,Bottle/Jar
+43246,قهوة حب اسبريسو محبوبة 1 كيلو,29,ديريال مول,دير البلح,Supermarket,90.0,100,In Stock,بكيت,Pack/Box
+43247,حفاضات اطفال البيبيك رقم 2- 12 قــ,34,ديريال مول,دير البلح,Supermarket,14.0,100,In Stock,حبة,Piece/Item
+43250,عجوة تبوك 1 كجم,15,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,باكو,Pack/Box
+43251,سكر 1 كيلو اليقين والجوهرة,26,ديريال مول,دير البلح,Supermarket,4.0,100,In Stock,بكيت,Pack/Box
+43265,شفاط انف اونلي,14,صيدلية الترا ليان,Unspecified,Pharmacy,20.0,100,In Stock,Unspecified,Unspecified
+43268,كافي نوتيلا,11,محمص أبو إسكندر,Unspecified,Supermarket,25.0,100,In Stock,Unspecified,Unspecified
+43269,وايت موكا,9,محمص أبو إسكندر,Unspecified,Supermarket,20.0,100,In Stock,Unspecified,Unspecified
+43270,هوت شوكلت,9,محمص أبو إسكندر,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified
+43273,عصائر طبيعية,12,محمص أبو إسكندر,Unspecified,Supermarket,15.0,100,In Stock,Unspecified,Unspecified
+43276,جبنة سدية 500 جم,16,سوبر ماركت بيت الجملة,Unspecified,Supermarket,25.0,45,In Stock,حبة,Piece/Item
+43287,مرتديلا طيرة تسفي 450 جم,24,سوبر ماركت بيت الجملة,Unspecified,Supermarket,15.0,56,In Stock,اصبع,Piece/Item
+43290,مرتديلا سنيورة حبش 500 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,21.0,186,In Stock,حبة,Piece/Item
+43294,زرق عنب عطايا 400 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,9.0,31,In Stock,مرطبان,Bottle/Jar
+43295,مايونيز ابريل 300 م,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,13.0,24,In Stock,علبة,Pack/Box
+43296,نسكافيه ريد مق مرطبان 200 جم,28,سوبر ماركت بيت الجملة,Unspecified,Supermarket,28.0,60,In Stock,مرطبان,Bottle/Jar
+43297,دقة نفل 250 جم,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,9.0,95,In Stock,250 جم,Weight
+43298,دقة بيت الكرم 250 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,141,In Stock,باكو,Pack/Box
+43301,شفر حلاقة جيليت بلو 3,21,سوبر ماركت بيت الجملة,Unspecified,Supermarket,14.0,144,In Stock,علبة,Pack/Box
+43315,صحون بلاستيك 22 سم,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,28,In Stock,ربطة,Bag/Bundle
+43316,صحون بلاستيك 26 سم,18,سوبر ماركت بيت الجملة,Unspecified,Supermarket,10.0,135,In Stock,ربطة,Bag/Bundle
+43318,بهارات النمر الاصلية,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,2.0,753,In Stock,كيس,Bag/Bundle
+43321,مكسرات كابوكي 200 جم,20,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,46,In Stock,200 جم,Weight
+43324,مكسرات خليجية ابو اسكندر 200 جم,31,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,146,In Stock,200 جم,Weight
+43326,مكسرات فستق حلبي ني,19,سوبر ماركت بيت الجملة,Unspecified,Supermarket,12.0,94,In Stock,100 جم,Weight
+43327,مكسرات كاجو ني,14,سوبر ماركت بيت الجملة,Unspecified,Supermarket,6.0,146,In Stock,100 جم,Weight
+43342,شيكولاتة ميلينيوم فيري بيري بالفستق 34 جرام,43,سوبر ماركت بيت الجملة,Unspecified,Supermarket,3.0,350,In Stock,حبة,Piece/Item
+43343,شيكولاتة ميلكا لوح  95 جم,25,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,155,In Stock,لوح,Piece/Item
+43345,كعك +معمول يافا 800 جم,22,سوبر ماركت بيت الجملة,Unspecified,Supermarket,23.0,23,In Stock,علبة,Pack/Box
+43346,خبز 1 كيلو,10,سوبر ماركت بيت الجملة,Unspecified,Supermarket,7.0,503,In Stock,باكو,Pack/Box
+43379,شوكو ساخن,9,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+43382,تميس مع صدر دجاج,16,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,50.0,100,In Stock,Unspecified,Unspecified
+43391,بيتزا,5,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified
+43395,فطائر زعتر,10,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,3.0,100,In Stock,Unspecified,Unspecified
+43398,فطائر تونة,10,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,5.0,100,In Stock,Unspecified,Unspecified
+43400,قطعة كيك نوتيلا,15,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,20.0,100,In Stock,Unspecified,Unspecified
+43402,شمعة احتفال شرارة,17,حلويات القاضي - AlQadi Sweets,Unspecified,Bakery,10.0,100,In Stock,Unspecified,Unspecified
+43405,كيلو كباب + كيلو جناح + كيلو دبوس,33,مطعم أمجد,Unspecified,Restaurant,100.0,100,In Stock,Unspecified,Unspecified
+43410,بصل صغير للشوي,14,عمو عماد خضروات وفواكه,Unspecified,Supermarket,7.0,100,In Stock,Unspecified,Unspecified
+43413,مايونيز ابريل ٣٠٠ جم بالفلفل الاحمر,35,ديريال مول,دير البلح,Supermarket,12.0,100,In Stock,Unspecified,Unspecified
+43416,دبس رمان الشيخ قاسم ٧٥٠مل,25,ديريال مول,دير البلح,Supermarket,25.0,100,In Stock,Unspecified,Unspecified
+43417,ورق عنب ريتش لاند ١ كيلو,24,ديريال مول,دير البلح,Supermarket,15.0,100,In Stock,Unspecified,Unspecified
+43418,منشفة جسم بيضاء,15,ديريال مول,دير البلح,Supermarket,10.0,100,In Stock,Unspecified,Unspecified
+43419,كاسات اطفال بشفاطة,18,ديريال مول,دير البلح,Supermarket,8.0,100,In Stock,Unspecified,Unspecified
+43420,كاسات بوب كورن,14,ديريال مول,دير البلح,Supermarket,7.0,100,In Stock,Unspecified,Unspecified
+43421,مشط شعر فرق رفيع,16,ديريال مول,دير البلح,Supermarket,5.0,100,In Stock,Unspecified,Unspecified
+43439,بطاطا حلوة,10,ديريال مول,دير البلح,Supermarket,7.0,50,In Stock,Unspecified,Unspecified
+43443,سويت مجدولين,12,ديريال مول,دير البلح,Supermarket,3.0,50,In Stock,Unspecified,Unspecified
+43444,حفارة كوسا يد بلاستيك,21,ديريال مول,دير البلح,Supermarket,5.0,50,In Stock,Unspecified,Unspecified
+43445,بزر شمس,7,ديريال مول,دير البلح,Supermarket,40.0,50,In Stock,Unspecified,Unspecified
+43446,ملمع زجاج فكس ١ لتر,19,ديريال مول,دير البلح,Supermarket,13.0,50,In Stock,Unspecified,Unspecified
+43447,مفتول بيونير ١ كيلو,19,ديريال مول,دير البلح,Supermarket,13.0,50,In Stock,Unspecified,Unspecified
+43449,بندورة بلحية,12,UTLOB MART,Unspecified,Supermarket,10.0,100,In Stock,Unspecified,Unspecified
+43450,ملفوف ابيض سلطة,15,UTLOB MART,Unspecified,Supermarket,10.0,50,In Stock,Unspecified,Unspecified
+43452,بندورة بلحية,12,عمو عماد خضروات وفواكه,Unspecified,Supermarket,10.0,50,In Stock,Unspecified,Unspecified
+43461,برتقال ابو صرة,14,ديريال مول,دير البلح,Supermarket,6.5,50,In Stock,Unspecified,Unspecified
+43464,كوسا صغير,9,ديريال مول,دير البلح,Supermarket,12.0,50,In Stock,Unspecified,Unspecified
+43470,ميرمية ابو حميد ٥٠ جم,21,ديريال مول,دير البلح,Supermarket,6.0,50,In Stock,Unspecified,Unspecified
+43471,نوتيلا ٩٠٠ جم,13,ديريال مول,دير البلح,Supermarket,40.0,50,In Stock,Unspecified,Unspecified
+43473,ارز الشيخ قاسم ١ كيلو,21,ديريال مول,دير البلح,Supermarket,8.0,50,In Stock,Unspecified,Unspecified
+43474,فول مجروش,9,ديريال مول,دير البلح,Supermarket,8.0,50,In Stock,Unspecified,Unspecified
+43477,ارز بسمتي الموسم ١ كيلو,23,ديريال مول,دير البلح,Supermarket,8.0,50,In Stock,Unspecified,Unspecified
+43480,معالق أصلي,10,ديريال مول,دير البلح,Supermarket,22.0,50,In Stock,Unspecified,Unspecified
+43524,زهورات ابو حميد 250 جم,22,بيت الجملة ماركت,دير البلح,Supermarket,11.0,37,In Stock,باكو,Pack/Box
