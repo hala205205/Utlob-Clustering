@@ -105,12 +105,6 @@ pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 
 ## Author & Contact
 
-* **Author:** [Your Name]
-* **Project Context:** [Course Name / Research Project / Portfolio]
-* **Contact:** [Your Email / GitHub / LinkedIn]
+* **Author:** Hala Alnajjar
+* **Contributors:** Hala Alnajjar, Raghad Alserhy, Nagham Zidiah
 
-```
-
-**ملاحظة سريعة:** فقط استبدلي `[your_notebook_name].ipynb` باسم ملف الدفتر الفعلي لديكِ، وعدّلي قسم **Author & Contact** في النهاية بمعلوماتك. إذا أردتِ تخصيص قسم معين باسم الخوارزمية المحددة التي استخدمتِها أو عدد الـ Clusters النهائي ونتائجها، أخبريني بالتفاصيل لأدمجها لكِ مباشرة في الملف.
-
-```
